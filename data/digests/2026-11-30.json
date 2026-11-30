@@ -1,0 +1,721 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T19:06+00:00",
+ "window": [
+  "2026-11-26T19:06+00:00",
+  "2026-11-30T19:06+00:00"
+ ],
+ "scanned": 215,
+ "topics": {
+  "charm": [],
+  "cp": [
+   {
+    "id": "2611.37959",
+    "url": "https://arxiv.org/abs/2611.37959",
+    "title": "New Axion-Induced Effects in Mechanical Quantum Sensors",
+    "abstract": "Axions and axion-like particles (ALPs) are well-motivated dark matter candidates which generically couple to CP-odd fermion spin and gauge field Lagrangian terms. Among these, we review how axion fermion couplings and the axion electric dipole moment coupling lead to observable effects in paramagnetic or ferromagnetic materials used in mechanical quantum sensors, which are less studied in this context. We show how these couplings create oscillating torques and forces on these sensors, and show how these may be detected either by tuning the sensor's mechanical frequency to the axion frequency, or by borrowing methods used in other contexts. In particular, we discuss heterodyning the axion-induced signal from these couplings to obtain naturally broadband searches at low frequencies, extending the typically restricted parameter space of these searches by orders of magnitude. We also show how these couplings lead to oscillating shifts in the sensor's mechanical frequency, a naturally broadband and complimentary detection method which further extends the accessible axion parameter space. We show that by combining these tools with quantum limited noise floors of and macroscopically large sensor masses, we can perform broadband searches sensitive to several axion couplings for all axion masses below $m_a\\lesssim 10^{-10}$ eV. We discuss the requirements for current and future mechanical quantum sensors to optimize their sensitivity to these couplings, and obtain sensitivity projections which surpass current sensitivity bounds and very competitive with future experimental proposals.",
+    "authors": [
+     "Louis Hamaide",
+     "Felix Yu"
+    ],
+    "published": "2026-11-27T18:59:59Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp"
+    ]
+   },
+   {
+    "id": "2611.37733",
+    "url": "https://arxiv.org/abs/2611.37733",
+    "title": "Beyond two jets: recovering the CP information of QCD radiation in gluon-fusion $H\\toγγ$ with matrix-element and transformer-learned observables",
+    "abstract": "Violation of charge-parity (CP) symmetry in the Higgs-top interaction leaves an imprint on the jets produced together with the Higgs boson. Parity-odd observables built from the jet momenta isolate the interference between the CP-even ($a_t$) and CP-odd ($b_t$) Higgs-gluon couplings. Existing experimental analyses build such observables from a two-jet system, typically the two jets with the highest transverse momentum. About a third of the selected signal events, however, contain a third reconstructed jet. This raises the question of how much CP information is lost when multijet events are reduced to a two-jet description, which we answer with the Fisher information on $b_t$ in $H\\toγγ$ plus jets production at $\\sqrt{s}=13.6$ TeV. In events with a third hard parton, the two-jet optimal observables evaluated with the two leading jets retain only 41% of the information available in the hard process, and 27% when evaluated on reconstructed jets. We recover part of this information with observables that also use the additional jets: an analytic observable based on the matrix element for Higgs boson production with three jets, and learned observables from two transformer networks, a Particle Transformer and the Lorentz-equivariant L-GATr. In a realistic analysis with backgrounds and systematic uncertainties, the expected 68% CL half-width on $b_t$ at 300 fb$^{-1}$ is 0.263 with the two leading jets, 0.241 with all jets grouped into two, 0.227 with the analytic observable and 0.210 with the learned observables. An analysis based on the two leading jets would therefore need about 56% more integrated luminosity to match the learned observables. Pileup widens the intervals of the optimal and learned observables by 33-36% but leaves their ordering unchanged.",
+    "authors": [
+     "Pratik Kafle",
+     "Kirtimaan Mohan",
+     "Marcel Yanez",
+     "Nityaansh Parekh",
+     "Joey Huston",
+     "Keping Xie"
+    ],
+    "published": "2026-11-27T16:46:34Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp",
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2611.37924",
+    "url": "https://arxiv.org/abs/2611.37924",
+    "title": "Jacobi flavor symmetry from the Siegel boundary",
+    "abstract": "We extend the analysis of residual genus-two Siegel modular symmetries from interior fixed loci to the boundary of the Siegel moduli space, where one or more combinations of the Siegel moduli become large. For each boundary region we determine the surviving modular group, its finite image at level $N=3$ and its action on fields and couplings. At the Klingen cusp, the surviving modular subsymmetry realizes the Jacobi flavor symmetry proposed by Feruglio and Marrone. The shift of the third modulus supplies the Jacobi form automorphy factor, and the Fourier order in this modulus fixes the index. The five Siegel modular forms of weight 1 and level 3 reproduce the four weight-1 Jacobi multiplets of their construction, at indices $0,3,9$ and $12$. At weight 2 their products fix the relative coefficient of two Yukawa structures. At the other boundaries the same Siegel modular forms yield distinct three-family textures. In the two-ray region, where both diagonal imaginary parts are large and the off-diagonal modulus is finite, a model with real Yukawa coefficients fits the quark mass ratios and mixing parameters, with the CKM phase coming entirely from the moduli.",
+    "authors": [
+     "Xiang-Gan Liu"
+    ],
+    "published": "2026-11-27T18:55:13Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "id": "2611.37937",
+    "url": "https://arxiv.org/abs/2611.37937",
+    "title": "Entanglement oscillations from flavour coherence",
+    "abstract": "We investigate the oscillating behaviour of the spin entanglement generated by flavour coherence in $B$-meson decays, as a function of the proper decay time. In $B_s^0\\to J/ψ\\,φ$, its time dependence can be certified even without full spin tomography, with a projected sensitivity exceeding $4σ$ with current LHCb data. For $B_s^0\\toφγ$, photon conversion polarimetry offers prospects for evidence of entanglement oscillations at future $Z$ factories.",
+    "authors": [
+     "J. A. Aguilar-Saavedra",
+     "I. Bachiller Perea"
+    ],
+    "published": "2026-11-27T18:57:31Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "quant-ph"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2611.37496",
+    "url": "https://arxiv.org/abs/2611.37496",
+    "title": "Doubly heavy tetraquark spectroscopy from lattice QCD and efficient distillation using position-space sampling",
+    "abstract": "Doubly heavy tetraquarks, such as the experimentally observed $T_{cc}$ ($cc\\overline{u}\\overline{d}$) and its still unobserved bottom counterpart $T_{bb}$, appear in $DD^*$ and $BB^*$ scattering, respectively, with $I(J^P) = 0(1^+)$. In lattice QCD, these systems can be studied using Lüscher's finite-volume quantization condition, which relates the discrete finite-volume spectrum to the infinite-volume scattering amplitude. An accurate spectrum from the variational method requires a broad basis of interpolating operators, including both bilocal two-meson operators, resembling ``meson molecules'', and local tetraquark operators, suited to compact states. Distillation is efficient for bilocal operators, but the cost of local multiquark operators scales with a high power of the physical volume. We therefore developed a position-space sampling method, in which the contraction is performed in position space, with the smeared propagators evaluated on randomly shifted sparse grids. The random offset yields an unbiased estimator, while the regular grid keeps the variance low. This makes local multiquark operators affordable within distillation. We applied this method on two gauge ensembles at the $\\mathrm{SU}(3)$-flavour-symmetric point with $m_π\\approx 420$ MeV, treating the bottom quark with a relativistic heavy-quark action. For the $DD^*$ system, an operator-importance analysis shows that local tetraquark operators are important for obtaining an accurate finite-volume spectrum, and thus an accurate scattering amplitude. A preliminary $s$-wave Lüscher analysis identifies the $T_{cc}$ as a virtual bound state 17(3) MeV below threshold. In an exploratory study of the $BB^*$ system, we obtain $T_{bb}$ binding energies of around 55 MeV and find evidence for an additional shallow virtual bound state about 2 MeV below threshold.",
+    "authors": [
+     "Andres Stump"
+    ],
+    "published": "2026-11-27T14:09:36Z",
+    "primary": "hep-lat",
+    "cats": [
+     "hep-lat"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2611.37717",
+    "url": "https://arxiv.org/abs/2611.37717",
+    "title": "Enhanced tripartite entanglement near radiation zeroes",
+    "abstract": "We study tripartite entanglement among the two $τ$ spins and the photon polarization in $e^+e^-\\to τ\\barτγ$. The scattering amplitude in the soft-photon approximation vanishes at specific kinematic configurations known as radiation zeros. We show that the next-to-leading soft term also vanishes for opposite $τ$ helicities, leaving mass-dependent amplitudes for equal $τ$ helicities that lead to a strong enhancement of tripartite entanglement. At the radiation zero where the photon is moving nearly perpendicular to the beam, two complementary helicity amplitudes become nearly equal in magnitude, yielding a GHZ-like state. In the full tree-level calculation at Belle-II kinematics, we find $F_3\\simeq0.9985$ near this radiation zero for fixed incoming helicities. Although the differential cross section decreases near the radiation zero, the significant integrated luminosity at Belle-II makes this effect potentially observable.",
+    "authors": [
+     "Haotian Cao",
+     "Frank Petriello"
+    ],
+    "published": "2026-11-27T16:36:48Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "quant-ph"
+    ],
+    "topics": [
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2611.37496",
+    "url": "https://arxiv.org/abs/2611.37496",
+    "title": "Doubly heavy tetraquark spectroscopy from lattice QCD and efficient distillation using position-space sampling",
+    "abstract": "Doubly heavy tetraquarks, such as the experimentally observed $T_{cc}$ ($cc\\overline{u}\\overline{d}$) and its still unobserved bottom counterpart $T_{bb}$, appear in $DD^*$ and $BB^*$ scattering, respectively, with $I(J^P) = 0(1^+)$. In lattice QCD, these systems can be studied using Lüscher's finite-volume quantization condition, which relates the discrete finite-volume spectrum to the infinite-volume scattering amplitude. An accurate spectrum from the variational method requires a broad basis of interpolating operators, including both bilocal two-meson operators, resembling ``meson molecules'', and local tetraquark operators, suited to compact states. Distillation is efficient for bilocal operators, but the cost of local multiquark operators scales with a high power of the physical volume. We therefore developed a position-space sampling method, in which the contraction is performed in position space, with the smeared propagators evaluated on randomly shifted sparse grids. The random offset yields an unbiased estimator, while the regular grid keeps the variance low. This makes local multiquark operators affordable within distillation. We applied this method on two gauge ensembles at the $\\mathrm{SU}(3)$-flavour-symmetric point with $m_π\\approx 420$ MeV, treating the bottom quark with a relativistic heavy-quark action. For the $DD^*$ system, an operator-importance analysis shows that local tetraquark operators are important for obtaining an accurate finite-volume spectrum, and thus an accurate scattering amplitude. A preliminary $s$-wave Lüscher analysis identifies the $T_{cc}$ as a virtual bound state 17(3) MeV below threshold. In an exploratory study of the $BB^*$ system, we obtain $T_{bb}$ binding energies of around 55 MeV and find evidence for an additional shallow virtual bound state about 2 MeV below threshold.",
+    "authors": [
+     "Andres Stump"
+    ],
+    "published": "2026-11-27T14:09:36Z",
+    "primary": "hep-lat",
+    "cats": [
+     "hep-lat"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2611.37733",
+    "url": "https://arxiv.org/abs/2611.37733",
+    "title": "Beyond two jets: recovering the CP information of QCD radiation in gluon-fusion $H\\toγγ$ with matrix-element and transformer-learned observables",
+    "abstract": "Violation of charge-parity (CP) symmetry in the Higgs-top interaction leaves an imprint on the jets produced together with the Higgs boson. Parity-odd observables built from the jet momenta isolate the interference between the CP-even ($a_t$) and CP-odd ($b_t$) Higgs-gluon couplings. Existing experimental analyses build such observables from a two-jet system, typically the two jets with the highest transverse momentum. About a third of the selected signal events, however, contain a third reconstructed jet. This raises the question of how much CP information is lost when multijet events are reduced to a two-jet description, which we answer with the Fisher information on $b_t$ in $H\\toγγ$ plus jets production at $\\sqrt{s}=13.6$ TeV. In events with a third hard parton, the two-jet optimal observables evaluated with the two leading jets retain only 41% of the information available in the hard process, and 27% when evaluated on reconstructed jets. We recover part of this information with observables that also use the additional jets: an analytic observable based on the matrix element for Higgs boson production with three jets, and learned observables from two transformer networks, a Particle Transformer and the Lorentz-equivariant L-GATr. In a realistic analysis with backgrounds and systematic uncertainties, the expected 68% CL half-width on $b_t$ at 300 fb$^{-1}$ is 0.263 with the two leading jets, 0.241 with all jets grouped into two, 0.227 with the analytic observable and 0.210 with the learned observables. An analysis based on the two leading jets would therefore need about 56% more integrated luminosity to match the learned observables. Pileup widens the intervals of the optimal and learned observables by 33-36% but leaves their ordering unchanged.",
+    "authors": [
+     "Pratik Kafle",
+     "Kirtimaan Mohan",
+     "Marcel Yanez",
+     "Nityaansh Parekh",
+     "Joey Huston",
+     "Keping Xie"
+    ],
+    "published": "2026-11-27T16:46:34Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp",
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2611.36663",
+    "url": "https://arxiv.org/abs/2611.36663",
+    "title": "Borrowed Models & Synthetic Pre-Training: Efficient Alternatives to Domain-Specific Foundation Models",
+    "abstract": "Large-scale pre-trained foundation models can facilitate the process of training task-specific models in scientific research, but many downstream tasks still lack a suitable in-domain foundation model. In these settings, possible strategies include 1) borrowing large foundation models trained on billions of physics examples from another domain or 2) pre-training lightweight models using several thousand examples of cheaply-generated synthetic data designed to approximately reflect the target domain. We assess these two strategies on an astrophysical regression task and a cosmological regression task. We find that when fine-tuning datasets are very limited ($\\lesssim\\hspace{-0.3em}100$ or fewer samples), both of these strategies can outperform training from scratch. The astrophysical task generally benefits more from the large-scale out-of-domain physics foundation models as a backbone, while the cosmological task benefits more from the lightweight synthetic pre-trainings.",
+    "authors": [
+     "Jianhao Wu",
+     "Vinicius Mikuni",
+     "Benjamin Nachman",
+     "Mariel Pettee"
+    ],
+    "published": "2026-11-26T21:38:57Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "astro-ph.CO",
+     "astro-ph.GA",
+     "astro-ph.IM",
+     "hep-ph"
+    ],
+    "topics": [
+     "ml-hep",
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36751",
+    "url": "https://arxiv.org/abs/2611.36751",
+    "title": "Gauge Fields in Neural Network Field Theory",
+    "abstract": "We extend the neural network field theory correspondence, which has been used to realize scalar fields and fermions as ensembles of random neural networks, to the setting of Abelian gauge fields. Free Maxwell theory is engineered using a vector of single-layer networks with cosine activations and a parameter density which reproduces the Maxwell correlation functions. Gauge invariance and the transformation of the gauge field $A^μ$ under spacetime rotations are recovered by correlating input and output weights, while retaining statistical independence of neurons. We present numerical simulations using this neural network realization, intrinsically in the continuum rather than on the lattice, finding agreement between simulated observables and exact results.",
+    "authors": [
+     "Christian Ferko",
+     "Daniel C. Hackett",
+     "James Halverson"
+    ],
+    "published": "2026-11-27T00:38:53Z",
+    "primary": "hep-th",
+    "cats": [
+     "hep-th",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2611.37503",
+    "url": "https://arxiv.org/abs/2611.37503",
+    "title": "Local conditional information in anomalous diffusion beyond second-order statistics: A masked generative measurement",
+    "abstract": "The relation between the increments of a stochastic trajectory is commonly described by second-order statistics, but for non-Gaussian processes it extends beyond correlations. We define local conditional information as a general measure of this relation: the expected score improvement that a trajectory's neighborhood provides for a hidden stretch of increments. It decomposes into a second-order part given by kriging (Gaussian-process regression) and a remainder beyond second order. To estimate it without assuming a generating mechanism, we train conditional generative models by masked learning to reconstruct hidden stretches from their neighbors. Under a strictly proper scoring rule, the estimate is a lower bound on the true information, so any excess over kriging's gain establishes information beyond second order. For seven diffusion processes, the estimate reproduces kriging's gain for the Gaussian ones and recovers 75%-99% of the information beyond second order that follows from the non-Gaussian mechanisms. Brownian motion and two Brownian-yet-non-Gaussian processes have identical second-order statistics, yet a single neighbor on either side of each hidden stretch raises the accuracy of assigning single trajectories to their process from 62% to 94%. On experimental trajectories of receptors in the membrane of living cells, for which no mechanism is assumed, the estimated information lies almost entirely beyond second order. A general theory reveals the origin of the local conditional information beyond second order: a state of the particle or of its surroundings that persists in time, such as a diffusivity or a velocity. The learned conditional densities also enable unsupervised trajectory segmentation without changepoint labels, which we apply to experimental trajectories of quantum dots transported by kinesin motors.",
+    "authors": [
+     "Yu Zhang",
+     "Zihan Huang"
+    ],
+    "published": "2026-11-27T14:13:07Z",
+    "primary": "physics.bio-ph",
+    "cats": [
+     "physics.bio-ph",
+     "cond-mat.soft",
+     "cs.LG",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2611.37934",
+    "url": "https://arxiv.org/abs/2611.37934",
+    "title": "A Quantum Duality for Grokking Transformers",
+    "abstract": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chaos-style analysis of Grokking in Transformer training dynamics. In particular, we introduce $\\underline{E}$qual-$\\underline{T}$ime-$\\underline{O}$rdered $\\underline{C}$orrelator (ETOC) to characterize the memorization-generalization transitions in Grokking. Our key insight is - ETOC predicts and locates Grokking during training, with key-key changes $\\textit{right before}$ Grokking and query-key changes $\\textit{right after}$ Grokking. This provides precise characterizations and effective detections of Grokking in real time. Numerical results on modular addition and multiplication tasks corroborate with our theory.",
+    "authors": [
+     "Yu-An Chen",
+     "Henry Liao",
+     "Jerry Yao-Chieh Hu"
+    ],
+    "published": "2026-11-27T18:56:43Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cond-mat.dis-nn",
+     "cs.AI",
+     "hep-th",
+     "quant-ph"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2611.37669",
+    "url": "https://arxiv.org/abs/2611.37669",
+    "title": "BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection",
+    "abstract": "Risk assessment on networked entities is essential for credit rating and graph anomaly detection. Traditional tabular approaches focus on isolated node features, overlooking historical transitions and relational context. Graph-based techniques, particularly Graph Neural Networks (GNNs), advance node-level modeling using relational information. However, in real-world benchmarks, topologies span reconstructed bank exposures and heterophilous, disconnected anomaly graphs under shifting priors. Existing GNN and graph-flattening methods, though effective in some scenarios, struggle to separate informative edges from noise. To address these challenges, we propose a novel framework, Bank Rating with Calibrated Ensembles (BRACE), decoupling views from calibrated decisions. Specifically, our approach pairs tabular foundation priors with convex log-score pooling under uncertain graph quality. Banking panels are first converted into ego and historical-transition views, whereas static anomaly graphs form ego, relational, and deflated Beta wavelet views in \\emph{BRACE-Ultra}. Then we cross-fit tabular foundation models, plus cutoff-realigned historical heads on panels, gating views via KKT-certified log-score pooling. Furthermore, bias-corrected temperature scaling, panel MAP-EM, and F1-aligned decoding calibrate imbalanced decisions. Experiments on interbank rating and four anomaly graphs demonstrate that our approach outperforms state-of-the-art models. Additionally, U.S.\\ Call Report transfer and controlled edge-rewiring tests validate BRACE's robustness and practical applicability. Code: https://github.com/AI4DataSynth/BRACE.",
+    "authors": [
+     "Zihe Wei",
+     "Zilong Yang",
+     "Sheng Xiang"
+    ],
+    "published": "2026-11-27T16:06:34Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.SI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.37801",
+    "url": "https://arxiv.org/abs/2611.37801",
+    "title": "Generating Graphs for a Reason: Explanation-Conditioned Adapters for Discrete Flow Matching",
+    "abstract": "Generative models based on discrete flow matching can now efficiently produce molecular graphs for a specified target property. The properties of a graph often result from particular structural motifs within it. However, since different motifs can lead to the same property value, conditioning on the value alone offers no control over which of them a generated graph contains. For predictive models, such motifs can be identified using methods from explainable artificial intelligence (XAI), a field that aims to explain why a model makes a given prediction. In this work, we use the explanations of a self-explaining graph neural network to inform the generation, so that a graph can be requested not only for a target property value but also for the structural concept through which it reaches that value. For this purpose, we propose an adapter-based approach, in which a pretrained discrete flow matching model is kept frozen and receives the property and the concept through separate trainable adapters. New conditions can thereby be added to the same pretrained generator at the cost of training one adapter each. To satisfy both conditions at once, we additionally apply Feynman-Kac steering, which discards unpromising candidates during generation. On a synthetic dataset with known structure-property relationships, the adapters and steering together raise the share of generated graphs that satisfy both conditions from 4% for the unconditional base model to 54%. We believe that our approach extends the role of explanations from interpreting predictive models to controlling generative ones, making it possible to generate graphs that exhibit a target property for a known structural reason.",
+    "authors": [
+     "Jonas Teufel",
+     "Clemens Binz",
+     "Pascal Friederich"
+    ],
+    "published": "2026-11-27T17:34:22Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36621",
+    "url": "https://arxiv.org/abs/2611.36621",
+    "title": "How Well Do Clinical Foundation Models Leverage Structured Health Data and Waveforms?",
+    "abstract": "Multimodal Medical Large Language Models (MedLLMs) are increasingly being explored in various healthcare settings. So far, existing efforts have predominantly focused on integrating structured electronic health records (EHR) with medical imaging and text data. However, relatively little is known about the capability of such models to jointly leverage paired EHR data and physiological waveforms. This is particularly important given the broad real-world usage and availability of waveforms for diagnosis, monitoring, and risk assessment. In this work, WavEHR, we perform a systematic evaluation of open-source MedLLMs in this underexplored yet clinically relevant multimodal setting. We leverage two large-scale, publicly available patient datasets containing complementary ECG and PPG waveform modalities and examine conditional modality lift, i.e., the change in task performance when waveform inputs are added to EHR-only baselines. We find that the lift is inconsistent: open-source MedLLMs exhibit varied multimodal integration capabilities across EHR and waveform data. Further, we conduct counterfactual analyses to disentangle the contribution of the physiological information from the addition of an input modality. Additionally, through layer-wise attention analysis and linear probing of intermediate representations, we find that MedLLMs generally allocate more attention to EHR text inputs than to waveform tokens, and that waveform-directed attention does not consistently align with performance gains. Finally, we investigate multimodal in-context learning as a training-free adaptation strategy and find that a few labeled waveform-EHR examples can improve multimodal performance. Overall, WavEHR provides a systematic characterization of MedLLMs' ability to jointly leverage EHR data and waveforms, highlighting limitations and identifying opportunities for better multimodal learning.",
+    "authors": [
+     "Megha Thukral",
+     "Yusuf Ali",
+     "Harish Haresamudram",
+     "Shruthi K. Hiremath",
+     "Katrin Hänsel",
+     "Zsolt Kira",
+     "Thomas Plötz"
+    ],
+    "published": "2026-11-26T20:24:57Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36634",
+    "url": "https://arxiv.org/abs/2611.36634",
+    "title": "Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models",
+    "abstract": "Diffusion models have become the industry standard for image and video generation, with properties such as parallel decoding and bidirectional context distinguishing them from classical autoregressive alternatives. Diffusion language models (DLMs) bring the same principles to text, and recent models are competitive with autoregressive ones on code and mathematical reasoning. Sparse mixture-of-experts (MoE) variants such as the LLaDA series make these models more practical, offering large-model quality at a fraction of the per-token compute. On memory-constrained GPUs such as 12 GB consumer cards, however, the ~32 GB of expert weights do not fit, and each of the dozens of denoising steps reloads them from host memory. Weight transfer, not compute, then dominates generation time. We identify two properties of iterative denoising that make most of this cost avoidable: between consecutive steps, per-token hidden states barely change (cosine similarity 0.97), and each layer routes to nearly the same set of experts (Jaccard overlap 0.94-0.97). We exploit this temporal locality with three mechanisms: per-expert output caching that skips unchanged tokens, temporal weight prefetching driven by previous-step routing, and a CPU SwiGLU fallback for misses. Across two LLaDA-mini models, two GPU architectures (L40S and A6000), and seven benchmarks, the combined system is a median 9x faster end-to-end than HF Accelerate at a 12 GB budget, with task accuracy preserved within run-to-run variance.",
+    "authors": [
+     "Vikhyath Kothamasu",
+     "Sandeep Kumar",
+     "Deepika Palagani"
+    ],
+    "published": "2026-11-26T20:43:51Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CL"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36663",
+    "url": "https://arxiv.org/abs/2611.36663",
+    "title": "Borrowed Models & Synthetic Pre-Training: Efficient Alternatives to Domain-Specific Foundation Models",
+    "abstract": "Large-scale pre-trained foundation models can facilitate the process of training task-specific models in scientific research, but many downstream tasks still lack a suitable in-domain foundation model. In these settings, possible strategies include 1) borrowing large foundation models trained on billions of physics examples from another domain or 2) pre-training lightweight models using several thousand examples of cheaply-generated synthetic data designed to approximately reflect the target domain. We assess these two strategies on an astrophysical regression task and a cosmological regression task. We find that when fine-tuning datasets are very limited ($\\lesssim\\hspace{-0.3em}100$ or fewer samples), both of these strategies can outperform training from scratch. The astrophysical task generally benefits more from the large-scale out-of-domain physics foundation models as a backbone, while the cosmological task benefits more from the lightweight synthetic pre-trainings.",
+    "authors": [
+     "Jianhao Wu",
+     "Vinicius Mikuni",
+     "Benjamin Nachman",
+     "Mariel Pettee"
+    ],
+    "published": "2026-11-26T21:38:57Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "astro-ph.CO",
+     "astro-ph.GA",
+     "astro-ph.IM",
+     "hep-ph"
+    ],
+    "topics": [
+     "ml-hep",
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36758",
+    "url": "https://arxiv.org/abs/2611.36758",
+    "title": "Compressing Collections of Trees with Decision Equivalence",
+    "abstract": "Decision trees with binary leaves are fundamental building blocks in classical machine learning. While individual trees can be used as strong interpretable classifiers, they frequently serve as members of large collections instead: primarily as components of powerful ensembles, but also as one of the few model classes for which the entire set of near-optimal models (the Rashomon set) can be analyzed. Both types of collections are often more complex than necessary, because there are many decision tree representations for the same decision boundary, imposing unnecessary computational costs in ensembles and complicating theoretical work on Rashomon sets. We propose methods to reduce collections of trees to a subset representing each unique decision boundary in the collection, with each tree in its sparsest equivalent form. In so doing, we improve the scalability of removing provably redundant classifiers in a Rashomon set. We also compress many shallow Adaboost ensembles by >15% of their total number of leaves, while exactly preserving the models' decisions and probability estimates on any possible observation. These methods allow practitioners to run more efficient computations over compressed collections of trees and remove arbitrary complexity when analyzing and understanding them.",
+    "authors": [
+     "Hayden McTavish",
+     "Jon Donnelly",
+     "Margo Seltzer",
+     "Cynthia Rudin"
+    ],
+    "published": "2026-11-27T00:55:30Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36759",
+    "url": "https://arxiv.org/abs/2611.36759",
+    "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+    "abstract": "Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used only after clinical symptoms appear. Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool. EEG foundation models (EEG-FMs), pre-trained on large-scale unlabeled datasets, offer the prospect of learning representations that generalize across individuals. However, their effectiveness on AD-related tasks remains largely unexplored. In this work, we benchmark six state-of-the-art EEG-FMs against a deep learning model trained from scratch. Using a minimal preprocessing pipeline and subject-independent cross-validation, we evaluate model performance across four levels of difficulty: basic brain states (eyes open/closed), AD detection (classification between AD and control), AD-relevant cognitive task dynamics (executive function, attention and short-term/working memory) and subtle pre-symptomatic genetic risk associated with the ApoE-ε4 allele. We consider both full fine-tuning and head-only settings. Several EEG-FMs recover brain states and working-memory load, demonstrating strong transferability. Several models also retain these representations under head-only training. In contrast, prediction of genetic risk remains at chance level across all evaluated models. These findings establish that EEG-FMs can capture AD-relevant functional and pathological signals across unseen individuals and support their further evaluation as scalable biomarkers of AD diagnosis and disease progression in early-stage AD trials.",
+    "authors": [
+     "Konstantinos Barmpas",
+     "Na Lee",
+     "Yannis Panagakis",
+     "Nikolaos Laskaris",
+     "Shibeshih Mitiku Belachew",
+     "Dimitrios A. Adamos",
+     "Stefanos Zafeiriou"
+    ],
+    "published": "2026-11-27T01:00:10Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "cs.HC"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2611.36810",
+    "url": "https://arxiv.org/abs/2611.36810",
+    "title": "ESFM: Reconstructing Unbalanced Dynamics via Reduction and Extended-Space Flow Matching",
+    "abstract": "Biological population dynamics are often unbalanced, involving simultaneous changes in cellular states and population abundance. Existing unbalanced flow-matching methods typically rely on cone geometry-based loss formulations. While mathematically consistent, these formulations often induce biologically unfavorable state evolutions. We propose Extended Space Flow Matching (ESFM), which lifts unbalanced dynamics into conservative transport in an extended space of state and log mass. This jointly models state transitions and abundance changes as a single conservative process, enabling prescribed conditional paths to be integrated with compatible endpoint couplings and simulation-free flow matching objectives. For linear interpolation of state and log mass, ESFM admits an analytical reduction to a tractable optimal transport formulation. On synthetic and real single-cell snapshot datasets, ESFM accurately predicts both state and abundance dynamics. Extended space formulations thus offer a flexible, biologically preferred framework for unbalanced flow matching.",
+    "authors": [
+     "Ruoyu Wang",
+     "Xinyu Wang",
+     "Tiejun Li"
+    ],
+    "published": "2026-11-27T02:32:01Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "q-bio.GN"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36830",
+    "url": "https://arxiv.org/abs/2611.36830",
+    "title": "Scaling Context Down for On-Device Tabular Foundation Models",
+    "abstract": "Tabular foundation models (TFMs) make predictions through in-context learning by conditioning on labelled examples supplied at inference time. Processing this context can strain compute and memory on constrained devices. We ask whether a TFM needs its full context, or whether a small fraction can retain most predictive performance. We evaluate three pretrained TFMs (TabPFN v2.6, TabPFN v3, and TabICL v2) on 32 TabArena classification tasks. Reducing the context to 128 examples keeps a majority of model-task evaluations within five AUC percentage points of full context, using less than 2% of the full context for the median task. The three models agree strongly on which tasks are most sensitive. We profile these 128-example runs on a MacBook Air M2 (24GB). All complete, while 12 full-context runs hit memory or time limits. For TabICL v2, among completed comparisons, the reduced context runs faster, in only 14.4% of the full-context time and 32.1% of its peak memory (medians). These results reframe deployment from how much context a model can accept to how much a task needs, while motivating the next question of which examples are worth retaining.",
+    "authors": [
+     "Shuting Luo",
+     "Henry Xiao",
+     "Luiz Pizzato",
+     "Ruth A. Oliver"
+    ],
+    "published": "2026-11-27T03:01:01Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36884",
+    "url": "https://arxiv.org/abs/2611.36884",
+    "title": "HINT-AD: Hierarchical and Interpretable Transformer for Speech-Based Alzheimer's Disease Staging and Marker Discovery",
+    "abstract": "Speech-based studies of cognitive impairment often distinguish patients from cognitively normal controls. We study cross-sectional staging within mild cognitive impairment (MCI): can a picture description distinguish an early MCI (eMCI) label from a late MCI (lMCI) label at the same assessment? HINT-AD uses marker-specific queries to retrieve acoustic evidence and transcript spans. Four successive stages carry phonological, syntactic, semantic, and cognitive-linguistic evidence forward, so a discourse marker can be interpreted alongside the words and pauses that precede it. We studied 420 English and Mandarin recordings from 218 participants. Because the speech cohorts lack independently adjudicated substages, we transferred labels from the Alzheimer's Disease Neuroimaging Initiative (ADNI) using age, sex, and Mini-Mental State Examination scores. HINT-AD classifies the transferred stage from speech alone. Spanish readings and synthetic Mandarin recordings were used only for training. On real, participant-disjoint holdouts, mean ROC-AUC was 0.77 in each language, compared with 0.67 in English and 0.73 in Mandarin for the strongest speech baselines. For eMCI, average precision was 0.65 and 0.67, respectively, and macro F1 was 0.62 in both. Participant-bootstrap 95% intervals for ROC-AUC were 0.65-0.87 in English and 0.53-0.97 in Mandarin. Masking phonology produced the largest ROC-AUC loss in English, while masking semantics did so in Mandarin. Semantic markers had the strongest positive SHAP attributions in both languages. These findings identify candidate markers of current stage. Their prognostic value requires longitudinal testing against subsequent clinical progression.",
+    "authors": [
+     "Yang Han",
+     "Jacqueline CK Lam",
+     "Victor OK Li",
+     "Lawrence YL Cheung"
+    ],
+    "published": "2026-11-27T04:29:25Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36912",
+    "url": "https://arxiv.org/abs/2611.36912",
+    "title": "Symmetry Slippage in Equivariant ML: Creation, Computation, and Corrections",
+    "abstract": "Symmetry-based inductive biases are prevalent throughout machine learning for science and beyond. Often, the symmetries realized by an architecture differ from those prescribed. This mismatch can occur in two ways: when prescribed symmetries are not realized (under-equivariance) and when non-prescribed symmetries are realized; we call this symmetry slippage. Although famous examples of symmetry slippage abound, a systematic study of its origin, estimation, and corrections has yet to exist. This work aims to initiate such a study. We formulate symmetry slippage in terms of subarchitectural decompositions, and use this framing to identify three common mechanisms by which contemporary techniques can unintentionally create it. These creation mechanisms recover the familiar examples, theoretically ground popular heuristics, and identify symmetry slippage across nine active research areas. While we find that guaranteeing an absence of symmetry slippage is hard in general, we prove conditions under which our decomposition framing is exact. We use this result to exactly compute, for the first time, the realized symmetries of a classical family subsuming e.g. convolutional architectures. Finally, we study grippage encodings (GEs), simple symmetry-correcting features that restore expressivity. We find that GEs improve empirical performance across our nine case studies.",
+    "authors": [
+     "Jacob Hume",
+     "Jacob Bamberger",
+     "Michael Bronstein"
+    ],
+    "published": "2026-11-27T05:20:31Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.36924",
+    "url": "https://arxiv.org/abs/2611.36924",
+    "title": "Direction-Adaptive Haar Framelets on Graphs",
+    "abstract": "Haar framelets on graphs extract local differences at different scales by comparing signals from children of the same parent, but building a tree from edge connectivity alone can assign adjacent nodes with markedly different features to different parents, making these differences hard to capture in the finest-scale high-pass responses. Inspired by how classical directional wavelets analyze local variation in rotated coordinates, we propose direction-adaptive Haar framelets on graphs (DAHF), a framework that changes what Haar compares at each scale by adapting the partition tree. DAHF learns candidate directions from feature differences between adjacent nodes and builds the partition tree level by level, favoring structurally admissible groupings in which feature variation within the parent is concentrated along one direction. Following PEGFAN's Haar construction, the complete transform preserves the input signal's energy and supports exact reconstruction, and its node responses are permutation equivariant when the nodes and partition tree are relabeled together. For two stripe signals on a periodic grid, the fraction of energy entering the finest-scale high-pass band rises from about 43%-47% with PEGFAN using the Paris clustering method built into the authors' example code (Paris-PEGFAN) to 85%-86% with DAHF. Across nine node classification datasets, DAHF achieves an average accuracy of 69.09%, ranking first among the methods compared and exceeding preset Paris-PEGFAN by 0.75 percentage points.",
+    "authors": [
+     "Zehua Fang",
+     "Xiaosheng Zhuang"
+    ],
+    "published": "2026-11-27T05:37:29Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.37018",
+    "url": "https://arxiv.org/abs/2611.37018",
+    "title": "A Mutual Information Perspective on Combining Sample-Wise and Feature-Wise Contrastive Learning",
+    "abstract": "Contrastive representation learning typically contrasts corresponding samples across two views, as in InfoNCE. However, the mutual information bound of sample-wise InfoNCE is limited by the number of negative samples and does not explicitly discourage redundancy across features. To address these issues, we study sample-wise and feature-wise contrastive learning through a common mutual information formulation to understand how to combine them. Our analysis of the feature axis reveals an additional penalty arising from the dependence and non-exchangeability of feature channels and motivates feature standardization before contrastive matching. The two objectives are complementary: the sample-wise objective distinguishes inputs, while the feature-wise objective promotes informative, non-redundant features. We prove that the mutual information captured along either axis lower-bounds the mutual information between the full embedding matrices, providing a principled basis for combining the two objectives. Our extensive experiments across image representation learning and cross-modal retrieval demonstrate that the combined objective improves over either objective alone and outperforms existing self-supervised learning methods in frozen-representation evaluations.",
+    "authors": [
+     "Mahdi Beitollahi",
+     "Mehdi Setayesh",
+     "Mohammad Hossein Moslemi",
+     "Hongliang Li",
+     "Zhitang Chen"
+    ],
+    "published": "2026-11-27T07:25:13Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.CV",
+     "cs.IT",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2611.37044",
+    "url": "https://arxiv.org/abs/2611.37044",
+    "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+    "abstract": "Tissue function emerges from the spatial organization of cells across multiple scales. Local interactions shape the state of each cell, and their collective effects give rise to multicellular structures. Spatial transcriptomics (ST) now profiles millions of cells at known coordinates, making it possible to learn this organization from data. Most existing pre-training methods, however, focus on masked reconstruction at fixed masking rates to learn representations. Others generate cells autoregressively along an order that tissue does not have. Here we present SUDOKU, a spatial foundation model that learns tissue organization through spatial discrete denoising. SUDOKU represents cell states with a hierarchical vocabulary, and learns the distribution of hidden cell states given spatial context across a full masking range. This conditional formulation captures dependencies from local cellular interactions to coherent multicellular configurations without imposing a predefined order, and naturally unifies representation and generation as two inference regimes under full and partial observation. Pre-trained on a rigorously quality-controlled corpus of 49 million cells from 12 organs across human and mouse, SUDOKU outperforms existing pre-trained models and specialized methods on niche retrieval, multi-scale clustering, spatial generation and immune-recruitment prediction, taking a step toward a virtual tissue model built from ST data.",
+    "authors": [
+     "Mo Chen",
+     "Junjie Pang",
+     "Adi Lin",
+     "Erpai Luo",
+     "Zhen Li",
+     "Yuxiang Li",
+     "Tao Qin",
+     "Haiguang Liu",
+     "Xuegong Zhang",
+     "Shaoshuai Li",
+     "Lei Wei",
+     "Qijin Yin"
+    ],
+    "published": "2026-11-27T08:07:36Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "q-bio.GN"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2611.37081",
+    "url": "https://arxiv.org/abs/2611.37081",
+    "title": "Explainable AI for Olympic Medal Prediction: A Two-Level Framework for Temporal Generalization and Sport-Specific Advantage",
+    "abstract": "Olympic medal prediction requires not only accurate forecasting but also an understanding of how national capacity is translated into sport-specific success. We propose a temporally validated and explainable two-level framework linking national medal capacity with sport-specific advantage. Module A models national medal attainment and conditional medal accumulation, while Module B extends the analysis to NOC--Games--Sport outcomes using sport-specific participation, resource allocation, and competitive history. Models are selected under expanding-window validation and evaluated on the withheld Paris 2024 Games. The national classifier achieves AP=0.9464, and the complete two-stage system attains an end-to-end RMSE of 2.659 medals, reducing RMSE by 18.3% relative to previous-Games persistence. At the sport level, AP improves from 0.5172 to 0.7809 relative to previous-Games persistence. SHAP analysis shows that delegation characteristics are particularly informative for medal attainment, historical competitive capacity for medal accumulation, and sport-specific allocation and history for sport-level success. Nonlinear responses further reveal multi-level capacity thresholds in GDP, delegation size, and sport-specific participation. $k$-means country profiling combined with profile-centered SHAP analysis shows that higher- and intermediate-capacity profiles exhibit distinct relative advantages across sports. The framework provides an interpretable basis for benchmarking national sporting capacity and understanding how resources are converted into competitive advantage.",
+    "authors": [
+     "Yawen Lai",
+     "Jing Wei",
+     "Yong Zhou"
+    ],
+    "published": "2026-11-27T08:41:54Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2611.37414",
+    "url": "https://arxiv.org/abs/2611.37414",
+    "title": "Transferring Dense Response Contrasts to Distinguish Unseen Perturbations",
+    "abstract": "Predicting how unseen perturbations alter gene expression is essential for prioritizing biological experiments. Through a systematic analysis of single-cell perturbation prediction, we show that post-perturbation expression changes combine each target gene's typical response across perturbations with the perturbation-specific effect on that gene. Capturing only the first component via a training-only gene prior (assigning each target gene its majority training label) already attains a differential-expression (DE) Macro-F1 of 0.8814, surpassing every language-model and expression-based predictor we evaluate. LLM mechanistic reasoning stays near chance within each gene. Prompt ablations show that retrieval LLMs instead rely on outcomes of related training perturbations rather than biological text, yet retrieving a few sparse binary labels ignores dense continuous responses across training pairs and often overrides reliable priors. Meanwhile, our error decomposition shows that direct predictive and generative models misestimate gene means or contrast amplitudes, while learned similarity-based transfer still falls well below the gene prior on DE. We introduce RELAY, a lightweight non-LLM method that anchors on training gene means, transfers dense signed and magnitude contrasts over a biological knowledge kernel, and maps them to calibrated DE and direction-of-change (DIR) decisions. Across the four PerturbQA cell lines, RELAY outperforms every baseline, reaching DE and DIR Macro-F1 of 0.8941 and 0.8722 and improving within-gene balanced accuracy by 4.65 and 4.41 percentage points over the strongest baseline. RELAY also outperforms competing predictors on an unseen cell line and best discriminates unseen chemical compounds while nearly matching the gene prior globally. Code: https://github.com/Cyto-System/Cyto.Perturbation.",
+    "authors": [
+     "Haoran Zheng",
+     "Sheng Yin",
+     "Yunlong Bie",
+     "Qiuyi Li",
+     "Yuan He",
+     "Yong Zhang",
+     "Yan Gao",
+     "Ziqing Deng",
+     "Tao Qin",
+     "Yuxiang Li",
+     "Haiguang Liu",
+     "Qijin Yin",
+     "Shaoshuai Li"
+    ],
+    "published": "2026-11-27T13:11:37Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2611.36759",
+    "url": "https://arxiv.org/abs/2611.36759",
+    "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+    "abstract": "Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used only after clinical symptoms appear. Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool. EEG foundation models (EEG-FMs), pre-trained on large-scale unlabeled datasets, offer the prospect of learning representations that generalize across individuals. However, their effectiveness on AD-related tasks remains largely unexplored. In this work, we benchmark six state-of-the-art EEG-FMs against a deep learning model trained from scratch. Using a minimal preprocessing pipeline and subject-independent cross-validation, we evaluate model performance across four levels of difficulty: basic brain states (eyes open/closed), AD detection (classification between AD and control), AD-relevant cognitive task dynamics (executive function, attention and short-term/working memory) and subtle pre-symptomatic genetic risk associated with the ApoE-ε4 allele. We consider both full fine-tuning and head-only settings. Several EEG-FMs recover brain states and working-memory load, demonstrating strong transferability. Several models also retain these representations under head-only training. In contrast, prediction of genetic risk remains at chance level across all evaluated models. These findings establish that EEG-FMs can capture AD-relevant functional and pathological signals across unseen individuals and support their further evaluation as scalable biomarkers of AD diagnosis and disease progression in early-stage AD trials.",
+    "authors": [
+     "Konstantinos Barmpas",
+     "Na Lee",
+     "Yannis Panagakis",
+     "Nikolaos Laskaris",
+     "Shibeshih Mitiku Belachew",
+     "Dimitrios A. Adamos",
+     "Stefanos Zafeiriou"
+    ],
+    "published": "2026-11-27T01:00:10Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "cs.HC"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2611.36762",
+    "url": "https://arxiv.org/abs/2611.36762",
+    "title": "LEvITAS: An Operator-Theoretic Variational model for Generative Modeling and Structured Synthesis",
+    "abstract": "We introduce LEvITAS (Latent Space Elevation and Iterative Topological Approximation System), a generalized variational lifting framework for structure preserving probabilistic evolution in generative modeling. It formulates generative systems through measurable lifting projection operators, structure preserving refinement maps, and variational objectives over probability measures and trajectories. An intermediate synthetic structure space between latent and observable representations enables explicit geometric, temporal, semantic, and topological constraints during probabilistic evolution. LEvITAS unifies operator theoretic lifting, variational dynamics, Wasserstein transport, measure valued evolution, and continuum probability flows. We establish stability and convergence of lifted trajectories and variational refinements, alongside probability preservation, weak stability, transport geometric properties, and continuum formulations encompassing continuity equations, Fokker Planck dynamics, and Wasserstein gradient flows. Major generative architectures, including GANs, VAEs, diffusion models, normalizing flows, and energy based models, emerge as constrained reductions of the LEvITAS. We evaluate LEvITAS across heterogeneous biomedical modalities, including laparoscopic imaging, ultrasound phenotyping, multiomics, genomic morphological representations, and multimodal clinical data. Empirical analyses demonstrate preservation of dominant latent organization, cross modal relationships, and distributional characteristics between observed and generated representations. These findings establish LEvITAS as a unified foundational mathematical generative model connecting latent representations, measurable operators, variational refinement, optimal transport, and continuum dynamics within a common framework for structure preserving probabilistic generation.",
+    "authors": [
+     "Lokendra S. Thakur",
+     "James Dale Berry"
+    ],
+    "published": "2026-11-27T01:03:58Z",
+    "primary": "math.AT",
+    "cats": [
+     "math.AT",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2611.37044",
+    "url": "https://arxiv.org/abs/2611.37044",
+    "title": "Sudoku: Understanding Spatial Organization of Tissue by Learning to Generate",
+    "abstract": "Tissue function emerges from the spatial organization of cells across multiple scales. Local interactions shape the state of each cell, and their collective effects give rise to multicellular structures. Spatial transcriptomics (ST) now profiles millions of cells at known coordinates, making it possible to learn this organization from data. Most existing pre-training methods, however, focus on masked reconstruction at fixed masking rates to learn representations. Others generate cells autoregressively along an order that tissue does not have. Here we present SUDOKU, a spatial foundation model that learns tissue organization through spatial discrete denoising. SUDOKU represents cell states with a hierarchical vocabulary, and learns the distribution of hidden cell states given spatial context across a full masking range. This conditional formulation captures dependencies from local cellular interactions to coherent multicellular configurations without imposing a predefined order, and naturally unifies representation and generation as two inference regimes under full and partial observation. Pre-trained on a rigorously quality-controlled corpus of 49 million cells from 12 organs across human and mouse, SUDOKU outperforms existing pre-trained models and specialized methods on niche retrieval, multi-scale clustering, spatial generation and immune-recruitment prediction, taking a step toward a virtual tissue model built from ST data.",
+    "authors": [
+     "Mo Chen",
+     "Junjie Pang",
+     "Adi Lin",
+     "Erpai Luo",
+     "Zhen Li",
+     "Yuxiang Li",
+     "Tao Qin",
+     "Haiguang Liu",
+     "Xuegong Zhang",
+     "Shaoshuai Li",
+     "Lei Wei",
+     "Qijin Yin"
+    ],
+    "published": "2026-11-27T08:07:36Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "q-bio.GN"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2611.37240",
+    "url": "https://arxiv.org/abs/2611.37240",
+    "title": "Evolutionary Adversarial Dataset Generation Uncovers Issues in XGBoost",
+    "abstract": "Machine Learning (ML) algorithms have been widely successful, but the complexity of trained models makes their behavior hard to analyze and predict, and their weaknesses difficult to uncover. Adversarial ML addresses this challenge by generating single samples that a victim algorithm mispredicts, while keeping such adversarial samples as close as possible to the original training data. While useful for detecting failure points, this approach cannot provide information on general algorithmic behavior. We propose a novel approach to adversarial dataset generation for tabular regression, aiming to minimize the performance of a victim algorithm while keeping the explicit function encoded in the dataset learnable by a reference algorithm. Such a function can then be studied to uncover hidden weaknesses of the algorithm. A Genetic Programming framework generates candidate functions, which are then sampled. Victim and reference algorithms are applied on the resulting datasets in a $k$-fold cross-validation, with the objective of lowering the \\emph{best} performance of the victim over the folds while keeping the reference's \\emph{worst} performance as high as possible. A first experiment on a trivial benchmark, with Linear Regression as the victim and Quadratic Regression as the reference, returns non-linear expressions, as expected. A second experiment with two state-of-the-art algorithms, XGBoost as the victim and Support Vector Machines as the reference, identifies a function on which XGBoost's performance suffers considerably. Analyzing the function, we uncover undocumented undesirable behavior in XGBoost's library, used by practitioners worldwide, showing the practical relevance of the proposed approach.",
+    "authors": [
+     "Omar Lopez-Rincon",
+     "Anna V. Kononova",
+     "Alberto Tonda"
+    ],
+    "published": "2026-11-27T10:52:35Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.NE"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
