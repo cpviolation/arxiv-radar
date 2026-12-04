@@ -1,0 +1,1283 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T14:46+00:00",
+ "window": [
+  "2026-12-02T14:46+00:00",
+  "2026-12-04T14:46+00:00"
+ ],
+ "scanned": 288,
+ "topics": {
+  "charm": [
+   {
+    "id": "2612.05314",
+    "url": "https://arxiv.org/abs/2612.05314",
+    "title": "Charm-Quark Dynamics in Small and Large Systems with JETSCAPE",
+    "abstract": "We investigate charm-quark fragmentation and its medium modification using charm-hadron azimuthal correlations in JETSCAPE. The $D^0$--hadron and $Λ_c^+$--hadron associated yields and peak widths are studied in pp collisions at $\\sqrt{s}=13$ TeV with colored, colorless, and hybrid hadronization. The medium modification of $D^0$--hadron associated yields ($I_{\\mathrm{AA}}$) is studied in 0--10% central Pb--Pb collisions at $\\sqrt{s_{\\mathrm{NN}}}=5.02$ TeV using MATTER+LBT with colorless and hybrid hadronization. The predicted $I_{\\mathrm{AA}}$ depends strongly on trigger momentum, associated-particle momentum, and hadronization. For $D^0$ triggers with $8<p_{\\mathrm{T}}^{D^0}<50$ GeV/c, hybrid hadronization predicts more than twice the near-side and more than three times the away-side $I_{\\mathrm{AA}}$ values obtained with colorless hadronization in the lowest associated-particle momentum interval. In pp collisions, near-side correlations exhibit greater sensitivity to hadronization than away-side correlations, with yields and widths providing complementary constraints on string construction. None of the prescriptions reproduces the enhanced soft-particle yields measured for low-momentum charm-baryon triggers relative to charm-meson triggers. The calculated $Λ_c^+/D^0$ production ratios underestimate the measurements in both pp and Pb--Pb collisions at 5.02 TeV, while the nuclear modification factors ($R_{\\mathrm{AA}}$) differ substantially between hadronization prescriptions despite identical partonic energy-loss modeling. The momentum dependence of $I_{\\mathrm{AA}}$ highlights its potential to probe the medium-induced redistribution of particles accompanying charm hadrons. Its sensitivity to hadronization, particularly on the away side, reveals an additional source of model dependence in interpreting medium-induced modifications of heavy-flavor correlations.",
+    "authors": [
+     "Swapnesh Khade",
+     "Ayan Kumar Manna",
+     "Jyoti Patter",
+     "Ankhi Roy"
+    ],
+    "published": "2026-12-03T09:18:55Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex",
+     "hep-ph"
+    ],
+    "topics": [
+     "charm"
+    ]
+   },
+   {
+    "id": "2612.05390",
+    "url": "https://arxiv.org/abs/2612.05390",
+    "title": "Open-charm hadron production and collective-flow signatures in Pb+Pb collisions at $\\sqrt{s_{NN}}=$ 2.76 TeV and 5.02 TeV within the HYDJET++ model",
+    "abstract": "We investigate open-charm hadron production and collective flow signatures in Pb+Pb collisions at $\\sqrt{s_{NN}}=2.76$ and 5.02 TeV within the HYDJET++ framework, which includes thermal production via statistical hadronization and hard production from PYTHIA 6. We extend our RHIC study to the LHC regime. We first study the transverse-momentum spectra and their centrality dependence to investigate system-size sensitivity, followed by nuclear modification factors to characterize medium-induced energy loss, particle-yield ratios to probe charm-hadronization effects, and anisotropic flow coefficients to explore the collective dynamics of charm quarks. In addition, the study provides the first detailed predictions for the production and elliptic flow of $Λ_c^{+}$ and $Σ_c^{++}$, the triangular flow of $D^{*+}$, $D^{+}$, $Λ_c^{+}$, and $Σ_c^{++}$, and the quadrangular flow of $D^{0}$, $D^{*+}$, $D^{+}$, $Λ_c^{+}$, and $Σ_c^{++}$. These predictions probe in-medium interactions, initial-state fluctuations, and nonlinear flow effects on charm-quark dynamics. We further examine approximate number-of-constituent-quark scaling of the flow observables. A dedicated tuning of the heavy-flavor freeze-out and production parameters is performed, assuming early thermal freeze-out of heavy hadrons relative to light hadrons. The calculations are compared with ALICE and CMS measurements.. The model reasonably describes the measured observables at both energies, particularly in the low-$p_{T}$ region ($p_{T} < 6$ GeV/$c$). The observed fluctuations in the intermediate- and high-$p_{T}$ regions reflect known limitations in the treatment of charm-quark hadronization and medium-induced energy loss. The results capture key features of open-charm production and collective behaviour and provide predictions for future measurements.",
+    "authors": [
+     "Sunidhi Saxena",
+     "Rajiv Gupta",
+     "Ajay Kumar"
+    ],
+    "published": "2026-12-03T10:06:28Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm"
+    ]
+   },
+   {
+    "id": "2612.04973",
+    "url": "https://arxiv.org/abs/2612.04973",
+    "title": "Determining Whether $X(3872)$ Lies Above or Below the $D^0\\bar D^{*0}$ Threshold",
+    "abstract": "In this Letter, we propose a model-independent kinematic method to determine whether the \\(X(3872)\\) mass lies above or at/below the \\(D^0\\bar D^{*0}\\) threshold, without relying on the poorly known \\(D^{*0}\\) width. The method exploits the Jacobian peak in the \\(X(3872)\\to D^0\\bar D^{*0}\\) decay channel, with the \\(X(3872)\\) produced in \\(B\\)-meson decays or \\(e^+e^-\\) collisions. We find that, above threshold, a finite Jacobian peak emerges at the kinematic endpoint, accompanied by an additional peak whose position depends on the decay channel. Both peaks disappear below threshold, while the endpoint peak also vanishes exactly at threshold. Although this method cannot determine the precise mass of the \\(X(3872)\\), it provides a direct diagnostic of whether its mass lies above or at/below threshold. Notably, for a mass within 38 keV above threshold, the Jacobian peak is significantly enhanced while remaining finite, potentially facilitating its experimental observation. In light of the existing experimental results, we strongly encourage the CMS Collaboration to search for the Jacobian peak in the $B\\to X(3872)K\\to D^0\\bar D^{*0}K$ process. For other production processes, the angular differential cross section at $θ=π/2$ should first be examined, since the reaction amplitude may vanish sufficiently rapidly at the kinematic endpoint to suppress the Jacobian peak.",
+    "authors": [
+     "Yin Huang",
+     "Xurong Chen"
+    ],
+    "published": "2026-12-03T04:44:12Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.05376",
+    "url": "https://arxiv.org/abs/2612.05376",
+    "title": "Heavy charm quark production in deep-inelastic scattering of atmospheric neutrinos",
+    "abstract": "We apply state-of-the-art event generation for collider physics to the fixed-target scattering of atmospheric neutrinos at the IceCube experiment. Using fluxes from NuFlux interfaced to the Sherpa event generator allows us to apply next-to-leading order calculations matched to parton showers and consistent merging of matrix elements with higher parton multiplicities to the production of charm quarks at IceCube, treating the charm quarks as fully massive. We validate our setup by comparing our results with neutral-current charm production data from Hera. We implement different models for the partonic structure of oxygen nuclei and water molecules, combining free proton and nuclear parton distribution functions. The light parton spectra are stable under these variations, while the charm spectra depend strongly on the choice, in opposite directions for neutrinos and anti-neutrinos. We find that merging is required for an accurate description of the cross section at small Bjorken $x$. We also find that the energy distribution per particle species in the simulation depends strongly on the hadronisation model, while perturbative accuracy does not appear to be a limiting factor. This motivates including different hadronisation models as a systematic uncertainty in neutrino measurements that rely on this distribution.",
+    "authors": [
+     "Frank Krauss",
+     "Daniel Reichelt"
+    ],
+    "published": "2026-12-03T09:56:02Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.HE",
+     "hep-ex"
+    ],
+    "topics": [
+     "charm"
+    ]
+   }
+  ],
+  "cp": [
+   {
+    "id": "2612.06129",
+    "url": "https://arxiv.org/abs/2612.06129",
+    "title": "Investigating Leptogenesis in a Modular $A_4$ Type-III Seesaw framework with Fast Cosmic Expansion",
+    "abstract": "In this work, we investigate a non-holomorphic modular $A_4$ extension of the Standard Model(SM) based on the Type-III seesaw mechanism, and study its implications for neutrino masses and leptogenesis. The non-holomorphic modular symmetry constrains the flavor structure of the Yukawa sector, while the additional scalar field modifies the expansion history of the early Universe, leading to a fast-expanding cosmological background during the leptogenesis epoch. The resulting neutrino mass matrices are tested with current neutrino oscillation data through a $χ^2$ analysis employing the experimentally allowed ranges of the neutrino mixing parameters and mass-squared differences. We further examine the generation of the baryon asymmetry via thermal leptogenesis arising from the CP-violating, out-of-equilibrium decays of the lightest fermion triplet. The mass spectrum of the fermion triplets is found to be consistent with the Davidson-Ibarra bound, allowing for a CP asymmetry sufficient to reproduce the observed baryon-to-photon ratio. We show that the enhanced Hubble expansion rate induced by the scalar field can significantly modify the washout dynamics and the resulting lepton asymmetry compared to the standard radiation-dominated scenario. Our results demonstrate the interplay between non-holomorphic modular flavor symmetry, non-standard cosmological expansion, neutrino mass generation, and the origin of the cosmic matter-antimatter asymmetry.",
+    "authors": [
+     "Debjyoti Dutta",
+     " Priya",
+     "B. C. Chauhan"
+    ],
+    "published": "2026-12-03T17:33:09Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp"
+    ]
+   },
+   {
+    "id": "2612.05577",
+    "url": "https://arxiv.org/abs/2612.05577",
+    "title": "Cosmic birefringence from oscillating dark matter without washout",
+    "abstract": "A hint of isotropic CMB birefringence, $β\\simeq0.3^\\circ$, is hard to attribute to axion dark matter: its oscillations during recombination wash out the polarization. We note that an oscillating dark-matter field $φ$ carries a non-oscillating quantity, $\\langleφ^2\\rangle=\\rhoDM/m^2$. If $φ^2$ sources a light axion through a single CP-violating coupling, the rotation is generated at last scattering with a washout below $β^2\\approx3\\times10^{-5}$ and no variation of $α$. An ultralight-mass window remains open, and the reionization signal is unrotated, a calibration-insensitive test for LiteBIRD.",
+    "authors": [
+     "Iman Motie"
+    ],
+    "published": "2026-12-03T12:29:05Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.HE"
+    ],
+    "topics": [
+     "cp"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "id": "2612.04684",
+    "url": "https://arxiv.org/abs/2612.04684",
+    "title": "Measurement of $\\sin 2φ_1$ in $B^0 \\to ψK^0$ decays at Belle II",
+    "abstract": "We present a measurement of the time-dependent $CP$ asymmetries in $B^0 \\to ψK^0$ decays using a Belle II data sample collected at the $Υ(4S)$ resonance between 2020 and 2024, and corresponding to an integrated luminosity of $493\\text{ fb}^{-1}$. The analysis combines the $B^0 \\to J/ψK_S^0$, $B^0 \\to ψ(2S)K_S^0$, and $B^0 \\to J/ψK_L^0$ decay modes in a simultaneous fit to the decay-time distributions. The measured values of the mixing-induced and direct $CP$-violation parameters are $\\sin 2φ_1 = 0.735 \\pm 0.023\\text{ (stat)} \\pm 0.011\\text{ (syst)}$, $C = 0.004 \\pm 0.016\\text{ (stat)} \\pm 0.012\\text{ (syst)}$. This measurement improves the combined Belle and Belle II determination of $\\sin 2φ_1$ to a precision comparable to that of individual measurements at the LHC.",
+    "authors": [
+     " Belle II Collaboration",
+     "M. Abumusabh",
+     "I. Adachi",
+     "A. Aggarwal",
+     "H. Ahmed",
+     "Y. Ahn",
+     "H. Aihara",
+     "M. Akdag",
+     "N. Akopov",
+     "A. Akram",
+     "S. Alghamdi",
+     "M. Alhakami",
+     "A. Aloisio",
+     "N. Althubiti",
+     "K. Amos",
+     "M. Angelsmark",
+     "N. Anh Ky",
+     "C. Antonioli",
+     "K. Arai",
+     "H. Atmacan",
+     "T. Aushev",
+     "V. Aushev",
+     "R. Ayad",
+     "V. Babu",
+     "H. Bae",
+     "N. K. Baghel",
+     "S. Bahinipati",
+     "P. Bambade",
+     "Sw. Banerjee",
+     "M. Barrett",
+     "M. Bartl",
+     "J. Baudot",
+     "A. Baur",
+     "A. Beaubien",
+     "F. Becherer",
+     "J. Becker",
+     "G. F. Benfratello",
+     "J. V. Bennett",
+     "F. U. Bernlochner",
+     "V. Bertacchi",
+     "M. Bertemes",
+     "E. Bertholet",
+     "M. Bessner",
+     "S. Bettarini",
+     "P. Bhagawath Prasad",
+     "V. Bhardwaj",
+     "B. Bhuyan",
+     "M. Biasini",
+     "T. Bilka",
+     "A. Biswas",
+     "D. Bodrov",
+     "A. Bondar",
+     "J. Borah",
+     "A. Boschetti",
+     "A. Bozek",
+     "M. Bračko",
+     "P. Branchini",
+     "N. Brenny",
+     "R. A. Briere",
+     "T. E. Browder",
+     "Y. Buch",
+     "A. Budano",
+     "F. Callet",
+     "Q. Campagna",
+     "M. Campajola",
+     "L. Cao",
+     "M. Carminati",
+     "G. Casarosa",
+     "C. Cecchi",
+     "P. Cheema",
+     "C. Chen",
+     "L. Chen",
+     "B. G. Cheon",
+     "C. Cheshta",
+     "H. Chetri",
+     "K. Chilikin",
+     "K. Chirapatpimol",
+     "H. -E. Cho",
+     "K. Cho",
+     "S. -K. Choi",
+     "S. Choudhury",
+     "S. Chutia",
+     "J. Cochran",
+     "J. A. Colorado-Caicedo",
+     "I. Consigny",
+     "L. Corona",
+     "H. Crotte Ledesma",
+     "S. Cuccuini",
+     "J. X. Cui",
+     "L. Damer",
+     "E. De La Cruz-Burelo",
+     "S. A. De La Motte",
+     "G. De Nardo",
+     "G. De Pietro",
+     "R. de Sangro",
+     "M. Destefanis",
+     "S. Dey",
+     "R. Dhayal",
+     "A. Di Canto",
+     "J. Dingfelder",
+     "Z. Doležal",
+     "I. Domínguez Jiménez",
+     "X. Dong",
+     "M. Dorigo",
+     "M. Dort",
+     "G. Dujany",
+     "P. Ecker",
+     "D. Epifanov",
+     "J. Eppelt",
+     "P. Feichtinger",
+     "T. Ferber",
+     "T. Fillinger",
+     "C. Finck",
+     "G. Finocchiaro",
+     "F. Forti",
+     "A. Frey",
+     "A. Gabrielli",
+     "A. Gale",
+     "R. Garg",
+     "G. Gaudino",
+     "V. Gaur",
+     "V. Gautam",
+     "A. Gaz",
+     "A. Gellrich",
+     "D. Ghosh",
+     "H. Ghumaryan",
+     "G. Giakoustidis",
+     "R. Giordano",
+     "A. Giri",
+     "P. Gironella Gironell",
+     "A. Glazov",
+     "B. Gobbo",
+     "R. Godang",
+     "O. Gogota",
+     "P. Goldenzweig",
+     "W. Gradl",
+     "E. Graziani",
+     "D. Greenwald",
+     "K. Gudkova",
+     "K. Hara",
+     "C. Harris",
+     "K. Hayasaka",
+     "H. Hayashii",
+     "S. Hazra",
+     "C. Hearty",
+     "M. T. Hedges",
+     "A. Heidelbach",
+     "I. Heredia de la Cruz",
+     "M. Hernández Villanueva",
+     "T. Higuchi",
+     "M. Hoek",
+     "M. Hohmann",
+     "R. Hoppe",
+     "P. Horak",
+     "T. Humair",
+     "T. Iijima",
+     "K. Inami",
+     "N. Ipsita",
+     "A. Ishikawa",
+     "G. Italia",
+     "R. Itoh",
+     "M. Iwasaki",
+     "P. Jackson",
+     "D. Jacobi",
+     "W. W. Jacobs",
+     "E. -J. Jang",
+     "X. B. Ji",
+     "S. Jia",
+     "Y. Jin",
+     "A. Johnson",
+     "K. K. Joo",
+     "M. Kaleta",
+     "D. Kalita",
+     "K. H. Kang",
+     "G. Karyan",
+     "F. Keil",
+     "M. Khan",
+     "C. Kiesling",
+     "C. Kim",
+     "D. Y. Kim",
+     "H. Kim",
+     "J. -Y. Kim",
+     "K. -H. Kim",
+     "H. Kindo",
+     "K. Kinoshita",
+     "P. Kodyš",
+     "S. Kohani",
+     "K. Kojima",
+     "T. Konno",
+     "H. Korandla",
+     "A. Korobov",
+     "S. Korpar",
+     "E. Kovalenko",
+     "R. Kowalewski",
+     "P. Križan",
+     "P. Krokovny",
+     "T. Kuhr",
+     "R. Kumar",
+     "S. Kurokawa",
+     "B. Kutsenko",
+     "A. Kuzmin",
+     "Y. -J. Kwon",
+     "S. Lacaprara",
+     "Y. -T. Lai",
+     "K. Lalwani",
+     "T. Lam",
+     "L. Lanceri",
+     "J. S. Lange",
+     "T. S. Lau",
+     "R. Leboucher",
+     "H. Lee",
+     "M. J. Lee",
+     "W. Lejon",
+     "P. Leo",
+     "P. M. Lewis",
+     "C. Li",
+     "L. K. Li",
+     "Q. M. Li",
+     "S. X. Li",
+     "W. Z. Li",
+     "Y. Li",
+     "Y. B. Li",
+     "Y. P. Liao",
+     "J. Libby",
+     "S. Lin",
+     "Z. Liptak",
+     "V. Lisovskyi",
+     "C. Liu",
+     "M. H. Liu",
+     "Q. Y. Liu",
+     "Z. D. Liu",
+     "Z. Q. Liu",
+     "D. Liventsev",
+     "S. Longo",
+     "C. Lyu",
+     "J. L. Ma",
+     "Y. Ma",
+     "M. Maggiora",
+     "R. Maiti",
+     "G. Mancinelli",
+     "R. Manfredi",
+     "E. Manoni",
+     "M. Mantovano",
+     "D. Marcantonio",
+     "S. Marcello",
+     "M. Marfoli",
+     "C. Marinas",
+     "A. Martens",
+     "T. Martinov",
+     "L. Massaccesi",
+     "J. Materne",
+     "D. Matvienko",
+     "S. K. Maurya",
+     "M. Maushart",
+     "J. A. McKenna",
+     "Z. Mediankin Gruberová",
+     "R. Mehta",
+     "F. Meier",
+     "D. Meleshko",
+     "M. Merola",
+     "M. Mirra",
+     "D. Misra",
+     "K. Miyabayashi",
+     "H. Miyake",
+     "R. Mizuk",
+     "G. B. Mohanty",
+     "S. Moneta",
+     "A. L. Moreira de Carvalho",
+     "H. -G. Moser",
+     "N. Mudgal",
+     "Th. Muller",
+     "R. Mussa",
+     "M. Nakao",
+     "H. Nakayama",
+     "Y. Nakazawa",
+     "M. Naruki",
+     "Z. Natkaniec",
+     "A. Natochii",
+     "M. Nayak",
+     "M. Neu",
+     "S. Nishida",
+     "R. Nomaru",
+     "S. Ogawa",
+     "R. Okubo",
+     "H. Ono",
+     "Y. Onuki",
+     "I. Ostrowski",
+     "F. Otani",
+     "E. Paoloni",
+     "S. Pardi",
+     "J. Park",
+     "K. Park",
+     "S. -H. Park",
+     "B. Paschen",
+     "A. Passeri",
+     "S. Patra",
+     "S. Paul",
+     "T. K. Pedlar",
+     "L. E. Piilonen",
+     "P. L. M. Podesta-Lerma",
+     "T. Podobnik",
+     "L. Polat",
+     "A. Prakash",
+     "R. pramanik",
+     "V. Prasad",
+     "S. Prell",
+     "E. Prencipe",
+     "M. T. Prim",
+     "S. Privalov",
+     "H. Purwar",
+     "T. Qi",
+     "P. Rados",
+     "S. Raiz",
+     "K. Ravindran",
+     "J. U. Rehman",
+     "M. Reif",
+     "M. Remnev",
+     "I. Ripp-Baudot",
+     "G. Rizzo",
+     "S. H. Robertson",
+     "J. M. Roney",
+     "A. Rostomyan",
+     "N. Rout",
+     "G. Russo",
+     "D. A. Sanders",
+     "S. Sandilya",
+     "L. Santelj",
+     "V. Savinov",
+     "B. Scavino",
+     "J. Schmitz",
+     "S. Schneider",
+     "G. Schnell",
+     "M. Schnepf",
+     "K. Schoenning",
+     "C. Schwanda",
+     "A. J. Schwartz",
+     "Y. Seino",
+     "K. Senyo",
+     "J. Serrano",
+     "M. E. Sevior",
+     "C. Sfienti",
+     "W. Shan",
+     "G. Sharma",
+     "X. D. Shi",
+     "T. Shillington",
+     "J. -G. Shiu",
+     "D. Shtol",
+     "B. Shwartz",
+     "A. Sibidanov",
+     "F. Simon",
+     "J. B. Singh",
+     "J. Skorupa",
+     "A. Soffer",
+     "A. Sokolov",
+     "E. Solovieva",
+     "W. Song",
+     "S. Spataro",
+     "K. Špenko",
+     "B. Spruck",
+     "M. Starič",
+     "P. Stavroulakis",
+     "S. Stefkova",
+     "R. Stroili",
+     "M. Sumihama",
+     "M. Takahashi",
+     "M. Takizawa",
+     "S. Tanaka",
+     "K. Tanida",
+     "F. Testa",
+     "A. Thaller",
+     "D. V. Thanh",
+     "T. Tien Manh",
+     "R. Tiwary",
+     "E. Torassa",
+     "K. Trabelsi",
+     "F. F. Trantou",
+     "I. Tsaklidis",
+     "M. Uchida",
+     "I. Ueda",
+     "T. Uglov",
+     "K. Unger",
+     "Y. Unno",
+     "K. Uno",
+     "S. Uno",
+     "Y. Ushiroda",
+     "R. van Tonder",
+     "K. E. Varvell",
+     "M. Veronesi",
+     "A. Vinokurova",
+     "L. Vitale",
+     "V. Vobbilisetti",
+     "R. Volk",
+     "R. Volpe",
+     "M. Wakai",
+     "S. Wallner",
+     "M. -Z. Wang",
+     "A. Warburton",
+     "M. Watanabe",
+     "C. Wessel",
+     "E. Won",
+     "X. P. Xu",
+     "Z. Xu",
+     "B. D. Yabsley",
+     "S. Yamada",
+     "W. Yan",
+     "W. P. Yan",
+     "R. J. Yang",
+     "J. Yelton",
+     "K. Yi",
+     "J. H. Yin",
+     "K. Yoshihara",
+     "C. Z. Yuan",
+     "L. Yuan",
+     "Y. Yusa",
+     "L. Zani",
+     "F. Zeng",
+     "M. Zeyrek",
+     "B. Zhang",
+     "Z. Zhang",
+     "Z. Zhang",
+     "X. Zhao",
+     "V. Zhilich",
+     "Y. W. Zhong",
+     "Q. D. Zhou",
+     "X. Y. Zhou",
+     "L. Zhu",
+     "R. Žlebčík"
+    ],
+    "published": "2026-12-02T22:09:30Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.04825",
+    "url": "https://arxiv.org/abs/2612.04825",
+    "title": "Probing new physics with muon and missing energy plus b-jet at the LHC",
+    "abstract": "The charged-current transitions $b\\to cμ\\overlineν$ and $b\\to uμ\\overlineν$ provide important probes of new physics and underpin the determination of the Cabibbo-Kobayashi-Maskawa matrix elements $|V_{cb}|$ and $|V_{ub}|$. Independent tests of these interactions are therefore essential for both new-physics searches and precision flavor studies. We investigate high-$p_T$ muon plus missing-transverse-momentum events at the Large Hadron Collider (LHC), comparing inclusive and $b$-tagged event categories. Our study shows that the $b$-jet requirement strongly suppresses Standard Model backgrounds and provides sensitivities comparable to, and in some Wilson coefficients up to about $10-15\\%$ stronger than, those of the inclusive analysis at the high-luminosity (HL)-LHC. While this improvement is modest, the tagged category probes bottom-associated production and provides complementary information on the flavor structure of a possible signal. For a representative heavy-mediator benchmark, the expected one-sided $95\\%$ confidence-level (CL) limits reach $|C_T^{cμ}|\\simeq0.042$ and $|C_T^{uμ}|\\simeq0.094$, probing parameter regions comparable to those currently accessible in low-energy flavor analyses. Selecting positive muons improves the $b\\to u$ limits by only a few percent. The charge asymmetry of a possible signal could help distinguish $b\\to u$ from $b\\to c$ interactions.",
+    "authors": [
+     "Tatsuya Banno",
+     "Motoi Endo",
+     "Syuhei Iguro"
+    ],
+    "published": "2026-12-03T02:04:14Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.05367",
+    "url": "https://arxiv.org/abs/2612.05367",
+    "title": "Near-threshold molecular candidates in double-bottom dibaryon and hidden-bottom baryon-antibaryon system",
+    "abstract": "We use a one-boson-exchange (OBE) model to search for near-threshold bound states and resonances in double-bottom dibaryon and hidden-bottom baryon-antibaryon systems. We solve the Schrödinger equation by combining the Gaussian expansion method with complex scaling. Our calculations yield a bound-state candidate below threshold in each of two systems: $Λ_bΣ_b$ with $I(J^P)=1(0^+)$ and $Λ_b\\barΣ_b$ with $I^G(J^{PC})=1^+(0^{--})$. For $I(J^P)=1(1^+)$, the coupled $Λ_bΣ_b$, $Λ_bΣ_b^{*}$, and $Σ_bΣ_b$ channels support a bound-state candidate below the lowest threshold, dominated by $Λ_bΣ_b$. In the cutoff scan, we find two resonance poles near the higher thresholds. Their dominant components are $Λ_bΣ_b^{*}$ and $Σ_bΣ_b$, respectively. For $I^G(J^{PC})=1^+(1^{--})$, the coupled $Λ_b\\barΣ_b$, $Λ_b\\barΣ_b^{*}$, and $Σ_b\\barΣ_b$ channels support a subthreshold bound-state candidate dominated by $Λ_b\\barΣ_b$ and a near-threshold resonance candidate dominated by the $Σ_b\\barΣ_b$ channel. These results depend on the OBE model, the choice of cutoff parameter, and the approximation of treating the constituent baryons as stable. Because the calculation does not explicitly include the three-body pion-emission cut associated with $Σ_b^{(*)}\\toΛ_bπ$, the widths of the resonance poles should be interpreted as effective widths within the present two-body coupled-channel framework. Taken together, the pole positions, channel compositions, root-mean-square radii, and cutoff dependence support the interpretation of these structures as double-bottom and hidden-bottom six-quark molecular candidates within this model. These predictions may help guide future searches for exotic hadronic molecules at LHCb.",
+    "authors": [
+     "Xin-Hui Zhang",
+     "Guang-Hui Luo",
+     "Jingya Zhu"
+    ],
+    "published": "2026-12-03T09:51:42Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.06054",
+    "url": "https://arxiv.org/abs/2612.06054",
+    "title": "Momentum spectra of multiphoton electron-positron pair production in elliptically polarized weak fields",
+    "abstract": "We investigate momentum-resolved electron-positron pair production by an elliptically polarized weak laser field in the multiphoton regime ($γ\\gg 1$), to isolate channel by channel the intrinsic weak-field spectral features from strong-field effects in dynamically assisted two-color configurations. Using the real-time Dirac-Heisenberg-Wigner formalism, we compute two-dimensional momentum spectra for five polarizations ($δ=0$--$1$) and frequency ratios $b=9$--$20$, covering the five- to two-photon regimes (with $b=9$ in the five-photon regime and the four-, three- and two-photon thresholds at $b \\approx 10$, $13.3$ and $20$). The spectra are dominated by rings and arcs whose radii follow $p_n \\approx \\sqrt{(nbω/2)^2 - m^{*2}}$ and are nearly independent of ellipticity; increasing ellipticity redistributes the intensity from the $\\pm q_x$ axis toward the $\\pm q_y$ axis and transforms the low-momentum threshold structures from two longitudinal peaks, through a three-part pattern, into an annular remnant. The yield rises in steps of two to three orders of magnitude at the thresholds $b \\approx 10, 13.3, 20$, with a strongly channel-dependent polarization effect: a channel at its closure edge decreases by about three orders of magnitude from linear to circular polarization, whereas near the two-photon threshold it stays weak. Compared with the two-color case, the multiphoton channels, threshold behavior and inner sub-ring originate in the weak field, while the strong field sets the momentum scale, resolves the sub-cycle $b-1$ peaks, and sustains the outer ring at threshold; the two-color yield jumps by about five orders of magnitude once the one-photon channel opens at $bω= 2m$. The smooth, sub-peak-free single-field rings are attributed to the insufficient vector-potential scale ($|\\mathbf{A}| \\lesssim 0.04\\,m$) for time-to-momentum mapping.",
+    "authors": [
+     "Obulkasim Olugh"
+    ],
+    "published": "2026-12-03T16:49:25Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "physics.optics",
+     "quant-ph"
+    ],
+    "topics": [
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2612.05367",
+    "url": "https://arxiv.org/abs/2612.05367",
+    "title": "Near-threshold molecular candidates in double-bottom dibaryon and hidden-bottom baryon-antibaryon system",
+    "abstract": "We use a one-boson-exchange (OBE) model to search for near-threshold bound states and resonances in double-bottom dibaryon and hidden-bottom baryon-antibaryon systems. We solve the Schrödinger equation by combining the Gaussian expansion method with complex scaling. Our calculations yield a bound-state candidate below threshold in each of two systems: $Λ_bΣ_b$ with $I(J^P)=1(0^+)$ and $Λ_b\\barΣ_b$ with $I^G(J^{PC})=1^+(0^{--})$. For $I(J^P)=1(1^+)$, the coupled $Λ_bΣ_b$, $Λ_bΣ_b^{*}$, and $Σ_bΣ_b$ channels support a bound-state candidate below the lowest threshold, dominated by $Λ_bΣ_b$. In the cutoff scan, we find two resonance poles near the higher thresholds. Their dominant components are $Λ_bΣ_b^{*}$ and $Σ_bΣ_b$, respectively. For $I^G(J^{PC})=1^+(1^{--})$, the coupled $Λ_b\\barΣ_b$, $Λ_b\\barΣ_b^{*}$, and $Σ_b\\barΣ_b$ channels support a subthreshold bound-state candidate dominated by $Λ_b\\barΣ_b$ and a near-threshold resonance candidate dominated by the $Σ_b\\barΣ_b$ channel. These results depend on the OBE model, the choice of cutoff parameter, and the approximation of treating the constituent baryons as stable. Because the calculation does not explicitly include the three-body pion-emission cut associated with $Σ_b^{(*)}\\toΛ_bπ$, the widths of the resonance poles should be interpreted as effective widths within the present two-body coupled-channel framework. Taken together, the pole positions, channel compositions, root-mean-square radii, and cutoff dependence support the interpretation of these structures as double-bottom and hidden-bottom six-quark molecular candidates within this model. These predictions may help guide future searches for exotic hadronic molecules at LHCb.",
+    "authors": [
+     "Xin-Hui Zhang",
+     "Guang-Hui Luo",
+     "Jingya Zhu"
+    ],
+    "published": "2026-12-03T09:51:42Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.04973",
+    "url": "https://arxiv.org/abs/2612.04973",
+    "title": "Determining Whether $X(3872)$ Lies Above or Below the $D^0\\bar D^{*0}$ Threshold",
+    "abstract": "In this Letter, we propose a model-independent kinematic method to determine whether the \\(X(3872)\\) mass lies above or at/below the \\(D^0\\bar D^{*0}\\) threshold, without relying on the poorly known \\(D^{*0}\\) width. The method exploits the Jacobian peak in the \\(X(3872)\\to D^0\\bar D^{*0}\\) decay channel, with the \\(X(3872)\\) produced in \\(B\\)-meson decays or \\(e^+e^-\\) collisions. We find that, above threshold, a finite Jacobian peak emerges at the kinematic endpoint, accompanied by an additional peak whose position depends on the decay channel. Both peaks disappear below threshold, while the endpoint peak also vanishes exactly at threshold. Although this method cannot determine the precise mass of the \\(X(3872)\\), it provides a direct diagnostic of whether its mass lies above or at/below threshold. Notably, for a mass within 38 keV above threshold, the Jacobian peak is significantly enhanced while remaining finite, potentially facilitating its experimental observation. In light of the existing experimental results, we strongly encourage the CMS Collaboration to search for the Jacobian peak in the $B\\to X(3872)K\\to D^0\\bar D^{*0}K$ process. For other production processes, the angular differential cross section at $θ=π/2$ should first be examined, since the reaction amplitude may vanish sufficiently rapidly at the kinematic endpoint to suppress the Jacobian peak.",
+    "authors": [
+     "Yin Huang",
+     "Xurong Chen"
+    ],
+    "published": "2026-12-03T04:44:12Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.06247",
+    "url": "https://arxiv.org/abs/2612.06247",
+    "title": "H-dibaryon bound state from QCD with $m_π/M_N = 1/2$",
+    "abstract": "A determination of the H-dibaryon binding energy and associated scattering phase shifts in quantum chromodynamics (QCD) is presented in the limit of exact SU(3) flavor symmetry at a quark mass corresponding to $m_π/M_N=1/2$. Lattice QCD calculations on 11 ensembles of gauge-field configurations spanning a factor of two in lattice spacing and a factor of three in spatial extent are used to constrain near-threshold continuum-limit scattering amplitudes. Discretization effects are included in the analysis of finite-volume quantization conditions through corrections to scattering parameters as well as through additive corrections to finite-volume energies, which can also straightforwardly incorporate quark-mass mistuning and other nuisance effects. Spectral bounds computed from Lanczos spectroscopy methods provide rigorous constraints on the finite-volume energies under the assumption that no more than one bound state is present. No assumptions about the size of excited-state effects or interpolating-operator overlaps are required. The Lüscher method is used to extract S-wave and D-wave scattering phase shifts and the H-dibaryon is identified as a bound-state pole in the baryon-baryon scattering amplitude at this set of quark masses.",
+    "authors": [
+     "William Detmold",
+     "Yang Fu",
+     "Anthony V. Grebe",
+     "Daniel C. Hackett",
+     "Jakob Hoffmann",
+     "Marc Illa",
+     "Robert J. Perry",
+     "Phiala E. Shanahan",
+     "Michael L. Wagman"
+    ],
+    "published": "2026-12-03T18:41:57Z",
+    "primary": "hep-lat",
+    "cats": [
+     "hep-lat",
+     "hep-ph",
+     "nucl-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2612.06087",
+    "url": "https://arxiv.org/abs/2612.06087",
+    "title": "Reconstruction of $b$-Hadron Semileptonic Decays: Analytical Approximation vs. Machine Learning",
+    "abstract": "At hadron colliders, the neutrino in semileptonic $b$-hadron decays escapes detection, and the visible decay products together with the $b$-hadron flight direction can determine the neutrino momentum only up to a twofold ambiguity. The reconstruction becomes even harder in the presence of additional neutral decay products, which cannot be separated from neutral fragmentation products, or when the decay vertex position cannot be determined sufficiently precisely. We study this reconstruction for inclusive $Λ_b\\to X_cμ^-\\barν_μ$ decays inside $b$ jets under ATLAS/CMS-like conditions. Using a parameterized detector model, we compare an analytical approximation with a fully connected neural network and a transformer. The reconstruction is assessed through the test case of $b$-quark polarization and spin-correlation measurements, which use the neutrino momentum in the $Λ_b$ rest frame. Even without detector effects, the analytical approximation considerably increases the number of events required, most strongly for the polarization along the jet axis, and the vertex resolution increases it much further. The networks recover a large part of this loss, with the transformer performing best along the jet axis. With a vertex resolution based on projections for the High-Luminosity LHC, they need only a few times as many events as an ideal reconstruction to reach a given precision on the polarization. For spin correlations, the networks improve on the analytical approximation by up to an order of magnitude.",
+    "authors": [
+     "Yevgeny Kats",
+     "Rubin Naim",
+     "David Uzan"
+    ],
+    "published": "2026-12-03T17:11:47Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.04515",
+    "url": "https://arxiv.org/abs/2612.04515",
+    "title": "Machine learning for polarisation tagging of hadronic boosted bosons: a community roadmap",
+    "abstract": "While the experimental extraction of electroweak (EW) boson polarisation from LHC data is currently carried out through leptonic decays, statistically limited analyses will largely benefit from including hadronic decays of W and Z bosons in boosted kinematic topologies. In this review, we summarise the current state of the art of the theoretical, experimental, and analysis tool developments in the context of EW boson polarisation tagging. This review is complemented by original studies on the prospects of modern analysis techniques and improved theoretical modeling, aimed at fully exploiting hadronic decays of EW bosons. This community effort sets the stage for further developments in the field, towards a more precise assessment of the spin structure of multiboson signatures at TeV-scale collisions.",
+    "authors": [
+     "Tom Allene",
+     "Erik Bachmann",
+     "Marco Baioletti",
+     "Aritra Bal",
+     "Maryam Bayat Makou",
+     "Saptaparna Bhattacharya",
+     "Michael Binder",
+     "Maren Buhring",
+     "Alessandro Calandri",
+     "Costanza Carrivale",
+     "Songshaptak De",
+     "Isaac Telford Ehle",
+     "Luca Della Penna",
+     "Michele Gallinaro",
+     "Antonio Giannini",
+     "Mareen Hoppe",
+     "Henning Kirschenmann",
+     "Markus Klute",
+     "Lorenzo Mai",
+     "Benedikt Maier",
+     "Joany Manjarres Ramos",
+     "Valentina Mariani",
+     "Ankita Mehta",
+     "Fabrizio Napolitano",
+     "Nurfikri Norjoharuddeen",
+     "Giovanni Pelliccioli",
+     "Rene Poncelet",
+     "Karolos Potamianos",
+     "Matteo Presilla",
+     "Emanuele Re",
+     "Amartya Rej",
+     "Frank Siegert",
+     "Michael Spannowsky",
+     "Giovanni Stagnitto",
+     "Tommaso Tedeschi"
+    ],
+    "published": "2026-12-02T19:00:08Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.05045",
+    "url": "https://arxiv.org/abs/2612.05045",
+    "title": "Probing Strong First-Order Electroweak Phase Transitions in the Inverted Type-I Two-Higgs-Doublet Model at the HL-LHC and ILC",
+    "abstract": "We investigate the collider phenomenology of strong first-order electroweak phase transitions (SFOEWPTs) in the inverted Type-I two-Higgs-doublet model, where the heavier CP-even Higgs boson is identified with the observed $125~\\mathrm{GeV}$ scalar. For two representative masses of the lighter CP-even Higgs boson, $m_h=70$ and $100~\\mathrm{GeV}$, we identify the viable SFOEWPT parameter regions, including both one-step and two-step transitions. At the high-luminosity LHC (HL-LHC), we examine various production mechanisms of the additional Higgs bosons and identify $gg\\to A\\to Zh$ as the most promising process. For twelve optimistic benchmark points with relatively large signal rates among the SFOEWPT predictions, we perform detector-level analyses using boosted decision trees. At $\\sqrt{s}=14~\\mathrm{TeV}$ with $3~\\mathrm{ab}^{-1}$, the expected significances are $3.36$--$8.49σ$ in the $Z(\\to\\ell^+\\ell^-)h(\\to b\\bar b)$ channel and $3.17$--$19.39σ$ in the $Z(\\to\\ell^+\\ell^-)h(\\toγγ)$ channel. However, most other SFOEWPT parameter points, with larger $\\tanβ$, predict substantially smaller signal rates than these optimistic benchmarks, suggesting that a large portion of the SFOEWPT parameter space will remain beyond the discovery reach of the HL-LHC through these channels. In contrast, at the ILC with $\\sqrt{s}=500~\\mathrm{GeV}$ and $4~\\mathrm{ab}^{-1}$, the $e^+e^-\\to Ah$ production cross section is independent of $\\tanβ$, resulting in a much narrower range of signal rates at fixed Higgs masses. Our analysis of $e^+e^-\\to Ah\\to Zhh\\to\\ell^+\\ell^-b\\bar b\\,τ^+τ^-$ yields significances of $8.2$--$15.4σ$ for all twelve benchmark points. These results demonstrate that the ILC offers substantially more uniform sensitivity to the SFOEWPT parameter space than the HL-LHC.",
+    "authors": [
+     "Kingman Cheung",
+     "Mohamed Krab",
+     "Soojin Lee",
+     "Jeonghyeon Song"
+    ],
+    "published": "2026-12-03T05:49:17Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.05582",
+    "url": "https://arxiv.org/abs/2612.05582",
+    "title": "Exploring the interplay between focused tests and neural simulation-based inference in particle physics",
+    "abstract": "Neural simulation-based inference (NSBI) and focused test statistics (FTS) have each been shown to improve the sensitivity of frequentist composite hypothesis tests, such as those underlying measurements at collider experiments, but they act on different parts of the inference pipeline. NSBI builds the test statistic directly from high-dimensional, per-event data, replacing lossy low-dimensional histogram summaries with a learned likelihood ratio. FTS instead replaces the likelihood-ratio statistic (LRS) with one that concentrates statistical power in physics-motivated regions of parameter space, without sacrificing frequentist coverage. It is neither obvious whether FTS offers complementary gains once an analysis has been optimized with NSBI, nor how the two interact computationally. We study these questions in the context of an off-shell Higgs boson measurement, and compare all four combinations of histogram or NSBI analysis with the LRS or FTS. We find that the gains are meaningfully complementary: the NSBI-based FTS analysis yields $16\\%$ shorter $95\\%$ confidence intervals than NSBI-based LRS, and $18\\%$ shorter intervals than the histogram-based FTS analysis in our studied settings. Between the NSBI analyses, the Neyman construction for the FTS adds only a small computational cost relative to that for the LRS, and it automatically accounts for any biases in the learned density-ratio estimate.",
+    "authors": [
+     "Chandramauli Agrawal",
+     "Saranya Samik Ghosh",
+     "Aishik Ghosh"
+    ],
+    "published": "2026-12-03T12:33:09Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.06026",
+    "url": "https://arxiv.org/abs/2612.06026",
+    "title": "A Pareto Front of Control Targets for the Learning Dynamics of Recurrent Neural Networks",
+    "abstract": "Controlling the learning dynamics of recurrent neural networks requires knowing which dynamical regimes to target and how to preserve them while the task is learned. We develop a theoretical framework that turns the selection of such targets into a multi-objective optimization problem with an explicit Pareto front. The front balances temporal reach---how far into the past dependencies can be learned with a given sample budget---against the stability of the modeled time-scale spectrum, while requiring sufficient responsiveness to the available controls. The construction rests on a reach--sensitivity trade-off: under stated late-training assumptions, broadening the spectrum of effective time scales extends temporal reach but weakens control responsiveness and increases the sensitivity of the modeled spectrum. The front quantifies how much stability must be surrendered for a desired increase in temporal reach. Requirements on reach and stability select a target regime; a second stage chooses its most responsive available realization. Experiments on trained gated recurrent networks support the predicted trade-off and demonstrate that selected regimes can be acquired through feedback and maintained while task learning continues. Under the same control budget, balancing these demands significantly improves timely acquisition and maintenance compared with choosing regimes solely to maximize the sensitivity of the modeled spectrum. These results establish dynamical regimes as explicit control targets and provide a foundation for developing reliable and controllable learning with formal guarantees.",
+    "authors": [
+     "Lorenzo Livi",
+     "Filippo Maria Bianchi"
+    ],
+    "published": "2026-12-03T16:33:29Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2612.04786",
+    "url": "https://arxiv.org/abs/2612.04786",
+    "title": "From Quantity to Quality: Cross-Domain Spatial-Temporal Imputation for Water Quality Data with Missing Values",
+    "abstract": "Hydrological systems routinely monitor both water quantity data (e.g., daily discharge) and water quality data (e.g., nutrient concentrations) at the same set of stations. These indicators share a common spatial topology but differ in temporal dynamics and data completeness: quantity data are densely recorded, whereas quality data are sparse due to measurement difficulties or costs. This raises a key research problem: imputing sparsely observed water quality indicators (i.e., target domain) by transferring knowledge from abundant water quantity indicators (i.e., source domain). Existing spatial-temporal imputation methods are typically trained independently for each indicator, failing to explicitly leverage the shared spatial topology or adapt to target-specific temporal dynamics. We propose a cross-domain diffusion model for spatial-temporal imputation. It integrates a shared spatial graph neural network to capture spatially invariant dependencies across domains, together with domain-specific temporal transformers that model distinct temporal patterns. Knowledge transfer is further enhanced by dual-level alignment: (i) spatial structural alignment that encourages similarity between the correlation matrices of spatial nodes across domains, and (ii) frequency-domain temporal alignment that transfers shared low-frequency trends to mitigate distribution discrepancy. Experiments on three water quality indicators from one hydrological monitoring network, under both point-wise and block-wise missingness, show that our method achieves the best accuracy in most settings, with the clearest gains under block-wise missingness. Code implementation is available https://github.com/kexin-kxzhang/CAPRI.",
+    "authors": [
+     "Kexin Zhang",
+     "Ruiyao Xu",
+     "Noah Rudko",
+     "Ting Liu",
+     "Chen Ma",
+     "Rebecca L. Muenich",
+     "K. Selcuk Candan",
+     "Kaize Ding"
+    ],
+    "published": "2026-12-03T01:10:17Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.04835",
+    "url": "https://arxiv.org/abs/2612.04835",
+    "title": "TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models",
+    "abstract": "Time-series foundation models (TSFMs) report strong zero-shot forecasting performance, but where they store factual associations internally that drive a particular forecast, and whether the association can be corrected after a malicious attack are open questions. While these models are increasingly deployed in industrial settings such as power grids, traffic and finance, they remain vulnerable to careful backdoor injections inducing catastrophic operational hazards. To address this, we introduce TS-Edit, a novel model editing framework for adversarial defense in TSFMs. We extend model interpretability approaches built for language models such as causal tracing, ROME, sequential ROME and MEMIT on TimesFM 2.5, a decoder-only transformer model and evaluate the framework on popular time-series benchmarks. We use masked white-box attacks (FGSM, BIM and PGD) to corrupt a single segment of the context window; causal tracing then localizes the damage across various MLP layers and a closed-form rank-one update to the identified feed-forward weight then repairs the corrupted forecast. For instance, a single ROME edit after PGD on UCI Electricity reduces the corrupted-forecast NRMSE by 38.5x, with clean-input specificity drift on the order of 10^-4. Reusing the same PGD-localized layer for BIM and FGSM (cross-attack transfer) repairs those attacks by 12.2x and 1.2x respectively, and consistent results across datasets. Subsequent iterative editing exposes a restoration-versus-specificity trade-off. Sequential ROME gives the most consistent restoration across attacks, whereas MEMIT attains both the lowest error and the lowest specificity under the strongest attack, PGD. In every case the clean-input drift remains negligible. Together, these results demonstrate that both the key-value memory interpretation of feed-forward layers and their localized editability can extend beyond language models.",
+    "authors": [
+     "Vaibhav Achar",
+     "Jathin Shettigar Nagabhushan",
+     "Abhishek Bhardwaj",
+     "Saptarshi Sengupta"
+    ],
+    "published": "2026-12-03T02:14:26Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.05681",
+    "url": "https://arxiv.org/abs/2612.05681",
+    "title": "DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection",
+    "abstract": "Multivariate time series anomaly detection (MTSAD) is essential for the reliable monitoring of complex systems. Although diffusion models have shown strong potential in modeling complex temporal patterns, existing diffusion-based methods still derive anomaly scores mainly from final or aggregated reconstruction and imputation errors. Such endpoint-oriented criteria compress the diffusion process into output discrepancies and may overlook discriminative response evolution across intermediate states. To address this limitation, we propose DREP, a Diffusion Response and Evolution Profiling framework for MTSAD. DREP uses DDIM inversion to construct deterministic trajectories from data to noise and retains predicted noise responses from multiple diffusion states. It further introduces timestamp-preserving Trajectory Response Profiles and Trajectory Evolution Profiles to characterize response patterns across diffusion states and changes between adjacent states, thereby preserving temporally localized trajectory evidence. The resulting representations are modeled against normal diffusion behavior to produce anomaly scores. Extensive experiments on five real-world datasets show that DREP achieves the best average F1 performance among the compared methods, demonstrating the effectiveness of diffusion-state evolution as anomaly evidence for MTSAD.",
+    "authors": [
+     "Xu Su",
+     "Tao Jin",
+     "Guohao Wang",
+     "Zhengwei Gu",
+     "Shanqing Yu",
+     "Qi Xuan",
+     "Songtao Peng"
+    ],
+    "published": "2026-12-03T13:33:53Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.04458",
+    "url": "https://arxiv.org/abs/2612.04458",
+    "title": "Causally aware reinforcement learning agents for autonomous cyber defence",
+    "abstract": "Artificial Intelligence (AI) is seen as a disruptive solution to the ever increasing security threats on network infrastructures. To automate the process of defending networked environments from such threats, approaches such as Reinforcement Learning (RL) have been used to train agents in cyber adversarial games. One primary challenge is how contextual information could be integrated into RL models to create agents which adapt their behaviour to adversarial posture. Two desirable characteristics identified for such models are that they should be interpretable and causal. To address this challenge, we propose an approach through the integration of a causal rewards model with a modified Proximal Policy Optimisation (PPO) agent in Meta's MBRL-Lib framework. Our RL agents are trained and evaluated against a range of cyber-relevant scenarios in the Dstl YAWNING-TITAN (YT) environment. We have constructed and experimented with two types of reward functions to facilitate the agent's learning process. Evaluation metrics include, among others, games won by the defence agent (blue wins), episode length, healthy nodes and isolated nodes. Results show that, over all scenarios, our causally aware agent achieves better performance than causally-blind state-of-the-art benchmarks in these scenarios for the above evaluation metrics. In particular, with our proposed High Value Target (HVT) rewards function, which aims not to disrupt HVT nodes, the number of isolated nodes is improved by 17% and 18% against the model-free and Neural Network (NN) model-based agents across all scenarios. More importantly, the overall performance improvement for the blue wins metric exceeded that of model-free and NN model-based agents by 40% and 17%, respectively, across all scenarios.",
+    "authors": [
+     "Tom Purves",
+     "Konstantinos G. Kyriakopoulos",
+     "Siân Jenkins",
+     "Iain Phillips",
+     "Tim Dudman"
+    ],
+    "published": "2026-12-02T16:45:18Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "cs.CR"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.04473",
+    "url": "https://arxiv.org/abs/2612.04473",
+    "title": "EpICL: Epistemic Tabular Foundation Models for Full Bayesian Inference",
+    "abstract": "Tabular foundation models (TFMs) are currently redefining what is possible in tabular learning, by predicting test set labels from test inputs and the training set in one forward pass. They learn to approximate Bayesian inference, but output only the posterior mean of the conditional law $P_{Y\\mid X}$, not the posterior over it. They thus give no credible interval for a functional of $P_{Y\\mid X}$ such as $\\mathbb E[Y|x]$, and cannot split their uncertainty into an epistemic part, which more data would remove, and an aleatoric part, which it would not. We introduce EpICL (Epistemic In-Context Learning), the first example of an epistemic TFM, which combines the advantages of TFMs for tabular regression and neural processes for modeling full posteriors. For more accurate posteriors, EpICL introduces a warped Student-t process head, which is optionally combined with a latent-variable model, and can be transferred to new TFMs without retraining through copula coupling. On BeyondArena, our models hold the five highest Elo scores in joint likelihood, and beat Kumo Tabular-L, the recent state of the art, on up to 36 out of 38 datasets. We also show that this facilitates large progress in many downstream tasks: For example, our models outperform previous methods in batch active learning, give twice as narrow intervals for average treatment effects at the same coverage level compared to baselines, or outperform every baseline in estimating Bayes risks. Pre-training code and weights can be found at https://github.com/ElSacho/EpICL.",
+    "authors": [
+     "Sacha Braun",
+     "Michael I. Jordan",
+     "Francis Bach",
+     "David Holzmüller"
+    ],
+    "published": "2026-12-02T18:37:02Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG",
+     "stat.ME"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.04475",
+    "url": "https://arxiv.org/abs/2612.04475",
+    "title": "What the Geometry of Good Models Tells Us",
+    "abstract": "Practitioners using machine learning on noisy tabular data can often find simpler, more interpretable models with the same accuracy as black box models. In some cases, this is because the noise in the data induces a large Rashomon set, that is, a large set of near-optimal models, which then frequently contains simpler models. However, our understanding of this effect from discrete hypothesis classes --- the Rashomon set's size, the diversity of its predictions, and implicit regularization --- leads to seeming contradictions in continuous hypothesis spaces, and thus does not directly establish whether noise should necessarily induce simpler or more diverse models. We reconcile the seemingly conflicting effects by showing geometrically that noise makes simpler models available through separate mechanisms for linear, logistic, and generalized additive models. We introduce the Rashomon reducibility cost to quantify whether a given model simplification is possible within the Rashomon set, and characterize how this cost changes under general data properties such as label noise. For practitioners working with noisy tabular data, our results suggest that simpler, more interpretable models will be included in the Rashomon set, so that black box models will generally not be needed.",
+    "authors": [
+     "Alexis Fox",
+     "Samuel Orellana Mateo",
+     "Krish Yadav",
+     "Yiyang Sun",
+     "Zachery Boner",
+     "Cynthia Rudin"
+    ],
+    "published": "2026-12-02T18:48:45Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.04622",
+    "url": "https://arxiv.org/abs/2612.04622",
+    "title": "Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations",
+    "abstract": "Predicting the evolution of a physical system is difficult when the material and transport coefficients of the system are available only through sparse and noisy measurements. We propose Lego-Diffusion, which infers and assembles the operator blocks of discretized partial differential equations (PDEs) directly from coefficient measurements. In the offline stage, Lego-Diffusion trains a separate conditional diffusion model for each physical process, including diffusion, advection, reaction, drift, and forcing. Each conditional diffusion model maps sparse, noisy coefficient measurements to the corresponding operator block through a structure-preserving parameterization. The parameterization enforces the symmetry associated with dissipation or conservation. For linear systems, each generated sample then satisfies a discrete energy law under backward Euler or implicit midpoint time integration. In the online stage, the trained diffusion models generate operator blocks conditioned on new coefficient measurements and assemble the generated blocks into multiple systems with different combinations of physical processes, without additional training. As a result, the plug-and-play design enables Lego-Diffusion to analyze a variety of multiphysics systems. In numerical experiments, we compare Lego-Diffusion with DiffusionPDE on six two-dimensional problems, including porous-medium dynamics and forced Navier-Stokes flows. Relative to reference solutions computed with the exact coefficients, the final-time relative L2 errors range from 0.72% to 7.38% for Lego-Diffusion and from 1.60% to 75.90% for DiffusionPDE. On three three-dimensional problems, the corresponding ranges are 3.48% to 7.24% and 9.47% to 32.97%, respectively. Additionally, we derive an a priori error bound in terms of the predicted operator blocks for exemplary linear PDEs.",
+    "authors": [
+     "Bongseok Kim",
+     "Jiahao Zhang",
+     "Yueqi Wang",
+     "Guang Lin"
+    ],
+    "published": "2026-12-02T20:54:33Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.NA"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.04721",
+    "url": "https://arxiv.org/abs/2612.04721",
+    "title": "PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection",
+    "abstract": "Time-series anomaly detection (TSAD) is typically performed without supervision in two steps: scoring, which assigns each time step an anomaly score, and thresholding, which converts the scores into binary decisions. Prior work largely focuses on scoring and leaves thresholding to ad hoc heuristics, yet no threshold can recover an anomaly that the scores rank below normal fluctuations. This raises a key question: given anomaly scores from a black-box detector, how can we jointly refine the scores and select a decision threshold without labels? To address this question, we propose PVBoost, an unsupervised, model-agnostic framework that couples score refinement, i.e., correcting the scores of a fixed detector, with threshold selection. PVBoost formulates refinement as iterative boosting and uses the variance of weak-learner predictions across iterations as a label-free indicator of abnormality, since anomalies are intrinsically harder to model. Because noise also produces such variance, PVBoost weights it by each time step's anomaly posterior, the probability of belonging to the anomalous component of a Gaussian mixture fitted to the current scores. Refined scores in turn sharpen the posteriors, forming a posterior-variance feedback loop, and the final posteriors, checked by a test of whether flagged time steps form contiguous segments, determine the threshold. We perform an extensive evaluation using 16 statistical and neural detectors on an established TSAD benchmark comprising 530 time series across nine domains. Score refinement improves average threshold-independent VUS-PR by 6.9% and 15.6% over the original scores in the univariate and multivariate settings, respectively. Coupling refinement with threshold selection yields larger relative gains in average threshold-dependent F-score of 71.9% and 132.1%, respectively, over three-sigma thresholding of the original scores.",
+    "authors": [
+     "Qinghua Liu",
+     "John Paparrizos"
+    ],
+    "published": "2026-12-02T22:58:41Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.04974",
+    "url": "https://arxiv.org/abs/2612.04974",
+    "title": "Fit2Mix: Zero-Shot Time Series Forecasting with 2k Parameters",
+    "abstract": "Universal zero-shot time series forecasting requires a single shared model to handle heterogeneous sampling frequencies, lookback lengths, and horizons across domains. From a Bayesian decision view, experience-driven forecasting seeks future trajectories with maximum posterior support given observed history. Existing Time Series Foundation Models (TSFMs), however, entangle pattern and reliability matching with local dynamics extrapolation in one high-capacity backbone, incurring heavy parameter and computational overhead. We argue that local dynamics (periodicity, damped trends, and short-term residuals) vary continuously across series and are best extrapolated on the fly from the visible lookback window, whereas reliability-matching rules based on historical backtesting and sample support transfer cleanly across domains. Following this principle, we propose Fit2Mix, concentrating all cross-source pretraining into a hierarchical matching readout of only 2,430 (2.4K) shared parameters. For each request, Fit2Mix fits complementary local operators on the visible history to roll out candidate trajectories, runs multi-origin historical backtesting inside the lookback window to extract dimensionless error and cycle-support features, infers full-horizon convex combination weights, and fuses short-term and long-history state banks within a volatility-bounded neighborhood. Across 125 tasks spanning the 28-task LTSF and 97-task cross-domain GIFT-Eval benchmarks, Fit2Mix cuts shared parameters by 3-5 orders of magnitude, uses only 57.2 MiB peak CPU memory at 66.8 ms single-request latency, outperforms lightweight pretrained models and mainstream TSFMs, and matches recent 100M-scale foundation models.",
+    "authors": [
+     "Xiang Ao",
+     "Fanda Fan",
+     "Jianfeng Zhan"
+    ],
+    "published": "2026-12-03T04:44:36Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.04978",
+    "url": "https://arxiv.org/abs/2612.04978",
+    "title": "Agent Memory Scaling Laws for Verified Trainium Kernel Generation",
+    "abstract": "Coding agents, while powerful, exhibit the tendency to produce voluminous code artifacts that lead to a lack of trust and reliability. Formal verification methods mitigate this by enforcing that the agent's code satisfy a set of predetermined \"contracts\", where the code must pass a proof-of-correctness check to be admissible. In the limit, any language model with full support will produce a verified solution given unbounded time. Thus, time-to-solution is the principal metric that distinguishes the quality of agents in the verified setting. We study how this search cost, measured in output tokens, scales with the size of an in-context curriculum and depends on its composition. Our testbed is iterative Trainium kernel generation, using a formal verifier on Rust representations and fixed acceptance checks. Across held-out targets, task-relevant curricula exhibit an approximate power law between curriculum size and log-speedup over the measured range, and outperform generic verified code. According to the theory of stochastic dynamical systems, the power-law exponent provides an empirical estimate of the growth rate of algorithmic mutual information between curriculum and target task as the curriculum grows. Curated curricula reach about a 2.9x output-token speedup over no curriculum; the lowest measured solve cost is 52% lower, including curriculum prefill. To select examples before running the search, we evaluate a score based on how they change the likelihood of the unfinished target program, which strongly predicts downstream speedup. Curriculum also improves solve rates for weaker agents and yields faster executable kernels at a fixed search budget.",
+    "authors": [
+     "Simran Kaur",
+     "Evan Becker",
+     "Benjamin Bowman",
+     "Aditya Golatkar",
+     "Alessandro Achille",
+     "Wei Xia",
+     "Stefano Soatto"
+    ],
+    "published": "2026-12-03T04:48:21Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.05032",
+    "url": "https://arxiv.org/abs/2612.05032",
+    "title": "The Price of Generality in Time Series Foundation Models: GRAIN for Yearly Forecasting",
+    "abstract": "Foundation models are typically trained as generalists, optimised for average predictive performance across broad and heterogeneous tasks. Motivated by the classical James-Stein phenomenon, we develop a theory that explains why such models can remain suboptimal on specific domains despite strong aggregate performance. We interpret pretraining as empirical Bayes-risk minimisation under a corpus-induced task prior, and define the \\emph{price of generality} as the excess risk incurred on a target domain when using a rule optimised for a broader population. While the argument applies broadly to foundation models, it has practical relevance mostly for cases with a limited amount of information in the prompt. Consequently, we study yearly forecasting as a concrete application of this theory. Yearly series are practically important but systematically underrepresented in existing pretraining corpora, and their short histories make predictions more sensitive to prior misspecification. Following our developed theory, we introduce GRAIN, a specialist prior-data fitted network trained on simulations from a posterior-informed prior estimated from real yearly series. On the yearly subset of the GIFT-Eval, GRAIN outperforms generalist foundation models and statistical baselines without data leakage, supporting the benefit of aligning the training prior with the target task population.",
+    "authors": [
+     "Xueying Long",
+     "Che-Yu Wu",
+     "Angus Dempster",
+     "Daniel F. Schmidt",
+     "Christoph Bergmeir"
+    ],
+    "published": "2026-12-03T05:38:56Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.05039",
+    "url": "https://arxiv.org/abs/2612.05039",
+    "title": "Reconstruction-Based Sobolev Supervision for Time Series Forecasting",
+    "abstract": "Standard training objectives for time series forecasting primarily penalize pointwise value errors, providing limited explicit supervision over how predictions evolve over the forecasting horizon. Derivative alignment offers a natural way to capture such temporal evolution, while numerical differentiation of discrete observations is highly sensitive to noise and high-frequency perturbations. We propose Sobolev Loss, a forecasting objective that enables value and derivative supervision through differentiable function reconstruction. Specifically, it reconstructs predicted and target sequences as smooth functions, aligns their reconstructed values and analytic derivatives at the original timestamps, and supervises the reconstruction residuals to preserve information outside the smooth representation. We perform residual autocorrelation diagnostics on the training data to automatically calibrate variable-specific reconstruction bandwidths, avoiding additional validation-based hyperparameter tuning. Sobolev Loss modifies only the training objective, leaving model architectures and inference procedures unchanged. Extensive experiments across diverse datasets, forecasting horizons, and forecasting backbones, including deep time-series models and time-series foundation models, demonstrate broad improvements in forecasting accuracy and provide evidence of improved temporal fidelity.",
+    "authors": [
+     "Haochen Xu",
+     "Linduo Huang",
+     "Songqiao Han",
+     "Minqi Jiang"
+    ],
+    "published": "2026-12-03T05:42:52Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.05070",
+    "url": "https://arxiv.org/abs/2612.05070",
+    "title": "System Prompt Extraction against Vision-Language Models",
+    "abstract": "System prompts are a foundational component of deployed vision-language large models (VLLMs), enabling service providers to shape model behavior, enforce usage policies, and embed proprietary business logic through confidential instructions prepended to user inputs at inference time. As these instructions frequently encode competitive advantages and sensitive operational details, they are treated as protected assets by deploying organizations. Prior work has demonstrated that system prompts are susceptible to extraction attacks, wherein adversaries construct malicious queries to coerce a model into disclosing its hidden context. However, existing attacks operate exclusively in the textual modality, leaving the visual channel entirely unexplored as an attack vector. This is a significant oversight: visual tokens are projected into the text embedding space, making the image a co-equal input to the decoder that processes the system prompt, and an attack surface that text-only defenses miss. In this paper, we present the first system prompt extraction attack against VLLMs that operates entirely through the image modality. We introduce DISPEL, a DIffusion-guided System Prompt Extraction via reinforcement Learning that formulates adversarial image generation as a learned policy problem and fine-tunes a pretrained diffusion model with LoRA, encoding the adversarial signal in image semantics rather than an additive perturbation, so that generated images reliably elicit system prompt leakage while resisting purification-based defenses. Extensive evaluation across multiple VLLMs and datasets demonstrates that DISPEL successfully extracts hidden system prompts and significantly outperforms state-of-the-art text-based baselines on exact-match metrics, exposing a critical and previously uncharacterized attack surface in deployed multi-modal systems.",
+    "authors": [
+     "Khanh Nguyen",
+     "Raouf Kerkouche",
+     "Mario Fritz",
+     "Dimosthenis Karatzas"
+    ],
+    "published": "2026-12-03T06:18:07Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CR"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.05078",
+    "url": "https://arxiv.org/abs/2612.05078",
+    "title": "Fast and Interpretable Sequence Classification through Lazy Rule Learning",
+    "abstract": "Sequence classification is a crucial pattern recognition issue with many applications in various domains. However, existing methods primarily focus on improving the predictive accuracy, with only a few attempts to enhance interpretability. These approaches are often hindered by high computational cost in classifier construction, difficulty in providing precise explanations for each individual sequence, etc. To address these issues, we propose a fast and interpretable sequence classification method that independently learns the local optimal rule for each test sequence using a lazy learning strategy. Each rule is only made up of one short and discriminative subsequence and its corresponding class label, offering a more accurate and transparent classification decision. Extensive experiments on real-world data sets demonstrate that our method achieves competitive predictive performance while offering more concise explanations and favorable computational efficiency compared with existing interpretable sequence classification approaches.",
+    "authors": [
+     "Pengju Li",
+     "Xinying Liu",
+     "Mudi Jiang",
+     "Lianyu Hu",
+     "Zengyou He"
+    ],
+    "published": "2026-12-03T06:27:07Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.05082",
+    "url": "https://arxiv.org/abs/2612.05082",
+    "title": "LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors",
+    "abstract": "Large language models (LLMs) can adapt anomaly detection to heterogeneous time series, but recent LLM-based detectors keep the model in the scoring loop, coupling score production to repeated context construction and model inference. We introduce LLMDP-U, which uses an LLM as a detector compiler: from a statistical profile of a reference prefix and a numerical interface, it generates and validates a series-specific Python program that emits multiple continuous anomaly scores. The retained program then executes without further LLM calls, and a fixed label-free rank fusion produces the final score. Evaluated offline and transductively on TSB-AD-U Eval-350, Opus-compiled programs achieve 0.5498 Average VUS-PR, a +0.0500 gain over a no-LLM Canonical Program and the third-highest result on the leaderboard. Performance increases from Haiku to Sonnet to Opus under a shared protocol, while a matched-size exhaustive primitive bank does not reproduce the Opus gain. An audit of 1,194 programs reveals recurring profile-conditioned activity, persistence, and value-support mechanisms. Together, these results establish detector programming as a third design point between fixed numerical detectors and recurring foundation-model inference: adaptation is compiled into a persistent, inspectable artifact, while score execution remains numerical.",
+    "authors": [
+     "Ziqi Zhu",
+     "Guanghui Wang",
+     "Zhihao Lin",
+     "Hao Huang",
+     "Bing Zhu",
+     "Ziyuan Li",
+     "Yingli Liu",
+     "Zhendong Bei",
+     "Peiyang He"
+    ],
+    "published": "2026-12-03T06:34:50Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2612.04736",
+    "url": "https://arxiv.org/abs/2612.04736",
+    "title": "YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction",
+    "abstract": "Experimentally supported microRNA (miRNA)-protein interactions are limited and unevenly distributed across proteins, motivating transfer from larger RNA-binding resources. We present YMiRNet, a supervised multimodal scoring framework that integrates RNA/miRNA nucleotide sequences, protein evolutionary profiles, and protein contact maps. Dedicated encoders feed an attention-guided fusion module and a binary prediction head. The same three-branch architecture is first pretrained on RNA-RNA-binding protein examples and then adapted to a smaller miRNA-associated resource. This scoring formulation complements the candidate discovery and similarity analysis workflow of DeepMiRBP. On the inherited target benchmark, YMiRNet achieves accuracy of 0.862, F1 of 0.868, and ROC-AUC of 0.879. Within-model ablations show absolute ROC-AUC differences of 0.009 for source pretraining, 0.015 for the full input set relative to sequence alone, and 0.004 for attention fusion relative to concatenation. These descriptive results support further investigation of transfer and complementary protein features under limited target supervision. We distinguish held-out-example classification from candidate discovery and identify the provenance, uncertainty, and entity-disjoint evaluations needed to assess broader biological use.",
+    "authors": [
+     "Sasan Azizian",
+     "Elham Rastegari",
+     "Juan Cui"
+    ],
+    "published": "2026-12-02T23:13:47Z",
+    "primary": "q-bio.QM",
+    "cats": [
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.04555",
+    "url": "https://arxiv.org/abs/2612.04555",
+    "title": "GPA: Generative Population Annealing for Test-Time Sequence Design with Pretrained Generative Models",
+    "abstract": "Oracle-guided biological sequence design must improve predicted function without moving outside the sequence distribution where the oracle is trustworthy. We introduce Generative Population Annealing (GPA), a test-time sampler for sequence design with a frozen generator and frozen oracle. GPA uses established annealed sequential Monte Carlo machinery in an outer loop over completed sequences. Effective sample size determines the reward increment, after which sequences are reweighted, systematically resampled, and mutated through a model-specific operation supplied by the frozen generator. The terminal population is retained for downstream selection. A reward-tilted prior provides the theoretical reference; practical variants modify the proposal or objective to trade activity, specificity, fidelity, and diversity. Across enhancer and promoter benchmarks, GPA scales to thousands of sequences and is competitive with inference-time samplers, gradient-based editors, tree-search diffusion, and reward-fine-tuned generators. The same inference loop is evaluated with masked discrete-diffusion and autoregressive DNA generators. Within a fixed inference configuration, varying the terminal reward temperature produces different activity-fidelity operating points without reward-specific generator fine-tuning. We characterize this trade-off together with the contributions of population search and downstream selection. Specialized baselines retain higher raw activity, accessibility, or diversity at their own operating points. Cross-oracle evaluation tests transfer to a held-out predictor, and a sequence-level audit finds shorter homopolymer runs than Ctrl-DNA in the HepG2 design pools (5.1 bp mean maximum run versus 20.9 bp). All validation remains computational.",
+    "authors": [
+     "Anirban Sarkar",
+     "Alejandra Duran",
+     "Peter K Koo"
+    ],
+    "published": "2026-12-02T19:34:56Z",
+    "primary": "q-bio.GN",
+    "cats": [
+     "q-bio.GN",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.05134",
+    "url": "https://arxiv.org/abs/2612.05134",
+    "title": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+    "abstract": "Function-conditioned protein design maps a functional specification to a protein sequence. Benchmarks report alignment and foldability alongside novelty and diversity. These measurements do not identify whether a high alignment score reflects target response, reference overlap, or compatibility with many specifications. On public PDFBench outputs, exact retrieval outscores the evaluated generators on alignment in both task settings. Conversely, unconditioned protein language models largely clear the reference gate while ranking their assigned specification near chance. We introduce GROVE, a candidate-level diagnostic vector with two complementary audits. Reference control tests target preference over a fixed control together with a declared-reference gate; same-task target ranking compares the assigned specification against the full task pool. Structural and annotation evidence remain separate supporting diagnostics. InterPro conditioning improves average target ranking across two scorers and a separate three-seed generation experiment. However, reference-control gains depend on the reference bank, search settings and control texts. GROVE distinguishes exact retrieval, reference-distant but specification-insensitive generation, and scorer-consistent evidence of functional conditioning without treating computational diagnostics as biological validation.",
+    "authors": [
+     "Leandro Yu Jin Liang",
+     "Bin Feng",
+     "Zi-Ang Ma",
+     "Jingyu Liu",
+     "Ming Zhang"
+    ],
+    "published": "2026-12-03T07:18:11Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.05361",
+    "url": "https://arxiv.org/abs/2612.05361",
+    "title": "GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors",
+    "abstract": "Biomolecular function depends on how rapidly they interconvert among the stable states during their interactions with other molecules, whose underlying mechanism is encoded in transition-state (TS) structures of the molecular complexes. Yet due to the intrinsic instability, scarce population and therefore little supply of TS structures for training, structure prediction has been forced to focus only on the stable states. Here we introduce GPCRproc, which combines small-scale transition-state references with pre-trained generative models to generate and prioritize candidate transition-state complexes for ligand-dependent activation of G-Protein-Coupled-Receptors - the largest drug target superfamily. Pre-trained models are first used to generate an ensemble of transition-state-like backbone conformation. These backbones are then classified by tens of reference transition-state structures obtained from automated path searching and atomistic molecular dynamics simulations. Based on the same reference training data, ligand-conditioned selection is further performed to identify transition-state candidates using a reference-defined pocket setting and all-atom reconstruction. We show that, for the S1PR1 receptor, the best among top 5 candidate from our ranker trained on a small set with 22 path simulation data reached reasonable agreement with reference data: heavy atom RMSD to ground truth transition-state structures are 3.985 $\\mathring{\\mathrm{A}}$ and 4.028 $\\mathring{\\mathrm{A}}$ respectively for the training set and an independent testing set. Given the steady advancements in hardware and algorithms that will keep boosting the supply throughput of kinetic simulation data, this proof-of-concept warrants a promising path towards accurate and efficient predictions of transition-state structures for industrial applications.",
+    "authors": [
+     "Jianyu Yang",
+     "Yuzhe Zhou",
+     "Rujuan Ti",
+     "Kun Xi",
+     "Chuhao Wu",
+     "Zhen Li",
+     "Hao Wu",
+     "Lizhe Zhu"
+    ],
+    "published": "2026-12-03T09:47:38Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.06059",
+    "url": "https://arxiv.org/abs/2612.06059",
+    "title": "Diffusion Adaptation Under Distribution Shifts via Distributionally Robust Optimization",
+    "abstract": "Fine-tuning pretrained diffusion models to optimize downstream utilities is central to their real-world deployment. Existing fine-tuning methods typically optimize average performance under the training distribution but can be vulnerable to test-time distribution shifts. We study shifts in group proportions, such as changes in the relative frequencies of text-prompt categories or protein-backbone classes. To address these shifts, we propose Group Distributionally Robust Generative Optimization (GDRGO), which maximizes worst-case expected reward over a prescribed uncertainty set of group mixtures. Unlike prior approaches that alternate between group-weight estimation and model update, we derive an exact reformulation that decomposes GDRGO into a lightweight group-weight optimization followed by a single fine-tuning run with a specific reward. This decomposition allows to bypass repeated model evaluation to update adversarial group weights during fine-tuning, substantially improving computational efficiency. Experiments on 2D illustrative settings, text-to-image generation with continuous diffusion models, and protein inverse folding with discrete diffusion models demonstrate the practical effectiveness of GDRGO.",
+    "authors": [
+     "Zifan Wang",
+     "Amir Mohammad Karimi Mamaghan",
+     "Riccardo De Santi",
+     "Ya-Ping Hsieh",
+     "Stefan Bauer",
+     "Michael M. Zavlanos",
+     "Andreas Krause",
+     "Karl H. Johansson"
+    ],
+    "published": "2026-12-03T16:51:35Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
