@@ -1,0 +1,878 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T18:18+00:00",
+ "window": [
+  "2026-12-06T18:18+00:00",
+  "2026-12-08T18:18+00:00"
+ ],
+ "scanned": 320,
+ "topics": {
+  "charm": [
+   {
+    "id": "2612.10863",
+    "url": "https://arxiv.org/abs/2612.10863",
+    "title": "Hadroquarkonium recalibrated: data-driven polarizabilities and the $ψ(2S)$ pentaquark and tetraquark states",
+    "abstract": "Hadroquarkonium binds a compact quarkonium to a light hadron through the chromoelectric dipole interaction, whose strength is the product of the quarkonium chromoelectric polarizability $α$ and the energy-momentum-tensor densities of the hadron. We recalibrate this picture on the dispersive nucleon gravitational form factors, propagating their uncertainties, and restore the quark-mass term of the QCD trace anomaly. Read as the $ψ(2S)N$ pentaquark, the $P_c(4440)/P_c(4457)$ doublet fixes the two quarkonium parameters of the framework: $α(2S)=10.9\\,^{+5.9}_{-4.1} \\text{GeV}^{-3}$ from its mass, and the transition ratio $α_{\\rm tr}/α$ from its two widths; everything that follows uses no further quarkonium input. Confronted with the lattice $J/ψ$-$N$ scattering length, the same potential returns $α(1S)=2.3\\pm0.7\\ \\text{GeV}^{-3}$. Carried unchanged to the hidden-charm tetraquarks, the calibration singles out $χ_{c1}(4274)$ among the seven $J/ψ\\,φ$ structures and predicts a $ψ(2S)ω$ triplet near $4.4$ GeV. By heavy-quark spin symmetry every $ψ(2S)$ state has an $η_c(2S)$ partner about $47$ MeV below it. For the $Υ(2S)N$ pentaquark the same nucleon yields the existence condition $α_Υ(2S)>0.58\\,α(2S)$, which the leading-order estimate does not reach.",
+    "authors": [
+     "Herzallah Alharazin",
+     "Julia Yu. Panteleeva",
+     "Irina A. Perevalova"
+    ],
+    "published": "2026-12-07T11:24:38Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "nucl-th"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.11028",
+    "url": "https://arxiv.org/abs/2612.11028",
+    "title": "Müller-Israel-Stewart versus Langevin description of charm-quark transport in an expanding quark-gluon plasma",
+    "abstract": "Heavy quarks are sensitive probes of the quark-gluon plasma (QGP) created in ultrarelativistic heavy-ion collisions. In the limit of multiple soft scatterings of the heavy quark off the light partons of the medium, its dynamics is described by a Fokker-Planck/Langevin equation. The lowest moments of that equation can be cast into a Müller-Israel-Stewart (MIS) hydrodynamic description of the heavy-quark conserved current. The purpose of this paper is twofold. First, we test the internal consistency of the hydrodynamic description for charm quarks on a boost-invariant, radially expanding QGP background for central Pb-Pb collisions. Second, we compare the kinetic and the hydrodynamic descriptions of charm quarks on the same QGP background during the fluid evolution and for transverse-momentum spectra obtained at freeze-out. We find that the level of agreement depends strongly on the treatment of the out-of-equilibrium distribution function at freeze-out and on the heavy-quark spatial diffusion coefficient $D_sT$.",
+    "authors": [
+     "Ruwen Schulz",
+     "Federica Capellino",
+     "Silvia Masciocchi"
+    ],
+    "published": "2026-12-07T13:15:56Z",
+    "primary": "nucl-th",
+    "cats": [
+     "nucl-th",
+     "hep-ph"
+    ],
+    "topics": [
+     "charm"
+    ]
+   },
+   {
+    "id": "2612.10654",
+    "url": "https://arxiv.org/abs/2612.10654",
+    "title": "Activity around $J/ψ$ mesons as a probe of their production mechanism",
+    "abstract": "In non-relativistic quantum chromodynamics (NRQCD), the hadronic activity around a quarkonium is expected to depend on its production mechanism, since a heavy-quark pair produced in a color-octet state must emit soft gluons to neutralize its color. The possibility to exploit this in order to characterize the production mechanism is studied at generator level for direct $J/ψ$ production in proton-proton collisions at $\\sqrt{s}=13$ TeV, using two samples generated at lowest order in NRQCD with HELAC-Onia and Pythia, one from a color-singlet and one from a color-octet $c\\bar{c}$ pair, in an acceptance that mimics that of the LHCb experiment. The activity is characterized with charged particles inside a cone centered on the $J/ψ$ and two cones transverse to it. The scalar sum of the transverse momenta of the charged particles in the cone centered on the $J/ψ$ gives the best separation between the two generated simulation samples. Its separation power grows with the $J/ψ$ transverse momentum, as the octet radiation becomes more collimated. However, a non-negligible part of this radiation reaches the transverse cones. These cones are therefore not a neutral estimate of the activity independent of the production mechanism. For this reason, a measurement of the scalar-sum distributions in the cones centered on and transverse to the $J/ψ$ is proposed, to be compared directly with production models implemented in Monte-Carlo simulations.",
+    "authors": [
+     "Lidia Carcedo Salgado",
+     "Cibrán Santamarina Ríos",
+     "Charlotte Van Hulse"
+    ],
+    "published": "2026-12-07T09:08:21Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   }
+  ],
+  "cp": [
+   {
+    "id": "2612.10254",
+    "url": "https://arxiv.org/abs/2612.10254",
+    "title": "Spontaneous CP Violation in Split Supersymmetry",
+    "abstract": "We present a supersymmetric framework to solve the strong CP problem via spontaneous CP violation. A $U(1)$ horizontal symmetry ensures that the determinant of the quark mass matrices remains real while allowing a nonzero Cabibbo-Kobayashi-Maskawa (CKM) phase. Supersymmetry (SUSY) protects the strong CP phase from radiative corrections by virtue of the non-renormalization theorem. However, SUSY breaking reintroduces potentially dangerous corrections through flavor-violating soft terms and anomaly mediation. To address this challenge, we consider split SUSY realized in a five-dimensional no-scale supergravity model with Scherk-Schwarz SUSY breaking. The resulting mass hierarchy between heavy scalar superpartners and relatively light gauginos and higgsinos suppresses radiative corrections to the strong CP phase, while the no-scale structure suppresses potentially dangerous contributions from anomaly mediation. We further examine higher-dimensional operators involving the CP-violating fields and derive constraints on their vacuum expectation values. We demonstrate that the strong CP phase can remain below the experimental bound while accommodating the observed CKM phase and a phenomenologically viable supersymmetric spectrum.",
+    "authors": [
+     "Shihwen Hor",
+     "Fangchao Liu",
+     "Yuichiro Nakai",
+     "Hajime Otsuka"
+    ],
+    "published": "2026-12-07T03:17:23Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "topics": [
+     "cp"
+    ]
+   },
+   {
+    "id": "2612.10002",
+    "url": "https://arxiv.org/abs/2612.10002",
+    "title": "Probing reheating temperature in non-thermal leptogenesis from inflaton decay",
+    "abstract": "Non-thermal leptogenesis via direct inflaton couplings to right-handed neutrinos (RHNs) naturally connects inflation, baryogenesis, and neutrino physics, offering a minimal framework for describing the early history of the universe. In this work, we extend our previous studies to include contributions from all three generations of RHNs, as is generally necessary in the absence of significant washout. We systematically classify the possible decay scenarios, analyze the corresponding cosmological evolution, and derive analytical expressions for the resulting baryon yields. We demonstrate that compatibility with neutrino oscillation data excludes both the fully delayed-decay scenario and the mixed-decay scenario involving two delayed RHNs and one promptly decaying RHN, even before requiring agreement with the observed baryon yield. For the remaining viable scenarios, we determine the allowed ranges of the reheating temperature through numerical optimization and identify the physical constraints governing their boundaries. We find substantial differences in the viable parameter space compared with the single-generation treatment, highlighting the importance of accounting for contributions from all three RHN generations. These results are obtained without specifying a particular inflationary potential or neutrino flavor model. Our findings establish a direct connection between neutrino oscillation observables and the cosmological evolution underlying non-thermal leptogenesis, providing a more realistic, phenomenologically consistent, and predictive framework that can be further tested through future cosmological observations and neutrino experiments.",
+    "authors": [
+     "Xinyi Zhang"
+    ],
+    "published": "2026-12-06T20:26:09Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.CO"
+    ],
+    "topics": [
+     "cp"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "id": "2612.10597",
+    "url": "https://arxiv.org/abs/2612.10597",
+    "title": "T-asymmetry due to specific polarizations of muon and vector mesons in the semileptonic decays of $B^+$ and $D^+\\to Vμ^+ ν$",
+    "abstract": "We analyse the time-reverse symmetry violating effects due to the polarizations of the muon and vector mesons in the final state of the semileptonic decays of $B^+$ and $D^+\\to Vμ^+ ν$. We find that there are possibly $T$-violation effects in the semileptonic decays of the heavy-flavored mesons with vector light mesons in the final state, which stem not only from the muon polarization normal to the decay plane of the semileptonic decay, but also from the the different polarization states of the vector meson. The $T$-violation effect vanishes in the standard model (SM). It can only emerge in some models beyond the SM, such as the multi-Higgs-doublet model, which depends on the magnitude of the values of parameters in the new physics model.",
+    "authors": [
+     "Mao-Zhi Yang",
+     "Yi-Chi Zhang"
+    ],
+    "published": "2026-12-07T08:26:21Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.10654",
+    "url": "https://arxiv.org/abs/2612.10654",
+    "title": "Activity around $J/ψ$ mesons as a probe of their production mechanism",
+    "abstract": "In non-relativistic quantum chromodynamics (NRQCD), the hadronic activity around a quarkonium is expected to depend on its production mechanism, since a heavy-quark pair produced in a color-octet state must emit soft gluons to neutralize its color. The possibility to exploit this in order to characterize the production mechanism is studied at generator level for direct $J/ψ$ production in proton-proton collisions at $\\sqrt{s}=13$ TeV, using two samples generated at lowest order in NRQCD with HELAC-Onia and Pythia, one from a color-singlet and one from a color-octet $c\\bar{c}$ pair, in an acceptance that mimics that of the LHCb experiment. The activity is characterized with charged particles inside a cone centered on the $J/ψ$ and two cones transverse to it. The scalar sum of the transverse momenta of the charged particles in the cone centered on the $J/ψ$ gives the best separation between the two generated simulation samples. Its separation power grows with the $J/ψ$ transverse momentum, as the octet radiation becomes more collimated. However, a non-negligible part of this radiation reaches the transverse cones. These cones are therefore not a neutral estimate of the activity independent of the production mechanism. For this reason, a measurement of the scalar-sum distributions in the cones centered on and transverse to the $J/ψ$ is proposed, to be compared directly with production models implemented in Monte-Carlo simulations.",
+    "authors": [
+     "Lidia Carcedo Salgado",
+     "Cibrán Santamarina Ríos",
+     "Charlotte Van Hulse"
+    ],
+    "published": "2026-12-07T09:08:21Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.11294",
+    "url": "https://arxiv.org/abs/2612.11294",
+    "title": "Higher-Order Corrections to the Quark Effective Weak Mixing Angle",
+    "abstract": "We investigate the impact of pure quantum chromodynamics (QCD) and mixed QCD-electroweak (EW) vertex corrections to the quark effective weak mixing angle, up to third order. While non-singlet QCD corrections cancel in the ratio of the vector and axial-vector form factors for massless external quarks, singlet contributions do not cancel. In particular, the large mass splitting in the third quark generation induces sizable axial singlet contributions to the weak mixing angle, starting at two-loop in QCD. We also compute the previously unavailable top-quark mass-dependent photonic axial singlet contribution at three loops. We find that the two-loop pure-QCD corrections are large and shift the bottom quark effective weak mixing angle by $\\mathcal{O}(10^{-3})$, whereas the three-loop pure-QCD and mixed QCD-EW corrections are important for precision studies at future colliders. Our results constitute an important contribution for a statistically significant comparison between the theoretical prediction and the experimental determination of the quark effective weak mixing angle at the $\\mathcal{O}(10^{-4})$ level.",
+    "authors": [
+     "Tanmoy Pati",
+     "Narayan Rana",
+     "Alessandro Vicini"
+    ],
+    "published": "2026-12-07T15:24:05Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-th"
+    ],
+    "topics": [
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2612.10863",
+    "url": "https://arxiv.org/abs/2612.10863",
+    "title": "Hadroquarkonium recalibrated: data-driven polarizabilities and the $ψ(2S)$ pentaquark and tetraquark states",
+    "abstract": "Hadroquarkonium binds a compact quarkonium to a light hadron through the chromoelectric dipole interaction, whose strength is the product of the quarkonium chromoelectric polarizability $α$ and the energy-momentum-tensor densities of the hadron. We recalibrate this picture on the dispersive nucleon gravitational form factors, propagating their uncertainties, and restore the quark-mass term of the QCD trace anomaly. Read as the $ψ(2S)N$ pentaquark, the $P_c(4440)/P_c(4457)$ doublet fixes the two quarkonium parameters of the framework: $α(2S)=10.9\\,^{+5.9}_{-4.1} \\text{GeV}^{-3}$ from its mass, and the transition ratio $α_{\\rm tr}/α$ from its two widths; everything that follows uses no further quarkonium input. Confronted with the lattice $J/ψ$-$N$ scattering length, the same potential returns $α(1S)=2.3\\pm0.7\\ \\text{GeV}^{-3}$. Carried unchanged to the hidden-charm tetraquarks, the calibration singles out $χ_{c1}(4274)$ among the seven $J/ψ\\,φ$ structures and predicts a $ψ(2S)ω$ triplet near $4.4$ GeV. By heavy-quark spin symmetry every $ψ(2S)$ state has an $η_c(2S)$ partner about $47$ MeV below it. For the $Υ(2S)N$ pentaquark the same nucleon yields the existence condition $α_Υ(2S)>0.58\\,α(2S)$, which the leading-order estimate does not reach.",
+    "authors": [
+     "Herzallah Alharazin",
+     "Julia Yu. Panteleeva",
+     "Irina A. Perevalova"
+    ],
+    "published": "2026-12-07T11:24:38Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "nucl-th"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.09993",
+    "url": "https://arxiv.org/abs/2612.09993",
+    "title": "Bound to Move as One: The Network Within the Hadron",
+    "abstract": "Hadrons contain several interacting constituents, yet many hadron families follow strikingly simple excitation patterns labeled by a single radial number. We ask how several components can support such a description and what information about the interior survives in it. We explore the question in a toy model: networks on the boundaries of two-dimensional topological $BF$ strips with gauge group $\\widetilde{SL}(2,\\mathbb{R})\\times SU(N_c)$. Each component of a network is a discrete conformal tower. Color Gauss laws select singlets, and balance laws for the conformal weights lock the towers to one another. A network has one complete collective tower exactly when these laws leave a single joint move, which for ordinary graph incidence selects the chain and the closed loop. No component can then be excited alone, and we call this constraint-enforced collectivity network confinement. The evolution of the collective tower admits a single conformal algebra, through which it is unitarily the radial problem of light-front holographic QCD: a collective size operator becomes the squared transverse separation, and the soft-wall dilaton profile comes with it. Of the interior, only the lowest weight of the tower survives, so interiors that share it are radially indistinguishable, a radial universality. The meson chain is worked out in full as a first example. There the orbital quantum number is an imbalance between the two ends of the edge, and two operators of the edge separate radial from orbital excitation: with three light-meson masses as input, three further ones come out within 1.4% of their quoted values. Gluing composes networks into candidate baryon-like and tetraquark-like interiors and can be generalized to multi-quark junctions.",
+    "authors": [
+     "Cagdas Ulus Agca"
+    ],
+    "published": "2026-12-06T20:13:43Z",
+    "primary": "hep-th",
+    "cats": [
+     "hep-th",
+     "hep-ph"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.10358",
+    "url": "https://arxiv.org/abs/2612.10358",
+    "title": "Possible \\(Ω\\)\\(Ω\\)-like dibaryons with heavy quarks",
+    "abstract": "Inspired by the experimental discoveries of heavy $Ω$ baryons, including $Ω_c$, $Ω_{cc}$, and $Ω_b$, we systematically investigate the possible existence of $S$-wave heavy $ΩΩ$-like dibaryons with $J=0,1,2$ within the $SU(2)$ and $SU(3)$ chiral quark models (ChQM). The effective potentials, binding energies, and low-energy scattering properties are studied using the resonating group method and the Kohn-Hulthen-Kato variational method. In the $SU(3)$ ChQM, the calculations predict bound states in the $J=0$ $Ω_QΩ_Q$ and $Ω_Q^*Ω_Q^*$ channels and the $J=1$ $Ω_QΩ_Q^*$ channel ($Q=c,b$). Shallow bound states are also found in the $J=0$ $Ω_{cc}^*Ω_{cc}^*$, $Ω_{bb}Ω_{bb}$, and $Ω_{bb}^*Ω_{bb}^*$ channels. Furthermore, the $J=0$ $Ω_{ccc}^*Ω_{ccc}^*$ and $Ω_{bbb}^*Ω_{bbb}^*$ systems are predicted to be bound in both the $SU(2)$ and $SU(3)$ ChQMs. The analysis of their spatial structures suggests that these bound states exhibit molecular configurations. Further theoretical studies using different approaches may help clarify the existence and properties of these states and provide useful information for future experimental searches.",
+    "authors": [
+     "Yuxuan Du",
+     "Shuwen Huang",
+     "Xinmei Zhu",
+     "Hongxia Huang",
+     "Jialun Ping"
+    ],
+    "published": "2026-12-07T05:12:24Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "nucl-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.10459",
+    "url": "https://arxiv.org/abs/2612.10459",
+    "title": "Gravitational transverse-momentum distributions and mechanical properties of pseudoscalar mesons",
+    "abstract": "We investigate the gravitational transverse-momentum distributions and momentum-space mechanical properties of the charged pion and kaon within a relativistic light-front quark model. Combining the model-independent matching of the longitudinal and transverse energy-momentum tensor columns with on-shell constituent matching for the light-front minus sector, we determine all ten gravitational distributions and all nine light-front tensor components for $π^+(u)$, $K^+(u)$, and $K^+(\\bar{s})$ in closed form from canonical vector distributions up to twist-4. Explicit $SU(3)$ flavor symmetry breaking and the constituent-to-hadron mass hierarchy generate a nodal boundary $a_4 = 0$ exclusively for $K^+(u)$ at large longitudinal momentum fraction $x$ and small transverse momentum $k_\\perp$, while the physical light-front energy density remains strictly positive throughout phase space. In momentum space, the transverse isotropic pressure and shear stress form an azimuthally symmetric ring of positive pressure with a central depletion at $k_\\perp = 0$, shifting flavor dominance from $K^+(u)$ at small $x$ to $K^+(\\bar{s})$ at large $x$. Finally, the boost-invariant, wave-function-independent stress anisotropy ratio $\\mathcal{R}_{T/L}$ remains strictly in the longitudinally dominated regime for $π^+(u)$ and $K^+(\\bar{s})$, whereas $K^+(u)$ crosses the isotropic threshold $\\mathcal{R}_{T/L} = 1$ at large $x$ to develop a bounded region of transverse stress dominance.",
+    "authors": [
+     "Abi Jebarson A",
+     "Harleen Dahiya"
+    ],
+    "published": "2026-12-07T06:53:50Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.10633",
+    "url": "https://arxiv.org/abs/2612.10633",
+    "title": "One person's background is another's signal: precision $\\boldsymbolβ$-spectroscopy with the $^{14}$C events of Borexino and JUNO",
+    "abstract": "Liquid-scintillator neutrino detectors record $β$ decays of intrinsic $^{14}$C at rates ranging from tens of Hz to kHz. These decays are an irreducible background to sub-MeV solar-neutrino measurements, yet they constitute the largest $^{14}$C sample ever collected: Borexino has ${\\cal O}(10^{10})$ decays on tape, and JUNO will accumulate ${\\cal O}(10^{12})$ events, compared with the ${\\cal O}(10^{7})$ events recorded at dedicated $β$-spectrometers. Using published rates, exposures, and detector resolutions, we project the reach of these data sets. The $^{14}$C transition is particularly well suited to measuring weak magnetism and thereby testing the conserved vector current hypothesis of the Standard Model. We find that JUNO could determine the weak-magnetism contribution to the $β$-decay spectrum with $0.4\\%$ precision, a factor of fifteen better than the current best measurement, provided that the low-energy spectrum is calibrated and released. With the shape factor fixed by the conserved-vector-current relation, the same spectrum can probe light new physics including a keV-scale sterile neutrino mixed with $ν_e$ and neutrinophilic pseudoscalar or vector mediators, each of which distorts the $β$ decay spectrum. No dedicated experimental run is required, because the data either already exist or will be collected as a by-product of standard operation.",
+    "authors": [
+     "Julia Gehrlein",
+     "Iwan Morton-Blake",
+     "João Paulo Pinheiro"
+    ],
+    "published": "2026-12-07T08:55:14Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex",
+     "hep-ph",
+     "nucl-ex",
+     "nucl-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.11184",
+    "url": "https://arxiv.org/abs/2612.11184",
+    "title": "Status and developments in $Ω$ baryon spectroscopy",
+    "abstract": "The light-flavor baryon system plays an important role in hadron physics. Because the $Ω^-$ baryon consists of three strange quarks ($sss$), its wave function exhibits a high degree of symmetry, which is essential for understanding its internal structure and the strong interaction. So far, only six $Ω^-$ states are collected by the Particle Data Group (PDG), namely $Ω^-$, $Ω(2012)^-$, $Ω(2109)^-$, $Ω(2250)^-$, $Ω(2380)^-$, and $Ω(2470)^-$. Nevertheless, the classifications and spin-parity quantum numbers of the $Ω^-$ excited states remain highly controversial. Moreover, compared with the quark-model predictions, the number of observed states is still rather limited. We therefore look forward to the discovery of more $Ω^-$ particles in future experiments, which would help establish a more complete picture of the $Ω^-$ family.",
+    "authors": [
+     "Si-Qiang Luo",
+     "Fu-Lai Wang"
+    ],
+    "published": "2026-12-07T14:28:16Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.11481",
+    "url": "https://arxiv.org/abs/2612.11481",
+    "title": "Investigation of a proposed isomeric state in ${}^{158}$Pm",
+    "abstract": "Isomeric states in nuclei along the $r$-process nucleosynthesis path are important as they can influence final isotopic abundances. Specifically, for the odd-odd nucleus ${}^{158}\\mathrm{Pm}$, there are discrepancies between recent experiments and theoretical expectations. To resolve these issues the $A=158$ isobars of Sm, Pm, and Nd were investigated via $β$-decay spectroscopy conducted at the CARIBU facility at Argonne National Laboratory and using the X-Array coupled to the SATURN decay tape station. The results show that a previously reported 121-keV $γ$ ray associated with an isomer in ${}^{158}\\mathrm{Pm}$ is actually a decay from a short-lived excited state that is directly populated by the $β$ decay of ${}^{158}\\mathrm{Nd}$. In combination with other recent experiments, the information from this study strongly constrains the structure of the nuclei in the neutron-rich $A=158$ decay chain.",
+    "authors": [
+     "S. Waniganeththi",
+     "A. M. Rogers",
+     "F. G. Kondev",
+     "C. J. Lister",
+     "D. E. M. Hoff",
+     "S. P. Byrne",
+     "M. P. Carpenter",
+     "P. Chowdhury",
+     "J. A. Clark",
+     "P. A. Copp",
+     "E. J. Gass",
+     "D. J. Hartley",
+     "T. Lauritsen",
+     "S. Lopez-Caceres",
+     "S. T. Marley",
+     "E. A. McCutchan",
+     "A. J. Mitchell",
+     "G. E. Morgan",
+     "C. Morse",
+     "C. Müller-Gatermann",
+     "W. Reviol",
+     "G. Savard",
+     "D. Seweryniak",
+     "K. Sharma",
+     "M. Siciliano",
+     "Y. Zhu"
+    ],
+    "published": "2026-12-07T16:58:30Z",
+    "primary": "nucl-ex",
+    "cats": [
+     "nucl-ex"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2612.10394",
+    "url": "https://arxiv.org/abs/2612.10394",
+    "title": "PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series",
+    "abstract": "We introduce PhyTS, a benchmark suite of precision physics time series datasets for machine learning, spanning experiments in gravitational-wave detection, dark matter searches, neutrino mass determination, and stellar variability detection. Despite their diverse physics goals, these domains share a common challenge: recovering weak, structured signals and estimating underlying physical parameters from noise-dominated measurements. Unlike standard sequence modeling benchmarks such as audio and speech, these data exhibit non-Gaussian and non-stationary noise, long-range temporal correlations, detector-specific systematics, irregular sampling, and signals that are sparse, weak, or only partially modeled. As a result, they provide a challenging testbed for evaluating whether modern AI methods can support downstream scientific inference. We provide standardized tasks, data splits, and evaluation protocols for denoising, signal recovery, and parameter inference across physics domains, along with baseline results. By unifying diverse weak-signal inference problems under a common framework, this benchmark aims to enable reproducible evaluation and accelerate the development of more robust, interpretable, and physically grounded methods for physics time series analysis.",
+    "authors": [
+     " PhyTS Collaboration",
+     "Benedict Armstrong",
+     "Jeroen Audenaert",
+     "Hannah P. Binney",
+     "Alice Cheng",
+     "Maarten De Vos",
+     "Luis Felipe Koehler Domingues",
+     "Allison Eto",
+     "Mary Feliz",
+     "Joseph Formaggio",
+     "Jessica T. Fry",
+     "Philip Harris",
+     "Ilay Kamai",
+     "Erik Katsavounidis",
+     "Mykyta Kliapets",
+     "Konstantinos Kontras",
+     "Aobo Li",
+     "Paul Pu Liang",
+     "Daniel Muthukrishna",
+     "Christina Reissel",
+     "Daniela Rus",
+     "T. Konstantin Rusch",
+     "Avi Shporer",
+     "Penny L. Slocum",
+     "Talia E. Weiss",
+     "Lindley A. Winslow",
+     "Kyungseop Yoon"
+    ],
+    "published": "2026-12-07T05:55:46Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "astro-ph.IM",
+     "gr-qc",
+     "hep-ex",
+     "nucl-ex"
+    ],
+    "topics": [
+     "ml-hep",
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2612.11198",
+    "url": "https://arxiv.org/abs/2612.11198",
+    "title": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
+    "abstract": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. While equivariance ensures that molecular representations transform consistently under rigid motions, it does not prescribe how geometric information is communicated between interacting atoms. Equivariant Graph Neural Networks (EGNNs) encode such interactions primarily through invariant messages and displacement-based coordinate updates, motivating a richer mechanism for directional information propagation. To this end, we introduce Gen-ESNN, a pocket-conditioned molecular generative framework that integrates Equivariant Sheaf Neural Networks into diffusion and flow matching. Our approach learns edge-dependent transport operators that act separately on radial and tangential vector components, enabling geometry-dependent propagation and aggregation of directional information while preserving equivariance. We establish sufficient conditions for conditional equivariance and isolate the contribution of learned transport through approximately parameter-matched comparisons with EGNNs and their identity-transport sheaf counterparts. Across four experimental settings spanning two generative formulations on full-atom and $C_α$-only resolutions, Gen-ESNN improves across all seven primary metrics, reducing intraligand steric clashes by 43--81\\%. Comparisons with identity transport further demonstrate improvements in steric validity, bond-angle distributions, protein--ligand interaction recovery and drug-likeness. These results suggest that the effectiveness of equivariant generative models depends not only on the symmetries they respect, but also on the mechanisms through which geometric information is exchanged, positioning learned geometric transport as a promising inductive bias for molecular generation.",
+    "authors": [
+     "Alessio Borgi",
+     "Mario Severino",
+     "Andrea Rubbi",
+     "Pietro Liò"
+    ],
+    "published": "2026-12-07T14:36:42Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.10672",
+    "url": "https://arxiv.org/abs/2612.10672",
+    "title": "MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification",
+    "abstract": "Many engineering workflows require fast surrogate predictions for several governing equations at once, for example diffusion, transport, and reaction models that act on the same initial field. Training one deep operator network (DeepONet) per equation is the standard practice, but the number of parameters grows linearly with the number of equations and no learned features are shared between them. We propose MoE-DeepMONet, a multi-operator DeepONet conditioned on the index and physical parameters of each partial differential equation (PDE). A shared branch network encodes the input function, and the three operators within each PDE group draw their basis functions from a common bank of trunk experts. The PDE information determines how these experts are modulated through feature-wise linear modulation (FiLM) and how they are mixed by a gating network, and a PDE-specific projection couples the shared branch coefficients with the mixed basis. With a fixed bank of experts, adding an equation to the point-prediction model requires only an embedding vector and a projection matrix. Across three groups of two-dimensional PDEs (diffusion-advection, advection-diffusion-reaction and Allen-Cahn, and heat-wave-Burgers), MoE-DeepMONet used about one third of the combined parameters of the separately trained DeepONets. Based on the mean errors over three training seeds, its relative $L^2$ error averaged over operators was 8.1% to 42.9% lower than that of the separately trained models. The multi-operator learning with distributed neural operators (MODNO) baseline had nearly the same number of parameters as MoE-DeepMONet and a higher mean relative $L^2$ error in each group. For uncertainty quantification, conformalized quantile regression yields prediction intervals whose empirical pointwise coverage lies between 94.4% and 95.4% for a nominal level of 95% on all nine operators.",
+    "authors": [
+     "Haoguang Wang",
+     "Bongseok Kim",
+     "Christian Moya",
+     "Guang Lin"
+    ],
+    "published": "2026-12-07T09:19:48Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.11247",
+    "url": "https://arxiv.org/abs/2612.11247",
+    "title": "Complete Basis Canonicalization of Laplacian Eigenspaces with Moment n-Tuples",
+    "abstract": "Laplacian eigenvectors are a standard positional encoding for graph neural networks, but an eigenspace of dimension d has no preferred basis: any rotation or reflection in O(d) gives another valid one. Canonicalization methods such as MAP and OAP fix a basis from hashed node projections; whether a permutation-equivariant method can canonicalize every canonicalizable eigenspace has been left open. We treat the rows of an eigenbasis as a point cloud in R^d and use moment n-tuples, functions of the row moments that transform exactly like a vector of R^d. We prove that the values of all moment n-tuples span exactly the subspace fixed by the symmetry group of the eigenspace. Their rank therefore equals d if and only if the eigenspace is canonicalizable, and for symmetric eigenspaces the rank certifies which part can be fixed. The proof is elementary and constructive, and shows that existing methods use node weights that are too coarse on strongly regular and distance-regular graphs. On 700 symmetric graphs with 605 eigenspaces of dimension 4 to 35, the original MAP, FA-lap and OAP algorithms canonicalize none of the 102 canonicalizable eigenspaces and report hundreds of invalid successes; local moment n-tuples canonicalize all 102 in milliseconds, and a certified variant recovers the exact symmetry in all 605 cases. On 9,831 molecules from MOLTOX21 and ZINC, the baselines return a canonical basis that provably cannot exist for 87-97% of degenerate eigenspaces; our method never does and is exact on all 9,682 of them. On CFI graphs the baselines claim a basis for 87-99% of eigenspaces, none of which is canonicalizable. As a positional encoding on ZINC and MOLTOX21, our method matches the accuracy of existing canonicalizations while adding exact invariance and a certificate.",
+    "authors": [
+     "Omar Tahri"
+    ],
+    "published": "2026-12-07T15:02:46Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.11327",
+    "url": "https://arxiv.org/abs/2612.11327",
+    "title": "Pretrained Vision Transformers for Wood Microscopy via Masked Siamese Networks",
+    "abstract": "Identifying species directly from timber helps verify species declarations in international trade and supports legitimate trade. Yet no dedicated foundation model has been publicly available for light micrographs of wood. Using Masked Siamese Networks (MSN) on approximately 100,000 micrographs, we pretrained a Vision Transformer (ViT-S/16) from scratch (MSN-W) and continued pretraining its ImageNet-pretrained counterpart (MSN-G) to obtain MSN-GW. With all encoders frozen, we compared representations from both models, five general-purpose ViT-S/16 vision foundation models (MoCo v3, MAE, iBOT, MSN-G, DINOv3), and larger encoders (ViT-B/16, ViT-L/16). On XDD_015 (Kyoto University's Xylarium Digital Database), Extreme Low-Shot linear probing used one transverse micrograph per reference tree to classify micrographs from held-out trees of the same taxa. With one reference tree per taxon (73 species-level taxa), MSN-GW achieved 42.26% Top-1 and 84.88% Top-5 Balanced Accuracy. Across sizes, MSN-G ViT-L/16 led general-purpose encoders on both metrics (39.92%, 77.14%). At each shot count (1, 2, 5), MSN-GW led all 20 encoder variants in mean Top-5 Balanced Accuracy. We designed a cross-magnification specimen retrieval task for ArchiWood's Anatomy collection (one correct match among 110 candidate specimens). Six ordered query-gallery magnification pairs (40x, 100x, 200x) per plane (transverse, radial, tangential) yielded 18 equally weighted configurations. MSN-W led all encoders (30.54% Top-1 Accuracy, 54.95% Top-5 Accuracy), exceeding the best general-purpose scores by 14.63 and 20.51 percentage points, respectively. These results suggest wood-specific pretraining benefits both downstream tasks. On Hugging Face, we release the first publicly available weights for vision backbones pretrained on light micrographs of wood via self-supervised learning. https://huggingface.co/mantis-ryuji/woodmicrossl",
+    "authors": [
+     "Ryuji Yamaguchi",
+     "Miyuki Matsuo-Ueda",
+     "Suyako Tazuru",
+     "Shuoye Chen"
+    ],
+    "published": "2026-12-07T15:44:01Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CV"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.11450",
+    "url": "https://arxiv.org/abs/2612.11450",
+    "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+    "abstract": "The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and automate decision-making in a manner that optimizes for them. Building such systems at scale requires foundation models specifically designed for enterprise data, yet private enterprise tables are generally not accessible as training data for general-purpose foundation models. Moreover, enterprise tables are fragmented across clients, campaigns, and operational units, with heterogeneous and often non-overlapping schemas. We address this challenge through ontology renormalization; rather than forcing heterogeneous schemas into a shared feature vocabulary, we map each row into a fixed set of G persistent, objective-aligned groups. We pretrain a tabular backbone with self-supervised grouped tabular JEPA (GT-JEPA). We study this framework in healthcare engagement, where new programs frequently face severe cold-start and sparse feedback. On proprietary program tables, leave-one-program-out evaluation with a frozen backbone and label-only holdout shows that GT-JEPA improves engagement-propensity ranking relative to the same grouped encoder without SSL. This suggests that the learned representation can transfer across programs, even when their data schemas differ and they come from several clients, and that downstream decision-making can be effectively supported from the shared backbone.",
+    "authors": [
+     "Joongyeub Yeo",
+     "Christopher T. Symons"
+    ],
+    "published": "2026-12-07T16:43:11Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.09932",
+    "url": "https://arxiv.org/abs/2612.09932",
+    "title": "Beyond real hyperbolic space: network representation learning in the Bergman ball",
+    "abstract": "Over the last decade, hyperbolic representations have shown very strong results in machine learning, especially for hierarchical data. So far, however, hyperbolic machine learning has been developed almost exclusively in real hyperbolic spaces. We propose the unit ball in $\\mathbb{C}^m$ with the Bergman metric, a model of complex hyperbolic space, as a representation space, with Calabi's diastasis as basic proximity score. On this basis we construct equivariant systems of interacting particles (swarms) for three tasks on networks: embedding (reconstruction and link prediction), community detection, and tracking of slowly varying networks. With real symmetric couplings these swarms are gradient flows of explicit potentials, and every minimizer of the embedding loss is a balanced configuration. A single framework thus handles all three tasks, and it is competitive with strong specialized baselines on each of them, although it does not consistently outperform them. At equal dimension, both hyperbolic balls reconstruct tree-like networks far better than Euclidean space. On three networks with pronounced hubs, the Bergman ball is more accurate than the real hyperbolic (Poincaré) ball. The rich structure of the Bergman ball, with its kernels, coherent states and complex phases, makes these representations a promising basis for a variety of downstream tasks.",
+    "authors": [
+     "Vladimir Jaćimović",
+     "Zinaid Kapić",
+     "Vehid Kurtić"
+    ],
+    "published": "2026-12-06T18:22:30Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10015",
+    "url": "https://arxiv.org/abs/2612.10015",
+    "title": "Structured and Causally Constrained Neural Dynamics for Target-Mediated Drug Disposition",
+    "abstract": "Neural representations of physical systems are most useful when they respect the structure of the domain they model. Target-mediated drug disposition (TMDD), the nonlinear pharmacokinetic behavior exhibited by biologic drugs, offers a concrete instance of this problem as drug, target, and drug-target complex concentrations evolve on a constrained state space governed by conservation relationships and saturable binding kinetics, yet most learned dynamical models ignore this structure entirely. We introduce a framework that learns patient-specific continuous-time dynamics while enforcing consistency with the underlying physical structure of the system, and that jointly recovers the sparse causal graph describing how the state variables influence one another. This graph is learned as a differentiable directed acyclic structure over the system's variables, decomposing the learned vector field into causal modules aligned with the graph's edges, so that the geometry of dependence between drug, target, and complex is made explicit rather than left implicit in an opaque neural map. Overall, it is seen that imposing known structural and physical constraints on learned representations, whether from symmetry, causal topology, or domain-specific geometry, yields models that are simultaneously more accurate and more interpretable. On synthetic and real clinical PKPD data, our approach recovers TMDD dynamics more accurately than unconstrained baselines, produces causal structures that generalize across patient subgroups, and adapts to new individuals with significantly fewer observations than existing methods.",
+    "authors": [
+     "Arijit Patra",
+     "Iman Dandapath",
+     "Anudeep A. S.",
+     "Vaanathi Sundaresan"
+    ],
+    "published": "2026-12-06T20:59:45Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.ET"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10032",
+    "url": "https://arxiv.org/abs/2612.10032",
+    "title": "Generative Couplings via Majorization-Minimization",
+    "abstract": "We cast deep generative modeling as a functional minimization problem in the space of coupling distributions pairing a tractable source $μ_0$ to a targeted data distribution $μ_1$. Our generic functional objective is the sum of a concave functional $F$ measuring, for a given coupling $π$, the best regression cost achievable by a selected class of approximation models, and a convex term $G$ constraining the coupling, typically through its target marginal. We minimize this objective by iteratively constructing a Bregman divergence of $-F$ anchored at the current approximated coupling (Majorization), allowing to decrease the functional cost by solving a tractable convex problem (Minimization). The same formulation relates learning update proposed in \\textit{drifting models} or \\textit{WGANs} and motivates coupling updates for \\textit{flow matching} and \\textit{rectified flow}. For a hard marginal constraint, the exact update is an optimal transport projection of the model output onto the data, for which we prove monotone descent, characterize fixed points, and show that the smallest frozen-model gap over $K$ iterations decays as $O(1/K)$ up to controlled accumulated errors of jointly inexact MM steps (mini-batch or approximate transport, nonconvex regression). At finite batch size, we implement this projection with a debiased estimator: its expected update vanishes at the target for every batch size, it reduces to the projection as the batch grows. On ImageNet $256\\times256$, post-training a pretrained denoiser with our method lowers its FID to $\\textbf{1.03}$. In offline reinforcement learning, we train one-step policies reaching an average success rate of $\\textbf{90.2\\%}$ over 20 tasks of OGBench, without any iterative sampler at training or test time. Code repository: https://github.com/mathieuchal/majorization-minimization-couplings",
+    "authors": [
+     "Mathieu Chalvidal",
+     "Eric Vanden-Eijnden"
+    ],
+    "published": "2026-12-06T21:45:21Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.OC",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10062",
+    "url": "https://arxiv.org/abs/2612.10062",
+    "title": "Center-Based Predictive Information for Pruning and Explainability of Mamba-Based EEG Classifiers: A Case Study on Depression Detection",
+    "abstract": "Electroencephalography (EEG) is a promising, low-cost tool for screening major depressive disorder (MDD). Its clinical use, however, requires models that are accurate, compact, and interpretable. Mamba-based EEG classifiers are efficient, yet they are rarely compressed with criteria that assess whether a layer separates the diagnostic classes. This study therefore aims to prune Mamba-based EEG classifiers for MDD detection while preserving performance and explanations. We introduce Center-Based Predictive Information (CBPI), a bounded, directional, training-free measure of how well a layer's representation predicts the target, and use it to guide layer-wise pruning of MambaVision-T and EEGMamba. CBPI-guided pruning is compared with magnitude-based and random pruning on two cohorts, Mumtaz (58 subjects) and TDBRAIN (345 subjects), and explained with Integrated Gradients. On MambaVision-T, pruning removed 76% and 65% of the parameters on Mumtaz and TDBRAIN, accelerating inference by 2.1x and 1.55x, while subject-level AUC was preserved or higher. EEGMamba was already compact, so it lost only 8% and 24% of its parameters, with essentially unchanged performance. At approximately matched parameter budgets, CBPI gave the highest accuracy on Mumtaz, whereas its advantage on TDBRAIN depended on the backbone. Furthermore, Integrated Gradients topographies of the pruned EEGMamba remained nearly identical to the unpruned model (Pearson r >= 0.993) and retained a posterior MDD-related pattern, although this agreement serves as a consistency check rather than independent validation. These findings indicate that CBPI offers a simple route to compressing Mamba-based EEG classifiers with little loss, supporting efficient and interpretable depression screening.",
+    "authors": [
+     "Zeinab Shahsafdari",
+     "Mohsen SadatShahabi",
+     "Ahmad Kalhor",
+     "Ahmad Shalbaf"
+    ],
+    "published": "2026-12-06T22:24:26Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10081",
+    "url": "https://arxiv.org/abs/2612.10081",
+    "title": "Local Manifold Identification with Latent Linear Models and OT Flows",
+    "abstract": "The manifold hypothesis states that high-dimensional data often concentrate near low-dimensional structures. Identifying these local manifold structures allows us to separate signal from noise. In this paper, we study the problem of local manifold recovery around a query point $y_0$ from noisy local observations, using a pretrained optimal transport flow. First, we prove that the Brenier optimal transport map preserves manifold structure: the preimage of an $m$-dimensional data manifold is itself an $m$-dimensional manifold in the reference space. Second, motivated by this result, we propose a latent variable model that maps a linear model through the transport flow. We prove that the linear approximation error is significantly reduced by the optimal transport map, leading to a better approximation of the non-linear data manifold. Third, noting the intractability of the resulting likelihood, we deploy Fisher score estimation --- a recent development from simulation-based inference that learns the Fisher score over parameter--observation pairs --- to perform likelihood-based inference effectively. Experiments on both synthetic and real-world datasets demonstrate effective local manifold recovery by our proposed method.",
+    "authors": [
+     "Sherman Khoo",
+     "Song Liu",
+     "Mark Beaumont"
+    ],
+    "published": "2026-12-06T22:58:08Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10103",
+    "url": "https://arxiv.org/abs/2612.10103",
+    "title": "Towards GNN-Based Reverse Engineering of Large Gate-Level Netlists",
+    "abstract": "Graph neural networks (GNNs) have shown success in gate-level reverse engineering (RE), i.e. finding small adders/multipliers/comparators in gate-level netlists. In this paper, we show for the first time that these baseline methods fail to scale to large processor-scale designs with higher-level class labels. For a CPU gate-level netlist, architectural labels such as fetch, decode, execute, and load-store units depend on long-range structure that is only weakly reflected in local gate neighborhoods. Flat message passing therefore underperforms, even when directional signal flow is modeled explicitly. This paper proposes and experiments with various ways to improve large-scale GNN-based RE. First, we use a directional Graph U-Net with a wide hidden dimension. Second, we use graph layout-derived positional features using an off-the-shelf graph layout tool and our own proposed fast structural layout procedure that places nodes using distances to a small anchor set chosen from the graph itself. Third, we introduce a circuit-aware pooling procedure that contracts combinational regions into supernodes before graph learning, producing a much smaller supergraph while preserving directed inter-region dependencies. We evaluate these ideas on three synthesized processor cores with graph sizes ranging from roughly 55K to $\\sim$1M graph nodes. On our out-of-order core with $\\sim$1M nodes we were able to increase accuracy from 24% to 97%. Our circuit-aware pooling approach reduces the learning runtime by 57$\\times$ on the large core without significant loss in accuracy.",
+    "authors": [
+     "Guangwei Zhao",
+     "Shakil Ahmed",
+     "Kaveh Shamsi"
+    ],
+    "published": "2026-12-06T23:27:02Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AR",
+     "cs.CR"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10158",
+    "url": "https://arxiv.org/abs/2612.10158",
+    "title": "Noisy isomorphism: Robust expressivity of graph neural networks",
+    "abstract": "The expressivity of graph neural networks (GNNs) is predominantly studied through the lens of graph isomorphism test, which characterizes their ability to distinguish non-isomorphic graphs. One main limitation of this classical view on graph isomorphism test is that it says little about whether these distinctions remain reliable under noise. In practice, real-world graphs are often corrupted by noise, and even small structural changes can substantially distort learned representations. We therefore introduce noisy isomorphism, a generalization of exact graph isomorphism that characterizes a neighborhood of noisy copies for which the underlying node correspondence remains recoverable. We extend this idea from graph space to GNN representation space, formulating robust expressivity for both node-level and graph-level representations by requiring them to preserve the structural distinctions captured by noisy isomorphism. We derive sufficient conditions for robust expressivity based on representation separation and perturbation sensitivity, highlighting how their interplay determines whether discriminative power can be preserved under noise. Experiments on noisy graphs further support this perspective, showing that GNNs can retain discriminability on clean graphs while becoming increasingly vulnerable to structural perturbations as representation margins shrink.",
+    "authors": [
+     "Ning Zhang",
+     "Mihai Cucuringu",
+     "Xiaowen Dong"
+    ],
+    "published": "2026-12-07T01:08:54Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10174",
+    "url": "https://arxiv.org/abs/2612.10174",
+    "title": "Two-Stage Classification of Bank Transaction with Decision Trees and MLP-Mixer",
+    "abstract": "Automatic classification of bank transactions is essential for understanding customer behavior and enabling fraud prevention, risk reduction, and tailored financial services. However, this task faces significant challenges including numerous categories and varying vocabularies across companies. A single shared model cannot handle company-specific distribution shifts, while separate models per company lead to poor performance for companies with limited data and high maintenance costs. We propose a practical two-stage model that combines lightweight, company-specific decision-tree rules with a single, shared MLP-Mixer model. For each company, we train a decision tree and convert root-to-leaf paths into candidate rules, retaining only those above an accuracy threshold. At inference, transactions matching a rule are labeled immediately; others fall back to the shared MLP-Mixer. Evaluated on a large private multi-company dataset and the public MoneyData corpus, our approach delivers strong accuracy with improved interpretability and lower inference cost. On the private dataset, the two-stage model outperforms both single-model baselines across all company groups. On MoneyData, while the shared MLP-Mixer achieves highest accuracy, the two-stage model reaches comparable performance while being significantly faster. These results show that combining company-level rules with a shared model offers a favorable balance among accuracy, speed, interpretability, and operational cost.",
+    "authors": [
+     "Risako Oh",
+     "Hanhua Zhu",
+     "Hiroyuki Tanaka",
+     "Jack Nikodem"
+    ],
+    "published": "2026-12-07T01:39:05Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10220",
+    "url": "https://arxiv.org/abs/2612.10220",
+    "title": "Identifying Informative Configurations for Training Machine Learning Potentials",
+    "abstract": "Identifying informative configurations is central to data-efficient training of machine learning potentials (MLPs). Model-dependent uncertainty estimates may overlook critical configurations when knowledge of the target system is limited, whereas configurational sparsity does not necessarily imply high training value. Here, we reveal a reversal in the relative effectiveness of configurational density and committee disagreement in identifying large prediction errors as fine-tuning progresses. Exploiting this complementarity, we formulate a joint probabilistic framework that progressively shifts configuration selection from density-guided exploration, enabled by a continuous normalizing flow, to uncertainty-driven model refinement. For Pt$_{13}$, fine-tuning on 256 selected configurations recovers the reference PBE global minimum motif, which is not preserved upon relaxation by potentials trained using committee disagreement or farthest point sampling alone. For liquid water, fine-tuning on only 16 revPBE0-D3 reference configurations reproduces the reference liquid structure and yields a more accurate equilibrium density than either baseline with 32 configurations, without an auxiliary $Δ$-MLP. Our findings establish a strategy for data-efficient adaptation of pretrained MLPs by accounting for the evolving informativeness of configurations during learning.",
+    "authors": [
+     "Songze Huo",
+     "Xiao-Ming Cao"
+    ],
+    "published": "2026-12-07T02:38:26Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.10304",
+    "url": "https://arxiv.org/abs/2612.10304",
+    "title": "Straight Flows on Curved Spaces: Optimal Couplings and Spectral Chords for Riemannian Flow Matching",
+    "abstract": "Riemannian flow matching (RFM) regresses conditional velocities along geodesics, simulates its paths numerically on meshes, and fixes two inputs beyond the network: the coupling that pairs noise with data and the conditional path family. We optimize both, guided by one thesis: few-step generation on a manifold depends on how straight the transport trajectories are, not on how smooth the velocity field is. We prove that the RFM objective splits exactly into a reducible fit term and an irreducible conditional-variance floor set by the coupling. Building on the classical non-crossing property of optimal transport, we show that the floor is zero for every coupling that minimizes the expected squared geodesic distance on a complete manifold, including the optimal plan inside each training batch. On compact manifolds with an absolutely continuous base, optimal couplings also avoid the cut locus, where independent pairing yields discontinuous targets, a failure mode with no Euclidean analogue. For the population optimal map and the exact field, exponential-map Euler sampling is exact at any step count. We then remove RFM's last simulation with spectral chords, closed-form paths that decode straight lines in the Laplace-Beltrami embedding and train 13x faster. Optimal coupling makes these chords viable: independently paired chords teleport across the embedded medial axis (94% on a genus-1 mesh, 11% under optimal coupling), and our endpoint bound separates the fit from this defect, which the coupling shrinks 12x. Across spheres, tori, hyperbolic planes, SPD manifolds, meshes, four earth-science benchmarks, and fire and flood events on a real land mesh, optimal couplings lower irreducible training floors 15-80x and reach converged quality at a shared threshold in 2-8 Euler steps, versus 12-20 for independent pairing.",
+    "authors": [
+     "Wenjie Cai",
+     "Zhe Zhao",
+     "Nianping Liu"
+    ],
+    "published": "2026-12-07T04:15:33Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2612.10093",
+    "url": "https://arxiv.org/abs/2612.10093",
+    "title": "Regret-Me-Not: Certifying Training Order via Subset-Bellman Inequalities",
+    "abstract": "The order in which n training updates are applied can substantially change the final loss of a model. We efficiently certify terminal training-order regret, the difference between the final loss of a chosen order and the best of all n! orders. Using Bellman inequalities, our certificates provide a lower bound on the best terminal loss achievable from each training history. These histories are defined by the updates applied thus far, distinguishing their order only when different sequences of the same updates diverge. For affine updates, we prove that polynomial certificates are exact under strict first-order margins, but leave a gap under ties. Using affine updates on protein-stability and gene-regulatory sequence activity data, where regret reaches 3.2% and 32.8% of the final loss, respectively, we obtain certified optimality gaps below 0.0001% after enumerating only 11% and 1.8% of the orders at n=8. For neural networks, bounds for each update certify the optimal loss to within 0.0017% on a breast-cancer classification task and 0.0031% on a protein-engineering task where order effects reach 108% of the final loss. Finally, we order updates by the exact effect of swapping each pair on the training loss, recomputed after each update. Across new starting checkpoints of both networks, our proposed selector achieves lower mean regret than random, greedy, and Lie-bracket ordering at every n.",
+    "authors": [
+     "Frederik Kelbel",
+     "Denali Archer",
+     "Alessandra Russo"
+    ],
+    "published": "2026-12-06T23:12:59Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.OC",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.10515",
+    "url": "https://arxiv.org/abs/2612.10515",
+    "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+    "abstract": "In this paper, we present BiomedEureka, a self-improving agentic AI framework that aims to turn population-scale real-world patient data from passive observations into an active discovery engine. The key idea is to leverage real-world clinical outcomes as verifiable rewards in reinforcement learning, enabling a large language model (LLM) to efficiently explore the exponentially large hypothesis space and discover clinically meaningful patient subgroups and candidate mechanisms of action. To evaluate the efficacy of BiomedEureka, we conducted a case study on oncology at Providence, a large health system with 51 hospitals and over 1,000 clinics across seven U.S. states, constructing 51 cancer type-treatment cohorts from more than 36,000 patients spanning 8 cancer types and 29 drugs. BiomedEureka explored multimodal patient data, including clinical records, laboratory values, tumor genomic sequencing, immunohistochemistry, HLA typing, and tumor-microenvironment features derived from H&E pathology slides, to identify statistically supported associations that stratify patients by survival outcomes. Initialized with a standard open-weight language model, BiomedEureka uses self-improving reinforcement learning to discover more than twice as many such associations as frontier models like GPT-6.2 Astra. A literature search of more than 332 million scientific documents found no prior report for 82% of BiomedEureka's statistically supported associations. These include a TP53/PD-L1-defined subgroup associated with longer survival on nab-paclitaxel compared to solvent-based paclitaxel in lung cancer; a previously unrecognized SMAD4-TCF7L2 prognostic interaction in colorectal cancer that was not apparent from either marker alone; and a three-biomarker combination of low tumor mutational burden and absence of FGF3 and RECQL4 alterations associated with longer survival on ribociclib in breast cancer.",
+    "authors": [
+     "Alejandro Lozano",
+     "Jeya Maria Jose Valanarasu",
+     "Peniel Argaw",
+     "Timothy Ossowski",
+     "Cliff Wong",
+     "Naoto Usuyama",
+     "Maximilian Rokuss",
+     "Ryan D'Cunha",
+     "Akira Nishii",
+     "Brian Piening",
+     "Tristan Naumann",
+     "Serena Yeung-Levy",
+     "Carlo Bifulco",
+     "Hoifung Poon"
+    ],
+    "published": "2026-12-07T07:33:59Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.10686",
+    "url": "https://arxiv.org/abs/2612.10686",
+    "title": "Local Causal Discovery from Multiple Interventional Datasets with Latent Variables",
+    "abstract": "Local causal discovery aims to identify the direct causes and effects of a target variable without reconstructing the entire causal graph. Most existing local methods focus on a single observational dataset, whereas methods for multiple interventional datasets with latent variables primarily seek global graph recovery. We study local causal discovery from multiple hard-intervention datasets with unknown intervention targets and latent variables, allowing interventions on the target itself. We propose Multi-Intervention Local Causal Structure Learning (MILCS), a recursive two-stage method that learns local structures within dataset-specific Markov blankets and integrates them across datasets. By exploiting intervention-induced differences among these structures, MILCS prunes spurious adjacencies and refines endpoint marks to obtain a partially oriented local structure around the target. We establish its correctness under standard causal discovery assumptions and a conservative intervention family. Synthetic experiments demonstrate accurate local discovery with substantially fewer conditional independence tests than global baselines, while applications to protein-signaling and single-cell perturbation data demonstrate its practical effectiveness.",
+    "authors": [
+     "Xingyu Liu",
+     "Zheng Li",
+     "Feng Xie",
+     "Yan Zeng",
+     "Hao Zhang",
+     "Kun Zhang",
+     "Ruichu Cai"
+    ],
+    "published": "2026-12-07T09:31:10Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.10718",
+    "url": "https://arxiv.org/abs/2612.10718",
+    "title": "HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers",
+    "abstract": "Protein language models sit at one of two extremes in how they handle sequence context. Transformers such as ESM-2 attend to every pair of residues, which is precise but costs compute that grows with the square of the sequence length. State-space models such as LC-PLM instead compress the whole sequence into a fixed-size memory, which keeps the cost linear in length but gives up exact recall of distant positions. Hybrid attention-SSM models occupy a useful middle ground for text and DNA. We investigate this hybrid design in the protein setting, focusing on its accuracy--efficiency trade-off. In this paper we introduce HyProt, an 8M-parameter hybrid attention-SSM protein language model pretrained on UniRef50 with a masked language modeling objective. We compare it against a transformer trained with the same data, optimizer, and token budget, so that any difference comes from the architecture. HyProt performs on par with the matched transformer on ProteinGym. Held-out UniRef50 perplexity diverges at roughly 4K residues: below this threshold, the transformer is slightly ahead, while HyProt avoids the sharp degradation the transformer suffers above it. The throughput crossover falls around 8K residues, where the quadratic cost of attention becomes the bottleneck. These results position the hybrid backbone as a practical middle point on the precision-efficiency spectrum for protein modeling. This is work in progress. We are scaling to larger models and adapting the training for downstream tasks such as protein-protein interactions.",
+    "authors": [
+     "Lina Bellahmidi",
+     "Ghassene Jebali",
+     "Arturo Fiorellini-Bernardis",
+     "Sebastien Boyer",
+     "Oliver Bent"
+    ],
+    "published": "2026-12-07T09:51:58Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "q-bio.BM"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.11642",
+    "url": "https://arxiv.org/abs/2612.11642",
+    "title": "Towards Standardizing H&E Biomarkers with AI: A Pan-Cancer Validation of Prognostic Value in TCGA with HETA",
+    "abstract": "H&E-stained slides are the basis of histopathological diagnostics and carry valuable prognostic information, yet the predominantly manual assessment of histomorphological biomarkers limits their value due to limited standardization and scalability. Pathology foundation models now enable accurate, quantitative, reproducible, and scalable AI-based tissue profiling of whole slides. However, the prognostic value of biomarkers derived from such systems has not been validated systematically across cancer types. Here, we derived six established biomarkers from the features of HETA, an AI application for comprehensive H&E tissue profiling, and evaluated them in 3,946 patients across ten cancer types from The Cancer Genome Atlas (TCGA). The biomarkers reflect immune organization and infiltration (mature tertiary lymphoid structures and stromal tumor-infiltrating lymphocytes), proliferation (mitosis), nuclear atypia (nuclear pleomorphism), hypoxia (necrosis), and vascularization (endothelial cells). The HETA-derived biomarkers reproduced established prognostic associations beyond the clinical baseline of age, sex, and stage, and were aligned with matched transcriptomic and genomic data in an orthogonal validation. Moreover, combining biomarkers improved risk stratification over individual biomarkers in many cancer types and identified potential high-risk patient subgroups. While this study focused on established prognostic biomarkers and their combinations, validated AI-based systems such as HETA profile the tumor microenvironment comprehensively on H&E, which makes them a versatile platform for the discovery of new and complex biomarkers in translational research and clinical trials, and facilitates their standardized application in clinical diagnostics.",
+    "authors": [
+     "Alexander Möllers",
+     "Marvin Sextro",
+     "Cornelius Böhm",
+     "Ari Angelo",
+     "Christina Embacher",
+     "Marija Pezer",
+     "Recepcan Adigüzel",
+     "Suhas Pandhe",
+     "Sophie Laturnus",
+     "Rosemarie Krupar",
+     "Kai Standvoss",
+     "Timo Milbich",
+     "Gerrit Erdmann",
+     "Roman Schulte-Sasse",
+     "Klaus-Robert Müller",
+     "Verena Aumiller",
+     "Maximilian Alber",
+     "Frederick Klauschen",
+     "Simon Schallenberg",
+     "Lukas Ruff"
+    ],
+    "published": "2026-12-07T18:33:47Z",
+    "primary": "cs.CV",
+    "cats": [
+     "cs.CV",
+     "cs.AI",
+     "cs.LG",
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.10870",
+    "url": "https://arxiv.org/abs/2612.10870",
+    "title": "BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design",
+    "abstract": "De novo drug design is a burgeoning frontier in AI for Science, where candidate molecules are typically optimized via computational predictions of protein--ligand binding affinities. A fundamental challenge in this domain is the inherent trade-off between the efficiency and accuracy of binding affinity scoring tools. While low-fidelity tools such as QuickVina-2 offer rapid but coarse estimates, high-fidelity tools like Boltz-2 provide superior precision at a substantially higher computational cost. Existing approaches usually employ single prediction fidelity, leading to either suboptimal optimization or inefficient resource usage. To address this, we propose BDRL, a Budget-Aware Dual-Fidelity Reinforcement Learning framework for efficient and accurate molecular optimization. BDRL employs a molecule generator optimized with enhanced Group Relative Policy Optimization and introduces two agents to manage scoring resources. The Pro-Filter Agent selects promising molecules for low-cost Vina evaluation, while the Fideli-Refiner Agent selectively applies Boltz-2 re-scoring to pivotal samples, thereby correcting inaccuracies in low-fidelity evaluations. Experiments show that BDRL achieves a superior balance between computational cost and scoring quality compared to single-fidelity baselines, enabling efficient and accurate drug design under budget constraints.",
+    "authors": [
+     "Guozheng Sun",
+     "Xiuyuan Hu",
+     "Guoqing Liu",
+     "Chengbin Liang",
+     "Hao Zhang",
+     "Yimin Liu",
+     "Steve Liu"
+    ],
+    "published": "2026-12-07T11:31:50Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.11198",
+    "url": "https://arxiv.org/abs/2612.11198",
+    "title": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
+    "abstract": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. While equivariance ensures that molecular representations transform consistently under rigid motions, it does not prescribe how geometric information is communicated between interacting atoms. Equivariant Graph Neural Networks (EGNNs) encode such interactions primarily through invariant messages and displacement-based coordinate updates, motivating a richer mechanism for directional information propagation. To this end, we introduce Gen-ESNN, a pocket-conditioned molecular generative framework that integrates Equivariant Sheaf Neural Networks into diffusion and flow matching. Our approach learns edge-dependent transport operators that act separately on radial and tangential vector components, enabling geometry-dependent propagation and aggregation of directional information while preserving equivariance. We establish sufficient conditions for conditional equivariance and isolate the contribution of learned transport through approximately parameter-matched comparisons with EGNNs and their identity-transport sheaf counterparts. Across four experimental settings spanning two generative formulations on full-atom and $C_α$-only resolutions, Gen-ESNN improves across all seven primary metrics, reducing intraligand steric clashes by 43--81\\%. Comparisons with identity transport further demonstrate improvements in steric validity, bond-angle distributions, protein--ligand interaction recovery and drug-likeness. These results suggest that the effectiveness of equivariant generative models depends not only on the symmetries they respect, but also on the mechanisms through which geometric information is exchanged, positioning learned geometric transport as a promising inductive bias for molecular generation.",
+    "authors": [
+     "Alessio Borgi",
+     "Mario Severino",
+     "Andrea Rubbi",
+     "Pietro Liò"
+    ],
+    "published": "2026-12-07T14:36:42Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
