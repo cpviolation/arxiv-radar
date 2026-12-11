@@ -1,0 +1,964 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T23:24+00:00",
+ "window": [
+  "2026-12-09T23:24+00:00",
+  "2026-12-11T23:24+00:00"
+ ],
+ "scanned": 246,
+ "topics": {
+  "charm": [
+   {
+    "id": "2612.16017",
+    "url": "https://arxiv.org/abs/2612.16017",
+    "title": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
+    "abstract": "We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differentiable finite-difference eigensolver whose parameter gradients follow from the Hellmann-Feynman theorem. We fit 9 spin-averaged levels jointly, determine the theory uncertainty from the condition χ^2/dof=1 and measure predictivity with leave-one-out cross-validation. A Cornell potential with flavor-dependent parameters requires a theory uncertainty of 8.4MeV; a flavor-universal potential with a one-loop running coupling frozen at α_{eff}\\simeq0.60 requires 10.1MeV with one parameter fewer, and explains why the effective Coulomb strength fitted separately to charmonium exceeds that of bottomonium. A universal Cornell potential needs 13.5MeV. The spin-dependent model describes 8 charmonium and 14 bottomonium states with residuals of 6MeV. Observables excluded from every fit discriminate between models: the ratio Γ_{ee}(2S)/Γ_{ee}(1S) of charmonium is reproduced within 1% by the running-coupling potential, bottomonium E1 widths with J=1,2 agree with experiment while the two J=0 widths become too large, and the ψ(2S)\\toγχ_{cJ} widths are overestimated by factors of 1.2 to 2.2. On the same Hamiltonians we compare, without any supervision by reference solutions, a classical physics-informed neural network with a 4-qubit parameterized quantum circuit with data re-uploading, trained by the variational principle for the 1S, 2S and 1P states with 5 random seeds each. Both reach energy errors of 10keV for the ground states; the circuit, with 20 times fewer parameters, is more robust for the 2S state and less accurate in the tail of the 1P state. Finally, we show why a potential calibrated on charmonium and bottomonium gives an unreliable description of the top-pair threshold.",
+    "authors": [
+     "Tariq Mahmooda",
+     "Alfredo Raya",
+     "Hassab Alla M. A. Mahmoudc",
+     "Aftab Ahmad"
+    ],
+    "published": "2026-12-10T02:45:43Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "hep-th"
+    ],
+    "topics": [
+     "charm",
+     "b",
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.16575",
+    "url": "https://arxiv.org/abs/2612.16575",
+    "title": "Simultaneous PDF and Fragmentation Function Grids at NNLO in QCD",
+    "abstract": "The production of identified hadrons at hadron colliders provides a powerful probe of both initial-state parton distribution functions (PDFs) and final-state fragmentation functions (FFs). Incorporating such data into global analyses at next-to-next-to-leading order (NNLO) in QCD requires fast interpolation grids that factorize PDFs and FFs simultaneously. In this work, we present a general interface between the NNLO QCD sector-improved residue subtraction framework \\textsc{Stripper} and the \\textsc{PineAPPL} interpolation library, enabling simultaneous variations of PDFs, FFs, $α_s$, and unphysical scales. As a first phenomenological application, we generate and publicly release grids for associated $W^\\pm D^{(*)\\mp}$ production at the LHC at $\\sqrt{s}=13\\,\\mathrm{TeV}$. Using these grids, we investigate the dependence of the fiducial cross sections, charge ratios $R_c$, and differential distributions on PDFs, $α_s$, and FFs, and perform a simultaneous Hessian profiling of PDFs and charm FFs.",
+    "authors": [
+     "Terry Generet",
+     "Rene Poncelet",
+     "Saimeng Zhou"
+    ],
+    "published": "2026-12-10T11:34:48Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "charm"
+    ]
+   },
+   {
+    "id": "2612.16869",
+    "url": "https://arxiv.org/abs/2612.16869",
+    "title": "Fully-heavy hexaquarks as three-quarkonium states",
+    "abstract": "We study systems of three $S$-wave quarkonia, built from the fundamental and first excited $0^{-+}$ and $1^{--}$ states, in the charm and bottom sectors. The two-body interactions are the non-local and energy-dependent meson-meson kernels derived from a constituent quark model through the resonating group method, which describe the fully-heavy $T_{ψψ}$ and $T_{ΥΥ}$ tetraquark candidates as coupled-channels meson-meson states. The three-body problem is solved with the Gaussian expansion method in a fully coupled-channels basis that includes all combinations of identical and non-identical mesons. Resonances are identified by means of the complex scaling method. In the charm sector, within the explored space of $S$-wave three-quarkonium channels and for the accessible rotation angles, no bound state nor resonance is found in any $J^{PC}$ sector with $J\\leq3$. The most attractive configuration, $η_c(2S)ψ(2S)ψ(2S)$, requires an increase of about $20\\%$ of the quark-model potential to develop a resonance. In the bottom sector, the stronger attraction between excited bottomonia, together with the larger reduced masses, produces bound states of the uncoupled $Υ(2S)Υ(2S)Υ(2S)$ and $η_b(2S)Υ(2S)Υ(2S)$ channels, even though none of their two-body subsystems is bound. The coupling to the lower three-meson channels shifts them upwards by about $9$--$10$ MeV, turning them into narrow resonances lying just below their thresholds: a $3^{--}$ state with $M=30069^{+1}_{-6}$ MeV and $Γ=2.8^{+2.0}_{-0.5}$ MeV, and a $2^{-+}$ state with $M=30045^{+1}_{-6}$ MeV and $Γ=2.3^{+1.7}_{-0.3}$ MeV. Within the model uncertainty these states may cross their thresholds, so they should be regarded as near-threshold three-body structures.",
+    "authors": [
+     "Ruitian Li",
+     "Xuan Luo",
+     "Jorge Segovia",
+     "Hao Sun",
+     "Pablo G. Ortega"
+    ],
+    "published": "2026-12-10T14:53:32Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   }
+  ],
+  "cp": [
+   {
+    "id": "2612.16884",
+    "url": "https://arxiv.org/abs/2612.16884",
+    "title": "A minimal axion-like model for a light pseudoscalar: from the LHC to Yukawa radiation at LEP and FCC-ee",
+    "abstract": "We consider a light axion-like pseudoscalar $a$ whose only tree-level couplings are the Yukawa couplings of the CP-odd Higgs boson of a two-Higgs-doublet model (2HDM) in its various flavor configurations, all its interactions with gauge bosons being generated by fermion loops. If all other Higgs states are heavy, this minimal model depends only on the pseudoscalar mass $M_a$ and the parameter $\\tanβ$. Up to an overall mixing factor, it describes the light pseudoscalar state of many extensions of the Standard Model, most notably the NMSSM, but also the 2HD+a model or a 2HDM with a complex singlet. We show that, in a large part of the parameter space of the model, dubbed mALm, it is compatible with the electroweak precision data as well as with the constraints from low-energy experiments, flavor physics and the Higgs boson measurements. We summarize the decay and production properties of the light $a$ state and its direct searches at the LHC. We then study the radiation of the $a$ boson off heavy fermions in $Z$ decays and in $e^+e^-$ collisions, $e^+e^-\\!\\to\\! Z\\to\\! f\\bar f\\!+\\!a$, proposed long ago by Peter Zerwas and collaborators [1], which directly probes its Yukawa couplings. We reinterpret old LEP constraints on this process and show that the Tera-$Z$ run of the FCC-ee will probe these couplings down to values of order $10^{-2}$, covering most of the parameter space for masses below a few tens of GeV. These would be the strongest constraints on this minimal axion-like model (mALm).",
+    "authors": [
+     "Giorgio Arcadi",
+     "Abdelhak Djouadi"
+    ],
+    "published": "2026-12-10T15:02:26Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "id": "2612.16895",
+    "url": "https://arxiv.org/abs/2612.16895",
+    "title": "Four-body semileptonic $B$ decays and the extraction of $|V_{ub}|$ in the perturbative QCD approach",
+    "abstract": "We study the four-body semileptonic decays $B\\to P_1P_2\\ellν_\\ell$ and $B\\to P_1P_2ν\\barν$ in the perturbative QCD approach, with the meson pairs $ππ$, $Kπ$, and $K\\bar K$ in the regions dominated by the $P$-wave resonances $ρ(770)$, $K^*(892)$, and $φ(1020)$, respectively. Using two-meson distribution amplitudes, we calculate the charged-current $B\\toππ$ and $B_s\\to Kπ$ transition form factors, while the corresponding flavor-changing neutral-current form factors are taken from our companion study. We parametrize the dependence on the meson-pair invariant mass and $q^2$ by combining resonance line shapes with a truncated $z$ expansion, retaining the finite resonance widths and extrapolating the large-recoil results over the physical $q^2$ range. The resulting form factors are used to predict branching fractions for three charged-current and six neutral-current channels in specified kinematic intervals. Our predictions for the partial branching fractions of $B_u^+\\toπ^+π^-\\ell^+ν_\\ell$ are compatible with the Belle measurements within the quoted uncertainties. Using the measured partial branching fraction in $0.6<m_{ππ}<0.9~\\mathrm{GeV}$ and $0<q^2<4~\\mathrm{GeV}^2$, we extract $|V_{ub}|=(3.87\\pm0.15{}^{+0.47}_{-0.43})\\times10^{-3}$. We also obtain the $B_u^+\\toρ^0\\ell^+ν_\\ell$ branching fraction through the narrow-width relation and determine $|V_{ub}|=(3.66\\pm0.28\\pm0.13)\\times10^{-3}$ using the corresponding experimental average. The first and second uncertainties are theoretical and experimental, respectively. The two determinations are compatible within the quoted uncertainties. Future measurements of partial branching fractions in specified meson-pair mass and $q^2$ intervals will test these predictions and help improve the determination of $|V_{ub}|$.",
+    "authors": [
+     "Chao-Qi Zhang",
+     "Jia-Ying Wang",
+     "Ya Li",
+     "Da-Cheng Yan",
+     "Zhi-Peng Xing",
+     "Rui-Lin Zhu"
+    ],
+    "published": "2026-12-10T15:08:00Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.16017",
+    "url": "https://arxiv.org/abs/2612.16017",
+    "title": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
+    "abstract": "We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differentiable finite-difference eigensolver whose parameter gradients follow from the Hellmann-Feynman theorem. We fit 9 spin-averaged levels jointly, determine the theory uncertainty from the condition χ^2/dof=1 and measure predictivity with leave-one-out cross-validation. A Cornell potential with flavor-dependent parameters requires a theory uncertainty of 8.4MeV; a flavor-universal potential with a one-loop running coupling frozen at α_{eff}\\simeq0.60 requires 10.1MeV with one parameter fewer, and explains why the effective Coulomb strength fitted separately to charmonium exceeds that of bottomonium. A universal Cornell potential needs 13.5MeV. The spin-dependent model describes 8 charmonium and 14 bottomonium states with residuals of 6MeV. Observables excluded from every fit discriminate between models: the ratio Γ_{ee}(2S)/Γ_{ee}(1S) of charmonium is reproduced within 1% by the running-coupling potential, bottomonium E1 widths with J=1,2 agree with experiment while the two J=0 widths become too large, and the ψ(2S)\\toγχ_{cJ} widths are overestimated by factors of 1.2 to 2.2. On the same Hamiltonians we compare, without any supervision by reference solutions, a classical physics-informed neural network with a 4-qubit parameterized quantum circuit with data re-uploading, trained by the variational principle for the 1S, 2S and 1P states with 5 random seeds each. Both reach energy errors of 10keV for the ground states; the circuit, with 20 times fewer parameters, is more robust for the 2S state and less accurate in the tail of the 1P state. Finally, we show why a potential calibrated on charmonium and bottomonium gives an unreliable description of the top-pair threshold.",
+    "authors": [
+     "Tariq Mahmooda",
+     "Alfredo Raya",
+     "Hassab Alla M. A. Mahmoudc",
+     "Aftab Ahmad"
+    ],
+    "published": "2026-12-10T02:45:43Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "hep-th"
+    ],
+    "topics": [
+     "charm",
+     "b",
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.16594",
+    "url": "https://arxiv.org/abs/2612.16594",
+    "title": "Electroweak Renormalization to Two Loops",
+    "abstract": "We present the complete on-shell renormalization constants of the electroweak sector of the Standard Model at the two-loop level, formulated in conventions suitable for practical calculations of radiative electroweak corrections. Complex-pole conditions are consistently expanded about real-valued parameters and kinematics, and the (re)normalization of unstable boson and fermion fields is specified separately to allow the direct treatment of scattering amplitudes with external unstable particles. The resulting counterterms include lower-order products, neutral-field mixing, and absorptive contributions, with charged-fermion masses retained. The electric charge is renormalized in the on-shell Thomson limit, and the charge counterterms are provided for either $α(0)$ or $α(M_Z^2)$ as the input coupling. Additionally the two-loop renormalization constant for the modified minimally-subtracted electromagnetic coupling $\\barα$ is explicitly presented in the spontaneously symmetry broken phase, with the dependence on the masses of the weak gauge bosons, the quarks, and the leptons. As a benchmark application of the newly derived two-loop renormalizations, we report the complete next-to-next-to-leading-order electroweak and mixed QCD-electroweak corrections to the Higgs decay into bottom quarks.",
+    "authors": [
+     "Long Chen",
+     "Xiang Chen",
+     "Ayres Freitas",
+     "Hong-Yang Han",
+     "Zhe Li",
+     "Yan-Qing Ma",
+     "Ao Tan"
+    ],
+    "published": "2026-12-10T11:52:45Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.17186",
+    "url": "https://arxiv.org/abs/2612.17186",
+    "title": "Di-hadron pair invariant-mass distributions in $e^+e^-$ annihilation at NNLO in QCD",
+    "abstract": "We present the complete next-to-next-to-leading order (NNLO) QCD corrections to di-hadron production in electron-positron annihilation, differential in the energy of one hadron, the pair invariant-mass, and the polar angle. For pair invariant-masses well above the hadronic scale, the cross section factorizes into partonic coefficient functions and two single-hadron fragmentation functions. We calculate the coefficient functions using two complementary approaches: a direct calculation and a novel method based on crossing symmetry with semi-inclusive deep-inelastic scattering. The latter provides a framework that can be extended to a broader class of differential observables. Our results yield, for the first time at NNLO, the separate transverse and longitudinal contributions to the cross section. We compare our predictions with Belle measurements of $π$ and $K$ production, finding good agreement and a substantial reduction in theoretical uncertainties.",
+    "authors": [
+     "Tobias Bruschke",
+     "Levente Fekésházy",
+     "Saurav Goyal",
+     "Sven-Olaf Moch",
+     "Vaibhav Pathak",
+     "V. Ravindran",
+     "Francesco Ventola"
+    ],
+    "published": "2026-12-10T17:44:48Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2612.16869",
+    "url": "https://arxiv.org/abs/2612.16869",
+    "title": "Fully-heavy hexaquarks as three-quarkonium states",
+    "abstract": "We study systems of three $S$-wave quarkonia, built from the fundamental and first excited $0^{-+}$ and $1^{--}$ states, in the charm and bottom sectors. The two-body interactions are the non-local and energy-dependent meson-meson kernels derived from a constituent quark model through the resonating group method, which describe the fully-heavy $T_{ψψ}$ and $T_{ΥΥ}$ tetraquark candidates as coupled-channels meson-meson states. The three-body problem is solved with the Gaussian expansion method in a fully coupled-channels basis that includes all combinations of identical and non-identical mesons. Resonances are identified by means of the complex scaling method. In the charm sector, within the explored space of $S$-wave three-quarkonium channels and for the accessible rotation angles, no bound state nor resonance is found in any $J^{PC}$ sector with $J\\leq3$. The most attractive configuration, $η_c(2S)ψ(2S)ψ(2S)$, requires an increase of about $20\\%$ of the quark-model potential to develop a resonance. In the bottom sector, the stronger attraction between excited bottomonia, together with the larger reduced masses, produces bound states of the uncoupled $Υ(2S)Υ(2S)Υ(2S)$ and $η_b(2S)Υ(2S)Υ(2S)$ channels, even though none of their two-body subsystems is bound. The coupling to the lower three-meson channels shifts them upwards by about $9$--$10$ MeV, turning them into narrow resonances lying just below their thresholds: a $3^{--}$ state with $M=30069^{+1}_{-6}$ MeV and $Γ=2.8^{+2.0}_{-0.5}$ MeV, and a $2^{-+}$ state with $M=30045^{+1}_{-6}$ MeV and $Γ=2.3^{+1.7}_{-0.3}$ MeV. Within the model uncertainty these states may cross their thresholds, so they should be regarded as near-threshold three-body structures.",
+    "authors": [
+     "Ruitian Li",
+     "Xuan Luo",
+     "Jorge Segovia",
+     "Hao Sun",
+     "Pablo G. Ortega"
+    ],
+    "published": "2026-12-10T14:53:32Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2612.17304",
+    "url": "https://arxiv.org/abs/2612.17304",
+    "title": "Data-driven Ionization-only Background Modeling and Mitigation in XENONnT",
+    "abstract": "Searches for rare events near detector threshold are often limited by instrumental backgrounds that are difficult to model from first principles. This is the case for ionization-only (S2-only) searches for light dark matter in dual-phase liquid xenon time projection chambers, which reach sub-keV nuclear recoil energies and probe light dark matter candidates in the sub-GeV/c$^2$ to a few GeV/c$^2$ mass range. In XENONnT, the S2-only search is limited by instrumental backgrounds such as delayed electrons emitted after large ionization signals, accidental single electron pile-ups, and radioactivity on the detector electrodes and walls. We present a data-driven machine learning framework that models and mitigates these backgrounds using ionization signal waveform, photosensor light pattern, and spatiotemporal correlations with other detector activity. The framework combines conditional normalizing flows, neural networks, and gradient boosted decision trees to construct the first complete ionization-only background model used in the dark matter search in XENONnT [Phys. Rev. Lett. 137, 051003 (2026)]. We further set 90% confidence level upper limits for dark matter that scatters off electrons through a light mediator for masses from 0.04 to 10 GeV/c$^2$, improving on those from an analysis without machine learning selections and background models by more than an order of magnitude.",
+    "authors": [
+     "E. Aprile",
+     "J. Aalbers",
+     "K. Abe",
+     "M. Abu Rmilah",
+     "M. Adrover",
+     "S. Ahmed Maouloud",
+     "L. Althueser",
+     "B. Andrieu",
+     "E. Angelino",
+     "D. Antón Martin",
+     "S. R. Armbruster",
+     "F. Arneodo",
+     "L. Baudis",
+     "M. Bazyk",
+     "V. Beligotti",
+     "L. Bellagamba",
+     "R. Biondi",
+     "K. Boese",
+     "R. M. Braun",
+     "G. Bruni",
+     "R. Budnik",
+     "C. Cai",
+     "C. Capelli",
+     "J. M. R. Cardoso",
+     "A. P. Cimental Chávez",
+     "A. P. Colijn",
+     "J. Conrad",
+     "J. J. Cuenca-García",
+     "H. Dai",
+     "V. D'Andrea",
+     "L. C. Daniel Garcia",
+     "M. D'Antonio",
+     "M. P. Decowski",
+     "A. Deisting",
+     "C. Di Donato",
+     "P. Di Gangi",
+     "S. Diglio",
+     "K. Eitel",
+     "S. el Morabit",
+     "R. Elleboro",
+     "A. Elykov",
+     "A. D. Ferella",
+     "C. Ferrari",
+     "H. Fischer",
+     "T. Flehmke",
+     "M. Flierman",
+     "R. Frankel",
+     "D. Fuchs",
+     "W. Fulgione",
+     "C. Fuselli",
+     "F. Gao",
+     "R. Giacomobono",
+     "R. Glade-Beucke",
+     "L. Grandi",
+     "J. Grigat",
+     "A. Guerrero Ramos",
+     "M. Guida",
+     "P. Gyorgy",
+     "R. Hammann",
+     "C. Hils",
+     "L. Hoetzsch",
+     "N. F. Hood",
+     "H. Hu",
+     "J. Huang",
+     "A. Hurhina",
+     "M. Iacovacci",
+     "Y. Itow",
+     "J. Jakob",
+     "F. Joerg",
+     "Y. Kaminaga",
+     "S. Kazama",
+     "P. Kharbanda",
+     "M. Kobayashi",
+     "D. Koke",
+     "A. Kopec",
+     "E. Kozlova",
+     "H. Landsman",
+     "L. Levinson",
+     "A. Li",
+     "H. Li",
+     "I. Li",
+     "J. Li",
+     "K. Li",
+     "S. Li",
+     "S. Y. Li",
+     "Z. Liang",
+     "Y. -T. Lin",
+     "S. Lindemann",
+     "M. Lindner",
+     "K. Liu",
+     "M. Liu",
+     "F. Lombardi",
+     "J. A. M. Lopes",
+     "G. M. Lucchetti",
+     "T. Luce",
+     "Y. Luo",
+     "Y. Ma",
+     "C. Macolino",
+     "G. C. Madduri",
+     "J. Mahlstedt",
+     "F. Marignetti",
+     "T. Marrodán Undagoitia",
+     "K. Martens",
+     "J. Masbou",
+     "S. Mastroianni",
+     "V. Mazza",
+     "J. Merz",
+     "M. Messina",
+     "A. Michel",
+     "K. Miuchi",
+     "R. Miyata",
+     "A. Molinario",
+     "S. Moriyama",
+     "M. Murra",
+     "J. Müller",
+     "K. Ni",
+     "M. Noia",
+     "C. T. Oba Ishikawa",
+     "U. Oberlack",
+     "K. Otsuzuki",
+     "S. Ouahada",
+     "B. Paetsch",
+     "Y. Pan",
+     "J. Pienaar",
+     "M. Pierre",
+     "G. Plante",
+     "T. R. Pollmann",
+     "F. Pompa",
+     "A. Prajapati",
+     "L. Principe",
+     "J. Qin",
+     "A. Ravindran",
+     "A. Razeto",
+     "L. Sanchez",
+     "J. M. F. dos Santos",
+     "I. Sarnoff",
+     "G. Sartorelli",
+     "M. T. Schiller",
+     "P. Schulte",
+     "H. Schulze Eißing",
+     "M. Schumann",
+     "L. Scotto Lavina",
+     "M. Selvi",
+     "F. Semeria",
+     "F. N. Semler",
+     "P. Shagin",
+     "X. Shen",
+     "S. Shi",
+     "H. Simgen",
+     "Z. Song",
+     "A. Stevens",
+     "C. Szyszka",
+     "A. Takeda",
+     "Y. Takeuchi",
+     "P. -L. Tan",
+     "D. Thers",
+     "G. Trinchero",
+     "C. D. Tunnell",
+     "K. Valerius",
+     "S. Vecchi",
+     "S. Vetter",
+     "F. I. Villazon Solar",
+     "G. Volta",
+     "B. von Krosigk",
+     "C. Weinheimer",
+     "D. Wenz",
+     "C. Wittweg",
+     "V. H. S. Wu",
+     "Y. Xing",
+     "D. Xu",
+     "Z. Xu",
+     "M. Yamashita",
+     "J. Yang",
+     "L. Yang",
+     "J. Ye",
+     "M. Yoshida",
+     "G. Zavattini",
+     "Y. Zhao",
+     "M. Zhong",
+     "T. Zhu"
+    ],
+    "published": "2026-12-10T18:54:20Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex",
+     "astro-ph.IM",
+     "physics.data-an",
+     "physics.ins-det"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.16571",
+    "url": "https://arxiv.org/abs/2612.16571",
+    "title": "Towards Foundation Models for HEP: Learning Universal Top-Quark Event Representations",
+    "abstract": "Top quark analyses often reconstruct the same particles and decay chains, yet train separate neural networks for different final states. We study shared event pretraining and its use in classifying single top quark production through flavour-changing neutral currents. Pretraining uses simulated proton-proton collisions at $\\sqrt{s}=13$~TeV from CMS Open Data for the later 2016 period, with one to four top quarks per event. A multilayer perceptron (MLP) and a detection transformer (DETR) predict generator-level particle kinematics and properties, decay relations, and event-level quantities. On a common validation sample, both complete setups classify top quarks in occupied target slots with accuracies above 0.81, but their assigned-only accuracies for jets from hadronic $W$ decays remain below 0.14. Top quark energy correlations range from 0.54 to 0.65, while correlations for a transverse mass formed from generator-level $W$ daughters are 0.23--0.24. These results come from setups with different training procedures. In a separate study with matched pretraining objectives and budgets, pretrained MLP and DETR variants each achieve a higher mean validation area under the receiver operating characteristic curve (AUC) than the same architecture trained from scratch across three seeds.",
+    "authors": [
+     "A. Zaborenko",
+     "E. Abasov",
+     "L. Dudko",
+     "A. Markina",
+     "M. Perfilov",
+     "P. Volkov",
+     "G. Vorotnikov"
+    ],
+    "published": "2026-12-10T11:32:30Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.16900",
+    "url": "https://arxiv.org/abs/2612.16900",
+    "title": "From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC",
+    "abstract": "Foundation models built on discrete tokens require collider data in the form of token sequences, yet existing tokenization studies have focused mostly on the constituents of individual jets. A collision event, by contrast, contains several types of objects, each described by its own set of features. We describe an end-to-end, experiment-agnostic pipeline that converts Large Hadron Collider (LHC) data from experiment-native formats into tokenized datasets, built around a two-layer schema that separates quantities defined identically across experiments from experiment-specific ones. Each object is encoded by its type-specific residual vector-quantized variational autoencoder (RVQ-VAE) into four discrete codes, which together occupy one position in the event sequence. We demonstrate the pipeline on ATLAS and CMS Open Data. An event transformer pre-trained on approximately 200~million ATLAS collision events and fine-tuned to separate $H \\to ZZ^{*} \\to 4\\ell$ signal from continuum $ZZ^{*}$ background in simulation reaches an AUC of 0.980, compared with 0.863 when trained from scratch and 0.992 for a continuous-input reference. In CMS simulation, with CMS-specific tokenizers, initializing from the ATLAS encoder raises the AUC from 0.889 to 0.905, compared with 0.915 for a continuous-feature MLP. These results indicate that the tokenized event representation supports pre-training and encoder transfer between experiments, a first step toward cross-experiment foundation models in collider physics.",
+    "authors": [
+     "Merve Nazlim Agaras",
+     "Viviana Cavaliere",
+     "Haider Abidi",
+     "Paolo Calafiura",
+     "Gabriele D'Amen",
+     "Binbin Dong",
+     "Julien Esseiva",
+     "Walter Hopkins",
+     "Michael Kagan",
+     "Samuel Klein",
+     "Jeffrey Krupa",
+     "Zachary Marshall",
+     "Polina Moskvitina",
+     "Ganesh Parida",
+     "Rongqian Qian",
+     "Reinhard Schwienhorst",
+     "Andrea Sciandra",
+     "Punit Sharma",
+     "Beojan Stanislaus",
+     "Zhaoyu Yang"
+    ],
+    "published": "2026-12-10T15:10:40Z",
+    "primary": "physics.ins-det",
+    "cats": [
+     "physics.ins-det",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.16455",
+    "url": "https://arxiv.org/abs/2612.16455",
+    "title": "Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts",
+    "abstract": "Domain knowledge can inform auxiliary tasks that guide representation learning and improve main-task performance. In common shared-encoder architectures, auxiliary predictions are not directly used by the main-task head, leaving open whether a separate readout can extract additional value from them. We investigate this possibility through post-hoc refinement of a Transformer-based jet flavour tagger inspired by the ATLAS GN2 design. After freezing the upstream model, we train downstream deep neural networks using pooled jet embeddings, predicted track origins, and track pair compatibilities. Training-data allocation, reuse of upstream training data, and recovery across a grid of auxiliary-loss weights are systematically studied. Refinement yields higher mean light-jet rejection at selected working points, including gains obtained without additional unique labelled training samples. The benefits and background trade-offs depend on the readouts, training strategy, and operating points. Refinement reusing upstream training data can yield higher mean light-jet and $c$-jet rejection simultaneously at 70\\% $b$-tagging efficiency. These results identify post-hoc refinement as a practical option for recovering performance from existing multitask models.",
+    "authors": [
+     "Yuyang Lou",
+     "Bingxuan Liu",
+     "Hongtao Yang"
+    ],
+    "published": "2026-12-10T09:50:56Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.16988",
+    "url": "https://arxiv.org/abs/2612.16988",
+    "title": "AutoPhysicist-T: An Evidence-Guided Agentic Workflow for Theoretical Physics",
+    "abstract": "We present \\AutoPhysicist{}, a large language model (LLM)-based workflow designed to make the evidence behind theoretical physics claims traceable from the research question to the manuscript. Starting from a \\TeX{} source package, a PDF, or an arXiv identifier, it builds a literature context through bounded retrieval from arXiv and INSPIRE-HEP. It records the research question, assumptions, closest applicable prior work, and the minimum evidence required to assess the proposed contribution. Its 25 stages cover research planning, derivation, data acquisition and computation where applicable, evidence synthesis, manuscript preparation, and review. The workflow retains source materials, intermediate artifacts, and execution records. Evidence Synthesis links proposed claims to the material examined and results obtained, identifying outstanding checks. Depending on the evidence, the output may be a paper draft, an exploratory manuscript, or a research report. For completed runs, Final Report summarizes deliverables, support for retained claims, and open questions. The application supports interactive operation, automatic progression under a budget, and bounded recovery from selected technical failures. We evaluated the workflow in two end-to-end case studies in holographic QCD, on baryon-number susceptibilities and longitudinal vector-meson modes. Each run produced an exploratory report documenting the checks performed, the conclusions they support, and remaining open questions. Scientific output quality depends on the model, available sources, and checks performed. Model-assisted reviews document the basis for their conclusions but do not replace independent scientific assessment. The software is licensed under the GNU General Public License, version~3 or later.",
+    "authors": [
+     "Xun Chen",
+     "Stefano Nicotri"
+    ],
+    "published": "2026-12-10T16:01:29Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-th",
+     "physics.comp-ph"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.16017",
+    "url": "https://arxiv.org/abs/2612.16017",
+    "title": "Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem",
+    "abstract": "We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differentiable finite-difference eigensolver whose parameter gradients follow from the Hellmann-Feynman theorem. We fit 9 spin-averaged levels jointly, determine the theory uncertainty from the condition χ^2/dof=1 and measure predictivity with leave-one-out cross-validation. A Cornell potential with flavor-dependent parameters requires a theory uncertainty of 8.4MeV; a flavor-universal potential with a one-loop running coupling frozen at α_{eff}\\simeq0.60 requires 10.1MeV with one parameter fewer, and explains why the effective Coulomb strength fitted separately to charmonium exceeds that of bottomonium. A universal Cornell potential needs 13.5MeV. The spin-dependent model describes 8 charmonium and 14 bottomonium states with residuals of 6MeV. Observables excluded from every fit discriminate between models: the ratio Γ_{ee}(2S)/Γ_{ee}(1S) of charmonium is reproduced within 1% by the running-coupling potential, bottomonium E1 widths with J=1,2 agree with experiment while the two J=0 widths become too large, and the ψ(2S)\\toγχ_{cJ} widths are overestimated by factors of 1.2 to 2.2. On the same Hamiltonians we compare, without any supervision by reference solutions, a classical physics-informed neural network with a 4-qubit parameterized quantum circuit with data re-uploading, trained by the variational principle for the 1S, 2S and 1P states with 5 random seeds each. Both reach energy errors of 10keV for the ground states; the circuit, with 20 times fewer parameters, is more robust for the 2S state and less accurate in the tail of the 1P state. Finally, we show why a potential calibrated on charmonium and bottomonium gives an unreliable description of the top-pair threshold.",
+    "authors": [
+     "Tariq Mahmooda",
+     "Alfredo Raya",
+     "Hassab Alla M. A. Mahmoudc",
+     "Aftab Ahmad"
+    ],
+    "published": "2026-12-10T02:45:43Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "hep-th"
+    ],
+    "topics": [
+     "charm",
+     "b",
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.16384",
+    "url": "https://arxiv.org/abs/2612.16384",
+    "title": "Detector-Aware Feature-Set-Embedding Attention Networks for Particle Identification in ALICE Run 3 Pb-Pb Collisions",
+    "abstract": "Accurate particle identification (PID) is fundamental to the ALICE physics programme, which studies the quark-gluon plasma produced in ultrarelativistic heavy-ion collisions. A simplified Bayesian baseline, which combines TPC and TOF $n_σ$ likelihoods with fixed priors, degrades sharply on tracks with incomplete detector information, a common situation in Run 3. We present a detector-aware neural network coupling Feature Set Embedding with group-wise multi-head self-attention: each PID sub-detector is a token, masked when absent, and decision boundaries are learned conditioned on the available detector configuration. Trained on Monte Carlo Run 3 Pb-Pb data at $\\sqrt{s_{\\mathrm{NN}}}$ = 5.36 TeV to classify pions, kaons, protons and electrons, the model reaches 95.2% accuracy and 0.986 macro-averaged Area Under the ROC Curve (AUC) on quality-selected tracks, with per-species purities of 0.83-0.96. It improves the F1-score over the simplified Bayesian baseline for all species and remains accurate on TPC-only tracks, where the baseline is least reliable. Exported to the Open Neural Network Exchange (ONNX) format, the model is deployable within the ALICE analysis software for large-scale grid inference. The inclusive TPC and TOF responses in real Run 3 Pb-Pb data are shown for context; a check of the network-classified species against the expected bands is planned.",
+    "authors": [
+     " Robert Forynski for the ALICE Collaboration"
+    ],
+    "published": "2026-12-10T09:08:32Z",
+    "primary": "nucl-ex",
+    "cats": [
+     "nucl-ex",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2612.16195",
+    "url": "https://arxiv.org/abs/2612.16195",
+    "title": "Differentiable renewal networks for learning interpretable non-Markovian dynamics",
+    "abstract": "Accurately predicting how a dynamical system evolves does not necessarily reveal its underlying mechanisms. In non-Markovian systems, where histories are often partially observed, neural ODEs and state-space models can reproduce trajectories without explicitly recovering the timing laws governing transitions. Here we show that even exact predictive compression at a fixed parameter setting can destroy parameter sensitivities, revealing a fundamental sensitivity-compression gap: latent dynamics invisible to prediction can remain indispensable for learning. To bridge this gap, we introduce differentiable renewal networks (DRNs), a continuous-time neural framework that learns waiting-time laws and their nonlinear dependence on context through flexible probabilistic clocks. Exact compilation and sensitivity-aware reduction enable scalable inference while preserving probabilistic structure. From population snapshots, DRNs recover hidden timing laws and contextual interactions, generalize to withheld contexts and support conditioning, model-based interventions and information-guided experimental design. Across diverse systems, we distinguish forms of temporal memory and validate inferred bacterial division-time distributions against held-out longitudinal measurements. Our findings establish a principle for scientific inference: dynamical representations must preserve not only predictions but also their sensitivity to underlying parameters.",
+    "authors": [
+     "Aurelien Pelissier"
+    ],
+    "published": "2026-12-10T06:15:48Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "physics.soc-ph",
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16613",
+    "url": "https://arxiv.org/abs/2612.16613",
+    "title": "SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching",
+    "abstract": "While reconstruction-based methods dominate time series anomaly detection, their reliance on deterministic reconstruction often couples spectral-anchor regularities and irregular temporal fluctuations within the same reconstruction model, failing to sufficiently account for their distinct structural properties and dynamic behaviors.To address this, we propose SAFE (Spectral-Anchor guided Flow matching Enhancement), a plug-and-play enhancement framework for time series anomaly detection. SAFE reuses the original detector to reconstruct spectral anchors and extract dominant spectral semantics as conditional guidance.Built upon this guidance, a lightweight spectral-dynamics generation branch models spectral dynamics over frequency-enhanced temporal representations, while spectral fluctuation masking adaptively defines observation and regeneration regions. This design yields complementary anomaly evidence: the spectral-anchor branch captures deviations from spectral-anchor regularities, while the generation pathway evaluates the distributional compatibility of spectral dynamics that may be weakly exposed by deterministic reconstruction alone. Extensive experiments on TSB-AD univariate and multivariate benchmarks show that SAFE consistently improves diverse reconstruction-based backbones and achieves competitive or state-of-the-art results, demonstrating its effectiveness as a plug-and-play enhancement framework for time series anomaly detection.",
+    "authors": [
+     "Yuxuan Li",
+     "Shengnan Tang",
+     "Chao Li"
+    ],
+    "published": "2026-12-10T12:01:57Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16752",
+    "url": "https://arxiv.org/abs/2612.16752",
+    "title": "Force-Field-Aligned Equivariant Path Complex Neural Networks for Learning Interatomic Potentials",
+    "abstract": "Graph neural networks naturally model pairwise interactions but do not explicitly represent the hierarchy of many-body configurations underlying molecular force fields. Topological deep learning provides higher-order computational domains, but molecular path complex models mainly target invariant prediction, while general equivariant frameworks lack force-field-specific path relations. We introduce EPiC, a force-field-aligned E(3)-equivariant path complex architecture for molecular energy, force, and future position prediction. EPiC lifts a molecular configuration into rank-0 atoms, rank-1 local pairs, rank-2 angle paths, and rank-3 torsion paths, and equips them with typed relations that explicitly encode pairwise, angular, proper-torsion, improper-torsion, selected five-body, and cross-rank interactions. Relation-specific invariant geometry is integrated with path complex message passing, while equivariant coordinate updates preserve translation, rotation, and reflection symmetries. The resulting backbone supports invariant energy prediction with conservative forces and direct equivariant position prediction. We establish the permutation and E(3) symmetry properties of EPiC and characterize the primitive interaction orders induced by its typed path relations. Experiments on MD17, rMD17, chemically diverse force field benchmarks, and molecular future position prediction demonstrate competitive performance, highlighting the benefit of making interaction order, atom roles, and geometric context explicit within a unified higher-order representation.",
+    "authors": [
+     "Long Nguyen",
+     "Cuong Pham",
+     "Kelin Xia",
+     "Binh Nguyen"
+    ],
+    "published": "2026-12-10T13:30:37Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16952",
+    "url": "https://arxiv.org/abs/2612.16952",
+    "title": "HIAC: Historical Innovation-Aware Correction for Grid-to-Station Weather Forecasting",
+    "abstract": "Accurate station-level weather forecasting supports renewable energy power forecasting and weather-related disaster warnings. Weather foundation models provide regional gridded forecasts, but station adaptation faces two mismatches: fixed station neighborhoods inadequately capture weather-dependent nonlocal relationships, creating dynamic spatial-relation mismatch, while finite grid resolution limits local detail, creating station-grid scale mismatch. We propose HIAC, an explicit background-correction framework integrating regional encoding with historical innovation-driven residual correction. A low-rank Fourier neural operator captures nonlocal relationships, while directional neighborhood differencing and unconstrained convolutions encode local variations. Weather context and the relative strengths and differences of these features guide their adaptive fusion into station background estimates. Historical observations reveal local variations that regional forecasts may miss; observation-estimate differences define innovations. Future background states guide their selective retrieval and aggregation into lead-time-dependent residual corrections. Across four regions, HIAC reduces wind-component MAE and RMSE by averages of 8.14% and 8.64% relative to a state-of-the-art station forecasting model. Against the same reference, three-region mean wind-speed MAE decreases by over 20% at both extreme-wind thresholds. In Jiangxi, China, HIAC meteorological inputs improve wind and solar power forecasting $R^2$ by up to 15.13% and 2.66%, respectively, compared with Pangu forecasts.",
+    "authors": [
+     "Wuyang Zhang",
+     "Jiahui Hang",
+     "Shuaiqi Niu",
+     "Tengyuan Liu",
+     "XiaoNing Yu",
+     "Hongwei Zhao",
+     "Lei Liu",
+     "Bin Li"
+    ],
+    "published": "2026-12-10T15:40:43Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.15987",
+    "url": "https://arxiv.org/abs/2612.15987",
+    "title": "Optimal Crystal Flow for Fast and Reliable Crystal Generation",
+    "abstract": "De novo crystal generation aims to discover novel materials by exploring the vast combinatorial space of atomic species and lattice geometries. While recent models based on diffusion and flow matching have shown strong generative capabilities, they often require a large number of sampling steps. More importantly, they struggle to generate reliable structures in out-of-distribution regimes, especially for systems larger than those seen during training. To address these limitations, we introduce Optimal Crystal Flow (OCFlow), a flow matching framework that shortens conditional coordinate displacements by resolving intra-sample ambiguity within each crystal. Experiments on the MP-20 and MPTS-52 benchmarks show that OCFlow is superior to or competitive with state-of-the-art baselines in sample validity and stability, with particularly strong performance on larger out-of-distribution systems while remaining effective with as few as ten network function evaluations. Together, these results show that per-structure optimal couplings provide both efficient sampling and robust generalization in crystal generation.",
+    "authors": [
+     "Seunghoon Yi",
+     "Youngwoo Cho",
+     "Jaehoon Hahm",
+     "Jeongwoo Shin",
+     "Jaegul Choo",
+     "Soo Kyung Kim",
+     "Joonseok Lee",
+     "Hongkee Yoon"
+    ],
+    "published": "2026-12-10T01:54:25Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16153",
+    "url": "https://arxiv.org/abs/2612.16153",
+    "title": "Scaling laws are not universal for glucose foundation models",
+    "abstract": "Foundation model builders use scaling laws measured on training loss to plan data and compute. However, glucose foundation models learn from limited continuous glucose monitoring data, so we do not know whether scale improves their downstream tasks. Here we trained 364 models on 57.5 million glucose readings from 2,660 patients, varying size, new readings, epochs, stride and encoding (numbers or tokens), and tested forecasting and six downstream tasks. From 1 million to 1 billion parameters, we found a larger model rarely helped, but more new data often did. With ten times more new readings, number-reading models' forecast error fell 7.4% 5 minutes ahead but only 1.1% 2 hours ahead. For downstream prediction, new readings improved age-group prediction but barely changed next-day time-in-range prediction. Reusing readings through more epochs or a finer stride mostly helped less than new readings. Builders of glucose foundation models should test scale task by task.",
+    "authors": [
+     "Junjie Luo",
+     "Xuzhe Zhi",
+     "Rui Han",
+     "Abhimanyu Kumbara",
+     "Anand K. Iyer",
+     "Mansur E. Shomali",
+     "Ritu Agarwal",
+     "Guodong Gordon Gao"
+    ],
+    "published": "2026-12-10T05:35:12Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16160",
+    "url": "https://arxiv.org/abs/2612.16160",
+    "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+    "abstract": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without revealing internal concepts or enabling internal model adaptation. In contrast, mechanistic interpretability research on large language models uses linear probes to read out internal concepts and mechanistic interventions to steer predictions directly. In DLWP, such methods could validate whether the model learned physical dynamics and enable targeted forecast corrections without retraining or post-processing, but their application remains largely unexplored. Here, we apply linear probing to the DLWP model Aurora, followed by four mechanistic interventions: vanilla steering, multi-layer steering, and MERA steering, alongside probe-initialized low-rank adaptation (Probe-LoRA). We study two cases: (A) assessing the dynamical response to interventions in the El~Niño-Southern Oscillation (ENSO) activations, and (B) correcting forecast biases in tropical cyclone (TC) maximum sustained winds. For ENSO, vanilla additive steering both intensifies and reverses predicted El~Niño and La~Niña phases across all studied events, eliciting canonical teleconnection patterns that validate Aurora's learned dynamics. For TC maximum sustained winds, Probe-LoRA reduces mean wind speed error by $24\\%$ pooled and up to $35\\%$ in individual basins. Statistical post-processing yields lower scalar wind errors, but unlike mechanistic interventions, it does not maintain physical consistency across forecast variables. To support broader use and further research, we release all methods in the open-source Mechanistic Interpretability and Steering Toolkit for Intelligent Climate (MISTIC).",
+    "authors": [
+     "Philine L. Bommer",
+     "Marlene Kretschmer",
+     "Anna Hedström",
+     "Emma Kasteleyn",
+     "Ana Lucic",
+     "Fiona R. Spuler",
+     "Fanny Lehmann",
+     "Marina Marie-Claire Höhne"
+    ],
+    "published": "2026-12-10T05:45:19Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16283",
+    "url": "https://arxiv.org/abs/2612.16283",
+    "title": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
+    "abstract": "Many anomaly detectors judge a reading against the same entity's recent history. When a fault persists, that history fills with the fault and the contrast disappears. We measured this reference contamination in a service that ranks household water meters for inspection in Anyang, South Korea. Of the 4,722 meters flagged by our night-flow rules, 82.3% already showed a standing condition. In a controlled experiment, injecting a standing leak into 12.5% of the per-meter forecaster's history drove its area under the receiver operating characteristic curve (AUROC) to 0.274, below chance. At 25% contamination it scored 0.500. A rule that compares persistent night flow among similar meters reached 0.956 AUROC on injected standing conditions. On injected new faults, a supervised classifier outperformed the per-meter forecaster by 0.098 AUROC. On 515 labeled public series, a level score referenced to a clean prefix outperformed a normalized residual in the longest-duration band. We added a persistent night-flow ranking alongside the combined inspection ranking. Only 17 meters appeared in both top-100 lists. In an exploratory comparison with later meter replacements, the night-flow and combined rankings had hazard ratios of 1.79 and 1.68, respectively.",
+    "authors": [
+     "Ebenezer Tarubinga",
+     "Young-Shin Kim",
+     "Blessing James Siwonde"
+    ],
+    "published": "2026-12-10T07:46:54Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "eess.SP"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16330",
+    "url": "https://arxiv.org/abs/2612.16330",
+    "title": "Perturbing the Path: Hard-Clock Flow Matching as a Limited-Data Regularizer",
+    "abstract": "In flow matching (FM) with a shared linear interpolation schedule across spatial locations, the source latent, current state, and time uniquely determine the target velocity. When training data are scarce, this relationship may encourage the model to memorize individual training examples. Common limited-data remedies modify the data pipeline, model architecture, or optimization, but do not directly address this path-induced shortcut. We instead perturb the training path with an endpoint-preserving hard clock: each spatial position starts transport at a random hidden time, leaving the target uncertain even when the source is recognized. The method preserves the endpoints, per-location interpolation directions, squared-error loss form, architecture, and sampler. For the hard-clock path, minimizing the expected squared-error FM loss yields a velocity field that satisfies the weak continuity equation for the prescribed intermediate distributions. For the same pair of endpoints, different clock draws produce different training states and velocity targets. We hypothesize that this variation helps limit overfitting to individual examples when data are scarce, but that its benefit may shrink or reverse as the dataset grows. Across all six limited-data settings, hard-clock FM achieves lower FID and higher recall than base FM. These results show that our hard clock can improve sample quality and broaden coverage of the target distribution when training data are scarce.",
+    "authors": [
+     "Hyun-Tae Choi",
+     "Kensuke Nakamura",
+     "Xiahai Zhuang",
+     "Byung-Woo Hong"
+    ],
+    "published": "2026-12-10T08:22:30Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16343",
+    "url": "https://arxiv.org/abs/2612.16343",
+    "title": "GraphECG: A Physically Grounded, Electrode-Based Representation for Electrocardiogram Learning",
+    "abstract": "Objective: To introduce and evaluate GraphECG, a physically grounded, electrode-based representation of electrocardiograms (ECGs) for graph neural networks (GNNs). Methods: GraphECG represents electrodes as nodes and ECG lead waveforms as directed edges, reflecting the physical definition of a lead as a potential difference. We trained task-specific GNNs on standard 12-lead ECGs and evaluated diagnostic performance across three clinical cohorts and zero-shot generalization to reduced lead configurations. To assess explainability, we quantified each lead's contribution to myocardial infarction predictions by measuring changes in model output upon removal of its edge. Results: GNNs operating on GraphECG achieved competitive diagnostic performance across all three clinical tasks, with 12-lead AUROCs of 0.928, 0.831, and 0.801, respectively. A reduced-width version was similarly competitive. Without retraining, the GraphECG GNN retained 89-98% of its 12-lead AUROC across tasks on simulated handheld, telemetry, and Holter configurations, including previously unseen reference-electrode pairs. Retention was lowest on the nonstandard smartwatch configuration (80% for myocardial infarction). For infarct localization, removing individual measurement edges yielded attributions that corresponded more closely to clinically expected lead territories than GNNExplainer (63% versus 38% for anteroseptal and 72% versus 27% for inferior infarction). Conclusion: GNNs operating on GraphECG exhibited competitive diagnostic performance and zero-shot generalization to unseen lead configurations. Explanations obtained by removing individual measurement edges corresponded with clinically expected lead territories. Significance: GraphECG provides a common representation in which lead identity is defined by its endpoints, availability by the presence of an edge, and omission by its removal.",
+    "authors": [
+     "Rayan Ansari",
+     "Diya Ramakrishnan",
+     "Sabyasachi Bandyopadhyay",
+     "Kamal Eissa",
+     "Albert J. Rogers",
+     "Todd P. Coleman"
+    ],
+    "published": "2026-12-10T08:33:51Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16449",
+    "url": "https://arxiv.org/abs/2612.16449",
+    "title": "Generative Search Steps for Black-Box Optimization",
+    "abstract": "Generative modeling has shown promise in black-box optimization by learning distributions over promising solutions from past evaluations. However, a fundamental task in many optimization methods is to construct effective search steps that determine in which direction and how far to move from a given point. By modeling solution distributions directly, existing generative methods often leave search steps implicit and underutilize the improvement relationships among previously evaluated solutions. To better align generative modeling with the optimization process, we propose Generative Search Steps (GenStep), a novel framework that directly models the conditional distribution of search steps given a starting point. By extracting displacements from inferior to superior solutions in the evaluation archive, GenStep exploits historical improvement relations and learns to generate diverse search steps via conditional flow matching. To complete the optimization framework, we further propose a feedback-driven mechanism for adaptive starting-point sampling and adopt acquisition-guided candidate selection. GenStep achieves the lowest mean final objective value on all 12 synthetic and 6 real-world tasks, outperforming the best baseline by over 50% on 13 tasks. It also reduces mean wall-clock time by 36.4%--67.4% against the fastest generative baseline on three representative tasks.",
+    "authors": [
+     "Jin-Mao Jia",
+     "Bing-Chuan Wang",
+     "Zhi Wang",
+     "Biao Luo"
+    ],
+    "published": "2026-12-10T09:46:05Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16458",
+    "url": "https://arxiv.org/abs/2612.16458",
+    "title": "GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection",
+    "abstract": "Generalist Graph Anomaly Detection (GAD) aims to train a single one-for-all detector that can be directly deployed on diverse unseen graphs without dataset-specific retraining or fine-tuning. To improve cross-domain generalizability, existing methods primarily characterize domain-level shifts in attributes and structure, while overlooking entity-level shifts that more directly govern anomaly detection. To address this limitation, we reframe cross-domain shift from a role-and-normality perspective through two entity-level dimensions: entity role shift and normality manifold shift, which respectively govern the contextual priors and normality references underlying anomaly detection. Guided by this perspective, we propose Generalist GAD with Role-Prior And Normality-Reference Debiasing (GRAND), a backbone-agnostic framework that unifies source-domain debiasing and target-domain calibration. To improve cross-domain generalization, GRAND introduces Entity Role-Invariant Learning and Normality Manifold-Invariant Learning to mitigate role-prior and normality-reference biases in pretrained anomaly knowledge, respectively. Furthermore, when a few labeled normal nodes are available, Few-Shot Domain Shift Calibration estimates the target-domain normality shift and calibrates the prototype manifold without updating the pretrained model parameters. Extensive experiments on eight real-world datasets demonstrate that GRAND not only significantly outperforms competing methods, but also consistently improves the cross-domain generalizability of existing generalist GAD backbones when integrated with them.",
+    "authors": [
+     "Haoran Dan",
+     "Junjun Pan",
+     "Yue Tan",
+     "Min Li",
+     "Enguang Zuo",
+     "Yixin Liu"
+    ],
+    "published": "2026-12-10T09:54:52Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16459",
+    "url": "https://arxiv.org/abs/2612.16459",
+    "title": "SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring",
+    "abstract": "Graph Anomaly Detection (GAD) plays an important role in various domains, such as e-commerce, social media security, and financial fraud detection. However, existing GAD methods are often misled by the camouflage behavior whereby anomalous nodes establish connections with similar benign entities to blend into normal communities. Such behavior can bias representation learning by smoothing anomalous nodes toward normal ones, making anomaly scoring less discriminative and unreliable. To address this issue, we propose a Spatial-spectral And Frequency-gated lEarning framework for camouflage-aware Graph Anomaly Detection (SAFE-GAD) to learn camouflage-resistant node representations and derive reliable anomaly scores. Specifically, to learn camouflage-resistant node representations, SAFE-GAD introduces a spatial-spectral debiased representation learning module to capture both community semantics and local heterogeneity, together with well-crafted loss functions to provide fine-grained supervision. Furthermore, to increase the reliability of anomaly scoring, a discrepancy-aware frequency-gated scoring module is developed to adaptively fuse low- and high-frequency signals. Experiments on multiple datasets show the superior performance of SAFE-GAD in terms of effectiveness, efficiency, and robustness.",
+    "authors": [
+     "Enguang Zuo",
+     "Lei Song",
+     "Yue Tan",
+     "Cheng Chen",
+     "Chen Chen",
+     "Yixin Liu"
+    ],
+    "published": "2026-12-10T09:55:00Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16576",
+    "url": "https://arxiv.org/abs/2612.16576",
+    "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+    "abstract": "We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is progressing and what to explore next. Yet recommender-model trials are costly, and a score conflates the underlying idea with its implementation, training configuration, and evaluation noise: a low score can obscure a promising idea, while a high score need not indicate a genuine gain. RECTHRY is instead driven by explicit hypotheses, where trial scores serve as evidence to strengthen or weaken the hypotheses they test. It organizes search into three tiers: hypotheses about performance bottlenecks, ideas describing concrete interventions, and executable candidates pairing implementations with training configurations. To overcome the training-time bottleneck, RECTHRY runs in a batch-wise loop: each round applies explicit modeling operators to propose a coordinated batch of ideas and candidates, evaluates them in parallel, and synthesizes outcomes to update hypotheses. A shared lineage graph records these operator transitions and links trial outcomes across all three tiers, providing structured memory for cross-round reasoning while making the search interpretable and steerable for human researchers to add or revise hypotheses and ideas. Across three public benchmarks (250 trials each), RECTHRY outperforms all LLM-based agents on two sequential retrieval tasks and remains competitive on watch-time prediction. We also applied RECTHRY to a production recommendation model, where it discovered modeling changes that improved performance.",
+    "authors": [
+     "Ziqi Chen",
+     "Mohamed Hammad"
+    ],
+    "published": "2026-12-10T11:36:21Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.16657",
+    "url": "https://arxiv.org/abs/2612.16657",
+    "title": "UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming",
+    "abstract": "Concept unlearning in text-to-image diffusion models requires identifying where to intervene and how to modify the model while preserving non-target capabilities. Existing approaches encode these decisions in human-designed editing algorithms. We investigate whether large language models (LLMs) can autonomously discover such interventions through weight-space programming. We introduce UnWSP, a gradient-free framework in which an Editor constructs executable weight-editing programs and a Tester provides behavioral feedback from generated images. Across object, artistic-style, and NSFW concept unlearning on Stable Diffusion v1.4, feedback-guided exploration improves the harmonic mean of erasure and retention over a no-feedback variant, from 27.5 to 81.8 for objects and from 20.0 to 79.1 for NSFW concepts. Analysis reveals recurring interventions in token embeddings and cross-attention projections, lexical suppression shortcuts, and a negative association between edit size and retention. These findings suggest that autonomous programming can discover effective interventions, but that empirical feedback, semantic evaluation, and exploration of alternative hypotheses are important for reliable concept unlearning.",
+    "authors": [
+     "Ashutosh Ranjan",
+     "Vivek Srivastava",
+     "Shirish Karande",
+     "Murari Mandal"
+    ],
+    "published": "2026-12-10T12:32:57Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2612.16087",
+    "url": "https://arxiv.org/abs/2612.16087",
+    "title": "Instrumental-Variable Causal Representation Learning with Correlated Disturbances",
+    "abstract": "We study how instrumental variables (IVs) identify a causal graph from linear mixtures of latent variables. Each IV directly affects one unknown latent variable, and every latent variable has at least one IV. Proportional effects across measurements identify IVs that share a target. If every mixture of two or more loading columns has more nonzero entries than each contributing column, sparsity identifies the loadings and acyclicity matches them to their targets. The graph is identifiable even under unmeasured confounding. We establish graph selection consistency under additional conditions. With probability tending to one, our estimator, IV-CRL, ranks every true edge above every absent edge and recovers the exact directed graph by thresholding. In simulations calibrated to gene expression data, this ordering often survived modest departures from exact sparsity. In Gaussian chain simulations, IV-CRL recovered the correct skeleton more often than FOFC/MIMBuild and RLCD, which used measurements alone. In a separate benchmark, IV-CRL recovered the directed graph more often than TMLearn when the latent disturbances were correlated.",
+    "authors": [
+     "Yang Ni"
+    ],
+    "published": "2026-12-10T04:18:50Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG",
+     "stat.ME"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.17203",
+    "url": "https://arxiv.org/abs/2612.17203",
+    "title": "Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models",
+    "abstract": "Discrete diffusion models have demonstrated considerable success across generative tasks ranging from natural language to biological sequences. However, fine-tuning these models on fine-grained black-box rewards, such as binding affinity or molecular property scores, remains challenging. We propose a novel algorithm for discrete diffusion models that requires only black-box reward evaluations and iteratively alternates between learning a soft-value function from samples of the current model and updating the generative model using the resulting value estimates. This iterative procedure progressively steers the model toward higher-reward distributions without requiring reward gradients or a pre-collected reward-labeled dataset. We validate our method on DNA sequence design, protein inverse folding, and sentiment-controlled text generation, where it achieves competitive results using only black-box reward evaluations. Using a simple two-dimensional example, we further illustrate the benefit of successive rounds of value estimation and model optimization over a single optimization round.",
+    "authors": [
+     "Jawad Chemaou",
+     "Le-Tuyet-Nhi Pham",
+     "Giovanni Conforti",
+     "Eric Moulines",
+     "Yazid Janati",
+     "Alain Durmus"
+    ],
+    "published": "2026-12-10T17:55:55Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.17340",
+    "url": "https://arxiv.org/abs/2612.17340",
+    "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+    "abstract": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored. Here we introduce RhoVER (Rho Via Equivariant Representations), a machine-learning framework for accurate and efficient prediction of electron densities of small molecules and proteins directly from atomic coordinates. RhoVER enables rapid prediction of molecular properties with ab initio-level accuracy, quantum-informed experimental structure refinement, and electron-density calculations for systems containing billions of atoms. Single-step electronic-structure energies achieve chemical accuracy for over 99% of equilibrium structures, while an orbital-free approach based on the virial theorem enables linear-scaling, millisecond-scale energy evaluations with approximate pseudopotentials. RhoVER also reproduces the noncovalent interactions that ab initio methods find where the antiviral drug lenacapavir binds the capsid of human immunodeficiency virus, which superposed atomic densities do not. In X-ray crystallography, RhoVER densities reproduce the improvements of explicit quantum calculations over conventional spherical-atom models, while in electron diffraction they reveal a hydrogen bond absent from a previously deposited structure. These results establish electron-density learning as a physics-based framework for predicting diverse observables without property-specific training, making electronic structure accessible at biological scales.",
+    "authors": [
+     "Alejandro J. Garza",
+     "Duccio Malinverni",
+     "Nidhin Thomas",
+     "Franco Pellegrini",
+     "Debojyoti Das",
+     "Ishan Nadkarni",
+     "Mario Geiger",
+     "Mohammad Ghazi-Vakili",
+     "Roman Zubatyuk",
+     "Darcie Miller",
+     "M. Madan Babu",
+     "Emine Kucukbenli",
+     "Christoph Gorgulla"
+    ],
+    "published": "2026-12-10T18:59:51Z",
+    "primary": "physics.chem-ph",
+    "cats": [
+     "physics.chem-ph",
+     "cs.LG",
+     "q-bio.BM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
