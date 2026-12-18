@@ -1,0 +1,861 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T12:40+00:00",
+ "window": [
+  "2026-12-16T12:40+00:00",
+  "2026-12-18T12:40+00:00"
+ ],
+ "scanned": 353,
+ "topics": {
+  "charm": [
+   {
+    "id": "2612.29088",
+    "url": "https://arxiv.org/abs/2612.29088",
+    "title": "Final-state rescattering mechanism of bottom-charmed baryon decays: $\\mathcal{B}_{bc}\\to\\mathcal{B}_{b}V$",
+    "abstract": "We present the first systematic study of final-state rescattering in nonleptonic bottom-charmed baryon decays into a singly bottomed baryon and a light vector meson, $\\mathcal B_{bc}\\to\\mathcal B_bV$, to identify channels for experimental searches. We combine factorized weak amplitudes with hadronic triangle rescattering, retaining both the dispersive and absorptive parts of the loop amplitudes. The rescattering amplitudes include meson exchange as well as spin-$1/2$ and spin-$3/2$ baryon exchange. A key feature of our framework is the separate treatment of the spin-$1/2$ antitriplet and sextet baryons, explicitly accounting for their different strong couplings to mesons. We predict branching fractions, helicity observables, and direct $CP$ asymmetries. Rescattering enhances the branching fractions of the color-suppressed decays $Ξ_{bc}^+\\toΣ_b^+\\bar K^{*0}$ and $Ξ_{bc}^0\\toΛ_b^0\\bar K^{*0}$ to $1.047\\%$ and $3.604\\times10^{-3}$, respectively. We recommend the resulting $Λ_b^0K^-π^+π^+$ and $Λ_b^0K^-π^+$ cascades through $\\bar K^{*0}\\to K^-π^+$ as complementary search modes at LHCb. The charged chain provides an additional $Σ_b^+$ resonance constraint, while the neutral chain has one fewer charged track. We compare reconstructed yields using daughter branching fractions and relative-efficiency estimates, and identify vector angular distributions that test the rescattering dynamics.",
+    "authors": [
+     "Cai-Ping Jia",
+     "Hui-Chao Liu",
+     "Xiao-Hui Hu",
+     "Run-Hui Li",
+     " Urukhai",
+     "Fu-Sheng Yu"
+    ],
+    "published": "2026-12-17T16:36:49Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.28213",
+    "url": "https://arxiv.org/abs/2612.28213",
+    "title": "Interplay between $b\\to d$ and $b\\to s$ transitions in the Standard Model and in a $Z^\\prime$ Model",
+    "abstract": "The branching fractions and angular observables of $b\\to sμ^+μ^-$ decays exhibit persistent tensions with state-of-the-art Standard Model (SM) predictions. These tensions can be explained by either new physics (NP) or underestimated hadronic effects, as both can mimic a shift in the Wilson coefficient $C_9$. To distinguish between these two explanations, we perform a combined analysis of $b\\to s$ and $b\\to d$ transitions. The hadronic effects known as charm-loop contributions arise through analogous mechanisms in both transitions and are therefore expected to affect $b\\to s$ and $b\\to d$ decays in a correlated way, whereas NP contributions need not exhibit such a correlation. We confront both explanations with an updated set of $b\\to s\\ell^+\\ell^-$ and $b\\to d\\ell^+\\ell^-$ measurements, including the latest LHCb and CMS results, in the finest available binning. We find that both a residual charm-loop contribution, parametrised through a shift $ΔC_9(q^2)$, and the Plan~B $Z^\\prime$ Model, extended here to include $b\\to d$ transitions, provide a significantly better description of the data than state-of-the-art SM predictions, with an improvement of $\\sim 7σ$. Interestingly, current $B^+\\toπ^+μ^+μ^-$ data mildly disfavour a charm-loop contribution common to both transitions. Future measurements can tell the two explanations apart: the ratio of $B\\toπμ^+μ^-$ and $B\\to Kμ^+μ^-$ branching fractions tests the correlation between the two transitions, while lepton-flavour-universality ratios can be lowered only by the $Z^\\prime$. For instance, with the projected LHCb Upgrade~II dataset, $R_K$ alone is expected to separate the SM and the Plan~B $Z^\\prime$ Model by about~$6σ$.",
+    "authors": [
+     "Ben Allanach",
+     "Nico Gubernari",
+     "Elie Hammou"
+    ],
+    "published": "2026-12-17T08:58:30Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.29013",
+    "url": "https://arxiv.org/abs/2612.29013",
+    "title": "Photon transverse momentum and interference in exclusive $J/ψ$ and $φ$ photoproduction in ultra-peripheral collisions with the Sartre event generator",
+    "abstract": "In ultra-peripheral collisions (UPCs), exclusive vector meson photoproduction is one of the cleanest probes of the gluon density at small $x$ in protons and nuclei. A complete description must include the photon transverse momentum and, for identical beams, the interference between the amplitudes in which either beam radiates the photon. We present an implementation of exclusive $J/ψ$ and $φ$ photoproduction in UPCs in the Sartre event generator that includes these effects at the amplitude level for A+A, p+A and p+p collisions. The amplitude is evaluated in coordinate space, with the photon field and the dipole amplitude given by the species of the two beam particles. In Pb+Pb the interference lowers the coherent spectrum at the smallest $p_T^2$ by up to a factor of two, also at forward rapidity, and the photon transverse momentum smears out the diffractive minima. For $J/ψ$, we agree with ATLAS near midrapidity at 5.36 TeV (MZ set) and with CMS, ALICE and LHCb at larger rapidities, but lie 35-75% (15-50%) above ALICE at midrapidity at 2.76 (5.02) TeV. We reproduce the LHCb $p_T^2$ shape at 5.02 TeV, including the diffractive minimum. We also show how the nuclear radius, the ultra-peripheral condition, and the charm-quark mass affect the result for two dipole parametrisations. For Au+Au at 200 GeV we extrapolate the dipole amplitude beyond $x_P=0.01$. The coherent cross section with a forward neutron agrees with PHENIX, and stays within 1.5$σ$ with incoherent production added. We describe the STAR incoherent spectrum without normalisation, and the coherent shape except the depth of the first minimum. For proton targets, we describe the ALICE p+Pb data and, with the MZ set, the LHCb p+p data at 7 and 13 TeV to about 10%. Refitting only the strange-quark mass to HERA $φ$ photoproduction, we also describe the CMS coherent $φ$ data in Pb+Pb at 5.36 TeV very well.",
+    "authors": [
+     "Tobias Toll",
+     "Vaidehi Nattoja"
+    ],
+    "published": "2026-12-17T16:01:24Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   }
+  ],
+  "cp": [
+   {
+    "id": "2612.28640",
+    "url": "https://arxiv.org/abs/2612.28640",
+    "title": "TeV-Scale Right-Handed Neutrinos and Leptogenesis from Heavy Higgsino Dark Matter and High-Scale Inflaton",
+    "abstract": "Higgsinos with masses of order 100 TeV or above are well motivated by recent direct detection data and can evade solar capture constraints. Their thermal overproduction motivates nonthermal production with low-temperature reheating. We investigate a supersymmetric scenario in which a high-scale inflaton decays predominantly into right-handed neutrinos (RHNs) through a naturally feeble coupling. For prompt RHN decays, reproducing the observed dark matter abundance requires reheating temperatures too low for successful leptogenesis. Relativistic time dilation can delay RHN decays, allowing cosmological redshift to reduce their energies and thereby suppress higgsino production during the thermalization cascade. Remarkably, simultaneously explaining the observed dark matter abundance and baryon asymmetry selects TeV-scale RHNs with a relative mass splitting of $ΔM/M_N\\sim10^{-12}$-$10^{-8}$ to generate the required CP asymmetry. The small mass splitting is, however, shown to be technically natural. Our work thus provides a novel scenario for low-scale heavy dark matter production and leptogenesis following high-scale inflation.",
+    "authors": [
+     "Jie Sheng",
+     "Salvador Urrea",
+     "Tsutomu T. Yanagida"
+    ],
+    "published": "2026-12-17T13:20:02Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "id": "2612.28213",
+    "url": "https://arxiv.org/abs/2612.28213",
+    "title": "Interplay between $b\\to d$ and $b\\to s$ transitions in the Standard Model and in a $Z^\\prime$ Model",
+    "abstract": "The branching fractions and angular observables of $b\\to sμ^+μ^-$ decays exhibit persistent tensions with state-of-the-art Standard Model (SM) predictions. These tensions can be explained by either new physics (NP) or underestimated hadronic effects, as both can mimic a shift in the Wilson coefficient $C_9$. To distinguish between these two explanations, we perform a combined analysis of $b\\to s$ and $b\\to d$ transitions. The hadronic effects known as charm-loop contributions arise through analogous mechanisms in both transitions and are therefore expected to affect $b\\to s$ and $b\\to d$ decays in a correlated way, whereas NP contributions need not exhibit such a correlation. We confront both explanations with an updated set of $b\\to s\\ell^+\\ell^-$ and $b\\to d\\ell^+\\ell^-$ measurements, including the latest LHCb and CMS results, in the finest available binning. We find that both a residual charm-loop contribution, parametrised through a shift $ΔC_9(q^2)$, and the Plan~B $Z^\\prime$ Model, extended here to include $b\\to d$ transitions, provide a significantly better description of the data than state-of-the-art SM predictions, with an improvement of $\\sim 7σ$. Interestingly, current $B^+\\toπ^+μ^+μ^-$ data mildly disfavour a charm-loop contribution common to both transitions. Future measurements can tell the two explanations apart: the ratio of $B\\toπμ^+μ^-$ and $B\\to Kμ^+μ^-$ branching fractions tests the correlation between the two transitions, while lepton-flavour-universality ratios can be lowered only by the $Z^\\prime$. For instance, with the projected LHCb Upgrade~II dataset, $R_K$ alone is expected to separate the SM and the Plan~B $Z^\\prime$ Model by about~$6σ$.",
+    "authors": [
+     "Ben Allanach",
+     "Nico Gubernari",
+     "Elie Hammou"
+    ],
+    "published": "2026-12-17T08:58:30Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.27343",
+    "url": "https://arxiv.org/abs/2612.27343",
+    "title": "Constraining High-Scale $U(1)$ Phase Transitions with LIGO--Virgo--KAGRA O1--O4a data",
+    "abstract": "We investigate the stochastic gravitational wave background from supercooled first-order phase transitions in $U(1)$ gauge extensions of the Standard Model, focusing on the $U(1)_x$ and $U(1)_{B-L}$ models with symmetry breaking scales of $10^6$--$10^9~{\\rm GeV}$. Using a gauge-independent formulation of low-temperature phase transitions, we obtain model-intrinsic predictions for the tunneling action and the resulting gravitational wave spectra. We identify characteristic trends in high-scale phase transitions and their gravitational wave signals, and explain their physical origins through the underlying phase transition and percolation dynamics. LIGO--Virgo--KAGRA (LVK) data provide an important probe of high-scale new physics by constraining the gravitational wave signals produced by strong first-order phase transitions. We confront the predicted sound wave spectra with LVK O1--O4a data through a Bayesian analysis that jointly models the phase transition signal and a background from unresolved compact binary coalescences. Comparing the predicted peak amplitudes and frequencies with the resulting $95\\%$ credible region yields constraints on the macroscopic transition parameters and microscopic model parameters, excluding a subset of strong supercooled transitions within the explored ranges. For representative benchmarks, conventional gauge-dependent calculations, including those in Landau gauge, can lead to different conclusions regarding exclusion by the LVK data, underscoring the importance of the gauge-independent formulation. Our results demonstrate the reach of current gravitational wave observations into high-scale gauge sectors and provide benchmarks with weaker signals for future tests by the Einstein Telescope and Cosmic Explorer.",
+    "authors": [
+     "Wan-Zhe Feng",
+     "Huai-Ke Guo",
+     "Sheng-Jie Liu",
+     "Ru-Han Rao"
+    ],
+    "published": "2026-12-16T19:00:01Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.CO"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.28462",
+    "url": "https://arxiv.org/abs/2612.28462",
+    "title": "Supercooled tachyonic phase transition on the lattice",
+    "abstract": "Classically scale-invariant (CSI) Standard Model extensions generate periods of supercooling in the early Universe. In a large part of the model parameter space, the exit from supercooling is not driven by bubble percolation. Instead, the symmetry-breaking scalar field rolls through an unstable region of its effective potential, triggering a tachyonic phase transition that preheats the supercooled Universe. We simulate the non-linear stage of such a transition on the lattice, using a surrogate potential that is numerically tractable. We extrapolate our results to the CSI $U(1)_\\mathrm{B-L}$ model and extract the resulting stochastic gravitational wave background, whose amplitude is consistent with previous semi-analytic estimates. Most of the viable parameter space is within reach of future observatories. We provide spectral fit templates, allowing our results to be mapped to other CSI models.",
+    "authors": [
+     "Morten Will",
+     "Daniel Schmitt"
+    ],
+    "published": "2026-12-17T11:59:25Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.CO"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.28973",
+    "url": "https://arxiv.org/abs/2612.28973",
+    "title": "Mixed QCD and electroweak corrections to Higgs boson decay to massive bottom quarks",
+    "abstract": "We present a calculation of the mixed QCD and electroweak corrections to the Higgs boson decay into massive bottom quarks, including the previously neglected $H\\to b\\bar{b}Z$ contribution. The decay width is obtained from the Higgs self-energy using the optical theorem. After integration-by-parts reduction, the master integrals are evaluated through differential equations and a systematic expansion in the small bottom-quark mass. Numerical results are provided in both the on-shell and $\\overline{\\mathrm{MS}}$ mass schemes, together with the $α(0)$, $α(M_Z)$, and $G_μ$ electroweak input schemes. The $b\\bar{b}Z$ contribution amounts to about $0.5\\%$ of the total width and is therefore indispensable for sub-percent precision, while its mixed QCD--electroweak counterpart is numerically insignificant at present. Higher-order corrections substantially reduce the electroweak input scheme dependence.",
+    "authors": [
+     "Wen-Long Sang",
+     "Jian Wang",
+     "Yefan Wang"
+    ],
+    "published": "2026-12-17T15:49:22Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.29013",
+    "url": "https://arxiv.org/abs/2612.29013",
+    "title": "Photon transverse momentum and interference in exclusive $J/ψ$ and $φ$ photoproduction in ultra-peripheral collisions with the Sartre event generator",
+    "abstract": "In ultra-peripheral collisions (UPCs), exclusive vector meson photoproduction is one of the cleanest probes of the gluon density at small $x$ in protons and nuclei. A complete description must include the photon transverse momentum and, for identical beams, the interference between the amplitudes in which either beam radiates the photon. We present an implementation of exclusive $J/ψ$ and $φ$ photoproduction in UPCs in the Sartre event generator that includes these effects at the amplitude level for A+A, p+A and p+p collisions. The amplitude is evaluated in coordinate space, with the photon field and the dipole amplitude given by the species of the two beam particles. In Pb+Pb the interference lowers the coherent spectrum at the smallest $p_T^2$ by up to a factor of two, also at forward rapidity, and the photon transverse momentum smears out the diffractive minima. For $J/ψ$, we agree with ATLAS near midrapidity at 5.36 TeV (MZ set) and with CMS, ALICE and LHCb at larger rapidities, but lie 35-75% (15-50%) above ALICE at midrapidity at 2.76 (5.02) TeV. We reproduce the LHCb $p_T^2$ shape at 5.02 TeV, including the diffractive minimum. We also show how the nuclear radius, the ultra-peripheral condition, and the charm-quark mass affect the result for two dipole parametrisations. For Au+Au at 200 GeV we extrapolate the dipole amplitude beyond $x_P=0.01$. The coherent cross section with a forward neutron agrees with PHENIX, and stays within 1.5$σ$ with incoherent production added. We describe the STAR incoherent spectrum without normalisation, and the coherent shape except the depth of the first minimum. For proton targets, we describe the ALICE p+Pb data and, with the MZ set, the LHCb p+p data at 7 and 13 TeV to about 10%. Refitting only the strange-quark mass to HERA $φ$ photoproduction, we also describe the CMS coherent $φ$ data in Pb+Pb at 5.36 TeV very well.",
+    "authors": [
+     "Tobias Toll",
+     "Vaidehi Nattoja"
+    ],
+    "published": "2026-12-17T16:01:24Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.29088",
+    "url": "https://arxiv.org/abs/2612.29088",
+    "title": "Final-state rescattering mechanism of bottom-charmed baryon decays: $\\mathcal{B}_{bc}\\to\\mathcal{B}_{b}V$",
+    "abstract": "We present the first systematic study of final-state rescattering in nonleptonic bottom-charmed baryon decays into a singly bottomed baryon and a light vector meson, $\\mathcal B_{bc}\\to\\mathcal B_bV$, to identify channels for experimental searches. We combine factorized weak amplitudes with hadronic triangle rescattering, retaining both the dispersive and absorptive parts of the loop amplitudes. The rescattering amplitudes include meson exchange as well as spin-$1/2$ and spin-$3/2$ baryon exchange. A key feature of our framework is the separate treatment of the spin-$1/2$ antitriplet and sextet baryons, explicitly accounting for their different strong couplings to mesons. We predict branching fractions, helicity observables, and direct $CP$ asymmetries. Rescattering enhances the branching fractions of the color-suppressed decays $Ξ_{bc}^+\\toΣ_b^+\\bar K^{*0}$ and $Ξ_{bc}^0\\toΛ_b^0\\bar K^{*0}$ to $1.047\\%$ and $3.604\\times10^{-3}$, respectively. We recommend the resulting $Λ_b^0K^-π^+π^+$ and $Λ_b^0K^-π^+$ cascades through $\\bar K^{*0}\\to K^-π^+$ as complementary search modes at LHCb. The charged chain provides an additional $Σ_b^+$ resonance constraint, while the neutral chain has one fewer charged track. We compare reconstructed yields using daughter branching fractions and relative-efficiency estimates, and identify vector angular distributions that test the rescattering dynamics.",
+    "authors": [
+     "Cai-Ping Jia",
+     "Hui-Chao Liu",
+     "Xiao-Hui Hu",
+     "Run-Hui Li",
+     " Urukhai",
+     "Fu-Sheng Yu"
+    ],
+    "published": "2026-12-17T16:36:49Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2612.27868",
+    "url": "https://arxiv.org/abs/2612.27868",
+    "title": "Helicity amplitudes of $N(1680)$ and $N(1720)$ resonances in $pγ^*\\to N^*$ process",
+    "abstract": "We investigate the $pγ^* \\to N(1680)$ and $N(1720)$ electromagnetic transitions. The helicity amplitudes ($A_{1/2}$, $A_{3/2}$, $S_{1/2}$) are evaluated by explicitly incorporating both the constituent quark-core and meson-cloud contributions, where the chiral quark model is applied for the meson-quark interaction and the meson-loop diagram is regularized via the Pauli-Villars method. It is found that the meson-cloud contribution accounts for about half the total amplitudes at small $Q^2$ values. Fitting the model results to experimental electroproduction data reveals different spatial structures for the two resonances. For the $N(1680)$, the symmetric $L=2$ configuration appears dominant, whereas the $N(1720)$ exhibits a nearly equal mixture of symmetric and mixed-symmetric $L=2$ components. The mixed-symmetry component is essential for reproducing the $N(1720)$ low-$Q^2$ data. Our results underscore the critical roles of meson clouds and spatial configurations in understanding baryon structures.",
+    "authors": [
+     "Attaphon Kaewsnod",
+     "Kai Xu",
+     "Zheng Zhao",
+     "Warintorn Sreethawong",
+     "Ayut Limphirat",
+     "Khanchai Khosonthongkee",
+     "Yupeng Yan"
+    ],
+    "published": "2026-12-17T04:07:20Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "nucl-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.28104",
+    "url": "https://arxiv.org/abs/2612.28104",
+    "title": "Near-threshold molecular pentaquark candidates in the $Ξ_b^{(\\prime,*)}\\bar{B}^{(*)}$ and $Ξ_b^{(\\prime,*)}B^{(*)}$ systems",
+    "abstract": "We investigate near-threshold molecular pentaquark candidates in the hidden-bottom strange $Ξ_b^{(*,\\prime)}B^{(*)}$ and double-bottom strange $Ξ_b^{(*,\\prime)}\\bar{B}^{(*)}$ systems using the one-boson-exchange model. We combine the Gaussian expansion and complex scaling methods to solve the coupled-channel Schrödinger equation with $S$--$D$ wave mixing for $J^P=1/2^-$ and $3/2^-$. Separate single-channel $S$-wave calculations are performed for $J^P=5/2^-$. For cutoffs $Λ$ from 800 to 1100 MeV, the hidden-bottom sector yields one bound-state branch and two resonance branches in the $I(J^P)=0(1/2^-)$ channel, and one bound-state branch and one resonance branch in the $0(3/2^-)$ channel. Two narrow resonance branches are found in the $1(3/2^-)$ channel, whereas no candidate pole is obtained in the $1(1/2^-)$ channel. In the double-bottom sector, bound-state branches occur in the $I(J^P)=0(1/2^-)$, $1(1/2^-)$, and $1(3/2^-)$ channels, while two resonance branches are obtained in each of the $0(3/2^-)$ and $1(3/2^-)$ channels. Both systems support isoscalar $J^P=5/2^-$ bound states within the $S$-wave approximation, and an additional isovector bound state is found in the double-bottom system. Throughout, bound-state assignments refer to the lowest threshold retained for the specified quantum numbers. We identify resonances as isolated complex eigenvalues that remain separated from the rotated continua and approximately stationary as the complex scaling angle varies. We assess a molecular interpretation from the pole's proximity to threshold, cutoff dependence, width, spatial extent, and channel composition. Spatially extended shallow bound states are favored as loosely bound molecular candidates, while compact solutions and states requiring larger cutoffs warrant greater caution. These model-dependent predictions provide targets for experimental searches in both sectors.",
+    "authors": [
+     "Guang-Hui Luo",
+     "Xin-Hui Zhang",
+     "Jingya Zhu"
+    ],
+    "published": "2026-12-17T07:38:06Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.28732",
+    "url": "https://arxiv.org/abs/2612.28732",
+    "title": "Probing full-shape cosmological collider signals with dark-ages 21 cm fluctuations",
+    "abstract": "We study cosmological-collider signals in Dark-Ages 21 cm observations using the full momentum dependence of scalar exchange bispectra. We consider single-, double-, and triple-exchange topologies and compare their full shapes with the conventional squeezed-limit clock template. We find that the full exchange bispectra can have only modest overlap with the clock template over the complete triangle domain, despite their close resemblance in sufficiently squeezed configurations. Assuming a cosmic-variance-limited survey, we perform a Fisher matrix analysis to forecast constraints on the exchange amplitude and mass parameter. As a result, the efficiency of particle-mass spectroscopy varies strongly and nonmonotonically with both the exchanged mass and the exchange topology. We further examine the impact of marginalizing over local, equilateral, and orthogonal templates, and extend the analysis to nonperturbative quadratic mixing, which can substantially alter the mass information carried by the full bispectrum. We also examine the robustness of our forecasts against uncertainties in the secondary bispectrum and changes in the maximum interferometer baseline. These results demonstrate that signal detectability and particle-mass spectroscopy are distinct aspects of cosmological-collider searches and motivate to use the full bispectrum shapes in 21 cm forecasts.",
+    "authors": [
+     "Shuntaro Aoki",
+     "Tomo Takahashi"
+    ],
+    "published": "2026-12-17T14:08:23Z",
+    "primary": "astro-ph.CO",
+    "cats": [
+     "astro-ph.CO",
+     "hep-ph",
+     "hep-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.29257",
+    "url": "https://arxiv.org/abs/2612.29257",
+    "title": "Superradiance from Scattering Amplitudes",
+    "abstract": "We present a quantum-field-theoretic description of charged and rotational superradiance using on-shell scattering amplitudes. We focus on dissipative massive-massless scattering and work in an effective theory valid at wavelengths much larger than the size of the compact object, encoding its internal-mode transitions through mass-changing amplitudes and spectral functions. We show how electrostatic and rotational energy shifts enter these transitions and determine the competition between absorption and stimulated emission. We first study a simple model of a massless charged scalar partial wave that scatters off a massive particle and match the leading net absorption cross section to the Reissner-Nordström black hole, demonstrating the main features of our approach. We then develop the corresponding description of rotational superradiance for electromagnetic and gravitational waves in general relativity, matching the net graviton absorption probability to the Kerr black hole. Furthermore, we compute the associated leading-order energy, charge and angular-momentum transfer within the Kosower-Maybee-O'Connell framework and check consistency with the black-hole area law. Our framework separates the kinematics responsible for superradiance from the internal response of the target, allowing its application to other dissipative systems that allow for a point-particle description within our approximations.",
+    "authors": [
+     "Rafael Aoude",
+     "Panagiotis Marinellis",
+     "Alexander Ochirov"
+    ],
+    "published": "2026-12-17T17:54:16Z",
+    "primary": "hep-th",
+    "cats": [
+     "hep-th",
+     "gr-qc",
+     "hep-ph"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.29279",
+    "url": "https://arxiv.org/abs/2612.29279",
+    "title": "From chiral quark effective theory to color superconductivity: Matching onto the quark-meson-diquark model",
+    "abstract": "The Nambu-Jona-Lasinio (NJL) model is widely used as a low-energy effective model of QCD at finite temperature and density. The model is non-renormalizable in the sense that loop corrections generate ultraviolet divergences that cannot be removed by a redefinition of the parameters of the Lagrangian. The divergences are typically regulated by a hard cutoff, which gives rise to cutoff artefacts, for example at finite baryon density in color-superconducting phases of QCD. It is advantageous to consider the NJL Lagrangian as the first term in a systematic expansion of a low-energy chiral quark effective theory (NJL-EFT). This purely fermionic theory is valid between the hadronization scale $Λ_{ had}$ and the UV cutoff scale $Λ_{ UV}$, above which dynamical gluons and quarks propagate as active degrees of freedom. At the scale Lambda_had quark-antiquark and quark-quark correlations become resonant and must be bosonized into emergent mesonic and diquark degrees of freedom. Below this scale, the system can be described by the renormalizable quark-meson-diquark model. By matching the two theories at the hadronization scale, we can express the current quark mass, the four-quark and eight-quark couplings in terms of the pion and sigma mass, the pion decay constant, and the constituent quark mass. There is a one-to-one mapping between the diquark mass and diquark couplings in the QMD model and the four-diquark and eight-diquark couplings in NJL-EFT- Hadronization solves the cutoff artefact of the NJL model by generating kinetic terms for the diquarks in the QMD model that contains the relevant chemical potential. The UV divergence is subsequently removed by renormalization of the diquark field in the QMD thermodynamic potential.",
+    "authors": [
+     "Jens O. Andersen"
+    ],
+    "published": "2026-12-17T18:02:20Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "nucl-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.29281",
+    "url": "https://arxiv.org/abs/2612.29281",
+    "title": "A half-integer power of the fine-structure constant resolves the helium ionization-energy anomaly",
+    "abstract": "Helium spectroscopy provides a precision test of quantum electrodynamics (QED) in the simplest atom with electron correlation. The measured ionization energy of the $2\\,^3S_1$ state in $^4$He and $^3$He exceeds the theory by nine standard deviations. This gap has prompted proposals of new forces between electrons and of dedicated searches. Here we derive a contribution of order $mα^{15/2}$ from two-photon exchange between the electrons, where $m$ is the electron mass and $α$ the fine-structure constant. We test its scaling against a calculation to all orders in $Zα$ at first order in $1/Z$. In $^4$He this term and a logarithmic correction from the same region raise the $2\\,^3S_1$ ionization energy by $0.283$~MHz. Including our estimate of higher orders brings the shift to $0.45(5)$~MHz, close to the observed discrepancy of $0.477(53)$~MHz.",
+    "authors": [
+     "Andrzej Czarnecki",
+     "Mariusz Puchalski"
+    ],
+    "published": "2026-12-17T18:03:51Z",
+    "primary": "physics.atom-ph",
+    "cats": [
+     "physics.atom-ph",
+     "hep-ph"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2612.27739",
+    "url": "https://arxiv.org/abs/2612.27739",
+    "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+    "abstract": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers' titles and abstracts associates 53.5% of theories with at most one problem and 90.0% with at most one mechanism. The common entry format makes the atlas easy to extend with further calculations; as examples, we derive perturbative anomaly equations and count renormalizable operators. Individual theories beyond the Standard Model (BSM) usually play a secondary role in particle physics, in part because we can write down far more of them than we have time to study in detail. With AI, it may become possible to systematically work out what each one predicts and compare whole families of theories with experiment. The prospect that AI could make charting the space of theories at scale both feasible and important motivates our atlas. We outline how the atlas could support AI-assisted BSM phenomenology, reinforcement learning in BSM theory space, simulation-based inference of forces and matter, and a benchmark for AI models.",
+    "authors": [
+     "Davi Bastos Costa",
+     "James Evans",
+     "Chenhao Tan"
+    ],
+    "published": "2026-12-17T01:36:40Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.28185",
+    "url": "https://arxiv.org/abs/2612.28185",
+    "title": "Semi-Supervised Learning for Photon-Proton Discrimination at LHAASO-KM2A",
+    "abstract": "Suppressing the overwhelming cosmic-ray background is essential for ground-based high-energy gamma-ray astronomy. We present a semi-supervised photon-proton discrimination framework for the Kilometer Square Array (KM2A) of LHAASO that couples a physics-informed dual-stream graph neural network with Momentum Contrast (MoCo) self-supervised pretraining. Built on ParticleNet, the encoder processes hit-level spatial, charge, and timing measurements from electromagnetic particle detectors (EDs) and muon detectors (MDs) in dedicated branches before fusing cross-detector features in a shared dynamic graph. After contrastive pretraining on approximately $14.9\\times 10^6$ unlabeled simulated air showers, the network is fine-tuned end-to-end on labeled photon and proton events. Across a systematic label-scaling benchmark against the identical architecture trained from scratch, pretraining substantially improves discrimination when labeled data are scarce, reducing the labeled sample required to reach a given performance by roughly an order of magnitude in the low-label regime while converging to the fully supervised baseline once labels are abundant ($\\gtrsim 10^4$ events per class). At the full training scale of $10^6$ events per class, the classifier achieves an ROC area under the curve of $0.984$ and a global quality factor of $Q = 11.10$ on an independent test sample, consistently outperforming the traditional muon-to-electromagnetic response ratio across energy and zenith angle, improving $Q$ by $44\\%$ at 63.1-100 TeV and by $105\\%$ at $45^\\circ$-$50^\\circ$. Representation analysis further shows that, even without class labels, pretraining learns key shower properties (shower size, muon content, hit timing, and lateral structure) that directly support photon-proton discrimination.",
+    "authors": [
+     "Chao Yang",
+     "Yongfeng Zhu",
+     "Manlin Chang",
+     "Hongkui Lv",
+     "Xiaopeng Zhang",
+     "Yunxiang Bai",
+     "Songzhan Chen",
+     "Manqi Ruan"
+    ],
+    "published": "2026-12-17T08:38:48Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.27372",
+    "url": "https://arxiv.org/abs/2612.27372",
+    "title": "Positive Smeared Matrix Elements at Next-to-Leading Order",
+    "abstract": "Negative and high variance weights pose a challenge for the efficient simulation of particle collider events at higher orders in perturbation theory. Several methods for reducing or even eliminating negative event weights have been proposed, including resampling techniques that involve summing or ``smearing over'' nearby events on phase space to ensure positivity. We introduce an event smearing algorithm, based on the recently-introduced Spectral Energy Mover's Distance metric, that exploits the universality of soft and collinear divergences in quantum chromodynamics, explicitly calculating all necessary components for a next-to-leading order event generator. Our method differs from past proposals which have typically used machine learning algorithms to perform the resampling of the data ensemble, but without directly enforced physics constraints, and our approach can be viewed as the theoretical limit of cell resampling techniques. We are able to show that, while the effect of this smearing does introduce small bias in the now-positive event weights, this bias is suppressed by powers of the smearing radius and expected to be comparable to or smaller than the NNLO correction. We demonstrate this procedure in two- and three-jet events in $e^+e^-$ collisions, and provide first results for its extension to the smearing of events at next-to-next-to-leading order.",
+    "authors": [
+     "Rikab Gambhir",
+     "Andrew J. Larkoski"
+    ],
+    "published": "2026-12-16T19:00:04Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-th"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.27377",
+    "url": "https://arxiv.org/abs/2612.27377",
+    "title": "Landau theory of regularized neural networks: critical exponents and initialization",
+    "abstract": "The weights of a trained neural network can go from non-zero values to zero as the strength of the regularization is varied beyond a critical threshold. This phase transition can be classified using Landau theory, with the order of the phase transition depending on the degree of the regularizer relative to the network depth. Continuous phase transitions occur when the degree of the regularizer equals depth, and related scaling exponents can be derived using mean-field theory and confirmed experimentally. This mean-field theory provides a novel approach to weight initialization, in some cases leading to faster and more effective training.",
+    "authors": [
+     "Joydeep Chakravarty",
+     "Diksha Jain",
+     "Ioanna Kourkoulou",
+     "Alexander Maloney"
+    ],
+    "published": "2026-12-16T19:00:05Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cond-mat.dis-nn",
+     "hep-th"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.27468",
+    "url": "https://arxiv.org/abs/2612.27468",
+    "title": "Following the Tracks: A Priority Sample of Via Machinae Stellar Stream Candidates",
+    "abstract": "We build upon the results of the Via Machinae stream-finding algorithm, which uses the ANODE neural density estimator method for resonant anomaly detection to search for stellar streams in Gaia data, by employing new tests to identify the stream candidates most likely to represent real stellar streams. For each candidate, we measure the consistency of its significance score across multiple retrainings of ANODE and use a novel orbit-fitting algorithm to test whether it aligns with an orbit integrated in a model of the Milky Way gravitational potential. We present a longlist of candidates that satisfy our robustness requirements, and identify a primary shortlist whose orbit-fitting results make them especially promising targets for follow-up observations.",
+    "authors": [
+     "Rafael W. Porto",
+     "David Shih",
+     "Matthew R. Buckley",
+     "Anna Hallin"
+    ],
+    "published": "2026-12-16T19:52:36Z",
+    "primary": "astro-ph.GA",
+    "cats": [
+     "astro-ph.GA",
+     "hep-ph"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2612.27896",
+    "url": "https://arxiv.org/abs/2612.27896",
+    "title": "NOMUS-preview, A Neural Operator Model for Universal Simulation",
+    "abstract": "Building a universal physical foundation model across fluid dynamics, solid mechanics, materials science, wave propagation, granular flow, and plasma physics remains difficult: physical inputs span heterogeneous spatial representations, dynamics couple multiscale interactions, and strict accuracy constraints compete with throughput. We present NOMUS-preview, a universal physical computation framework that combines a neural physics core with a multi-path numerical collaboration engine. The neural core has approximately 3B parameters with a hidden dimension of 2,048 across 24 hybrid layers. Six heterogeneous encoders map distinct input modalities into a unified physical latent space while preserving geometry and topology; four parallel branches (multiscale neural operators, spatial attention, selective temporal state space models, and physics coupling) advance the latent dynamics, followed by multiscale decoders, physics consistency modules, and residual and uncertainty heads. A two-stage physics-aware router schedules four computation paths, namely parameterized response reuse, direct neural inference, residual-driven local numerical refinement, and standalone numerical solving, supported by adaptive time integration and a multi-stream mixed-precision GPU runtime for full FP64 host delivery. We evaluate NOMUS-preview on a single consumer GPU across 11 benchmark families and 98 measured operating points. Under tight error control or improved accuracy relative to official baselines, NOMUS-preview achieves multi-fold to order-of-magnitude end-to-end speedups for forward simulation, sub-micrometer error convergence with complete decision agreement in inverse design, and matched DFT accuracy against strict independent references. Same-device measurements and cross-device references are reported under strictly separated protocols.",
+    "authors": [
+     "E. W.",
+     "Yi Tan",
+     "Mingzhi Ye",
+     "Yanhui Chen",
+     "Elsie Dai",
+     "Tongxu Lin",
+     "Shaobin Ling",
+     "Zhaorong Dai",
+     "Weijian Liu",
+     "Langqi Zhao",
+     "Wenyuan Li"
+    ],
+    "published": "2026-12-17T04:44:35Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27694",
+    "url": "https://arxiv.org/abs/2612.27694",
+    "title": "Stem Fission: Source Separation Using Pre-learned Embeddings",
+    "abstract": "Music source separation is conventionally formulated as a purely supervised learning problem, where models train on mixtures paired with ground-truth isolated stems. However, high-quality multitrack recordings with separated stems are scarce compared to the vast corpora of mixed audio available for self-supervised representation learning. We introduce Stem Fission, a music source separation architecture that conditions a separator on features extracted from a self-supervised music foundation model, PupuM2D, pre-trained on millions of songs without access to isolated stems. Stem Fission bridges the gap between stem-labeled datasets and large-scale unlabeled music. We conduct systematic, single-variable ablation studies across conditioning backbones, encoder scale, spectral front ends, band counts, transformer geometry, temporal context, and more, isolating the design choices that govern separation performance. On the standard MUSDB18-HQ four-stem benchmark, our model achieves a 14.97 dB average cSDR (15.30 vocals, 16.84 drums, 15.68 bass, 12.05 other; 14.48 dB even under the strictest joint museval protocol), establishing a new state of the art across every stem that substantially exceeds all prior published academic baselines and commercial products.",
+    "authors": [
+     "Reuben Dunn",
+     "Labinot Polisi",
+     "Zhentian Qian",
+     "Jiahui Cheng",
+     "Gene-Ping Yang"
+    ],
+    "published": "2026-12-17T00:42:47Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.SD"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27840",
+    "url": "https://arxiv.org/abs/2612.27840",
+    "title": "Bridging Temporal Priors and Spatial Dependencies for Urban Computing: Graph Adaptation of Time-Series Foundation Models",
+    "abstract": "In urban computing, recent spatio-temporal foundation models (STFMs) have demonstrated strong transferability and forecasting capabilities in both zero-shot and few-shot settings. However, these models typically require large-scale spatio-temporal pre-training and substantial computational resources. Moreover, spatial dependencies are often highly domain-specific, making it difficult for a pre-trained spatio-temporal backbone to generalize across heterogeneous spatial structures. To address these limitations, we propose Graft, a framework that integrates lightweight graph adaptation into frozen time-series foundation models (TSFMs), extending them to downstream spatio-temporal forecasting without modifying the foundation backbone. Specifically, Graft extracts latent forecast tokens from the frozen TSFM while constructing temporally aligned relational graph tokens from historical observations, node attributes, and target-domain graph structures. The graph tokens are projected into the forecast-token space and adaptively integrated with the forecast tokens through gated temporal-graph fusion. We further develop a causal-mediated graph adapter (CMGA) that models hierarchical graph dependencies and dynamically injects graph-structured corrections into the temporal representations. Experiments on seven spatio-temporal forecasting benchmarks show that Graft achieves competitive few-shot forecasting performance, while substantially reducing GPU memory consumption compared with full TSFM fine-tuning. Additional experiments on multivariate time-series anomaly detection further demonstrate the applicability of the proposed graph adaptation design to inter-variable dependency graphs.",
+    "authors": [
+     "Jinghong Xu",
+     "Shengdong Du",
+     "Xiuwen Yi",
+     "Jie Hu",
+     "Yan Yang",
+     "Junbo Zhang",
+     "Tianrui Li",
+     "Yu Zheng"
+    ],
+    "published": "2026-12-17T03:43:03Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27854",
+    "url": "https://arxiv.org/abs/2612.27854",
+    "title": "Decoupled Conservation Flow Matching for Ambiguous Inverse Problems on Physical Networks",
+    "abstract": "Inferring component faults and unobserved flows in physical networks from sparse pressure sensors is severely ill-posed: distinct anomalies yield indistinguishable pressures yet sharply different flows. Existing physics-constrained flow matching enforces conservation under known operating conditions, leaving open a central question: when sparse faults and unknown diagnostic sinks (leaks) must be inferred jointly with conserved flows under $Au + B\\ell = 0$, how can flow matching enforce exact conservation without distorting the posterior? We introduce Decoupled Conservation Flow (DeConFlow), a permutation-equivariant flow-matching model evolving in scale-weighted, leak-decoupled coordinates $u = Pw + L\\ell$. Deriving the exact block decomposition of coupled projection onto $\\ker([A,B])$, we prove it anisotropically compresses sink prior covariance to $K_\\ell = (I_k + L^\\top L)^{-1} \\preceq I_k$ and injects pipe errors via $K_\\ell L^\\top$; evolving directly in $(w,\\ell)$ removes both distortions. We further show that coordinate-wise active/inactive weighting breaks fixed-$k$ realizability under ambiguity and triggers cross-block cancellation masking miscalibration. Across 21 real networks (an aircraft fuel manifold and 20 public hydraulic grids), our theory predicts empirical coupled compression ($ρ= 0.81\\text{--}0.95$). Under a shared encoder, DeConFlow lowers zero-shot leak RMSE by $24.5\\%$ over coupled flow matching, preserves multimodal pump posteriors and misspecification coverage, and runs $6\\text{--}60\\times$ faster than diffusion and online solvers.",
+    "authors": [
+     "Yunxiao Liang"
+    ],
+    "published": "2026-12-17T03:53:37Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.28500",
+    "url": "https://arxiv.org/abs/2612.28500",
+    "title": "Label-Efficient Driver Behavior Assessment through Self-Supervised Multiscale Learning from Smartphone Inertial Signals",
+    "abstract": "Expert assessment of driving behavior requires contextual review, whereas smartphone inertial signals can be collected without trip-level ratings. We propose a two-stage framework for learning from this imbalance. A Transformer first predicts multiscale wavelet coefficients of masked accelerometer and gyroscope segments. We then discard the decoder and adapt the encoder to expert-rated trips. We compare frozen features and full fine-tuning across five annotation budgets. On a synthetic amplitude estimation task with ten training labels, wavelet pretraining yielded a mean absolute error of 25.99, compared with 26.10 for supervised training from scratch and 25.58 for raw reconstruction under matched update counts. The direction of the advantage over training from scratch varied across budgets and seeds. We specify a driver-disjoint evaluation to test whether pretraining reduces the number of human ratings needed for driving assessment.",
+    "authors": [
+     "Mohammad Mahdi Bejani"
+    ],
+    "published": "2026-12-16T17:00:08Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27425",
+    "url": "https://arxiv.org/abs/2612.27425",
+    "title": "Learning a Distribution Can Be Exponentially Easier Than Learning Its Score",
+    "abstract": "Diffusion models learn a distribution through scores. We compare the samples needed to learn a law $p$ on $\\mathbb{R}^d$ and its score $\\nabla \\log p$, the gradient of the log-density of the data law itself. For laws whose log-density has bounded curvature and whose posterior given a Gaussian-noised sample has bounded covariance, and for every large degree $m$, the score to total squared error $d/m$, the law to squared total variation (TV) $d/m^2$ below a small constant, and, for $m \\leq d$, the law to squared Wasserstein error $d/m^3$ each cost $\\binom{d+m}{m}^{Θ(1)}$ samples. The score of a law in the class with squared error $δ^2$ certifies a KL error $O(δ^2)$; at this matched accuracy and constant $δ$, the score costs $e^{Θ(d)}$ samples, the law in TV $d^{Θ(\\sqrt{d})}$. Nearly Gaussian, strongly log-concave laws attain the lower bounds. The exponential cost lies at small noise: the integrated score error that controls a diffusion sampler costs $d^{Θ(\\sqrt{d})}$ samples, as much as the law.",
+    "authors": [
+     "Kundan Baliga"
+    ],
+    "published": "2026-12-16T19:12:06Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27505",
+    "url": "https://arxiv.org/abs/2612.27505",
+    "title": "Training-Free Label Ranking with Tabular Foundation Models",
+    "abstract": "Label ranking predicts, for each instance, a ranking of a fixed set of labels. Its methods have been refined for more than fifteen years on a standard benchmark, from pairwise decomposition and instance-based learning to forests, boosting and ensembles of distance-based trees. We show that a tabular foundation model, TabPFN, used without any training or tuning as the base learner of the two classic reductions, pairwise comparison and label-wise regression, ranks ahead of these methods. Compared with the published results under their own protocol, it achieves the best average rank in all four Friedman tests of our study, with complete training rankings and with 30% and 60% of the training labels removed, and it is significantly better than every method reported on all 21 datasets of the benchmark. In the same reduction, its advantage over gradient boosting grows as supervision becomes sparser, from 0.026 in Kendall's tau with complete rankings to 0.048 with 60% of the labels removed, and with a tenth of the training rows its lead is about twice as large as with all of them. The advantage holds against gradient boosting tuned on the training rows, and a second foundation model, TabICLv2, performs on par with TabPFN. TabPFN's pairwise probabilities have the lowest Brier score, and additions specific to label ranking, such as pooling all comparisons in one model, completing incomplete rankings or fine-tuning on the task, add little to its in-context learning. We release the code and a table of published results checked against the original papers.",
+    "authors": [
+     "Goran Oreški"
+    ],
+    "published": "2026-12-16T20:32:38Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27545",
+    "url": "https://arxiv.org/abs/2612.27545",
+    "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+    "abstract": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals). We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational and experimental data, and individual counterfactuals in a single pretrained network. The architecture combines sparse row attention with induced column attention to process wide and tall tables, an important real-world consideration.",
+    "authors": [
+     "Max Pagels"
+    ],
+    "published": "2026-12-16T21:20:47Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27657",
+    "url": "https://arxiv.org/abs/2612.27657",
+    "title": "Phase-MoE: A Co-Design to Bound the Expert Explosion in Block Diffusion Language Models",
+    "abstract": "Block diffusion language models (BDLMs) generate blocks autoregressively and use bidirectional attention to denoise the tokens within each block in parallel. A standard way to increase model capacity is to use a mixture of experts (MoE). During block decoding, the router selects experts separately for each token. Although each token uses only a few experts, the tokens in a block can collectively activate most of the expert pool. This phenomenon is known as Expert Explosion. Loading the weights of these experts from high-bandwidth memory (HBM) into on-chip SRAM can make decoding memory-bound. Under continuous batching, requests also differ in content and denoising phase, which further limits the reuse of expert weights across requests. We show that, even when each request uses few experts, requests decoded together can activate nearly all the routed experts in a layer. In this work, we coordinate expert routing and request scheduling using a block's denoising phase, defined by its number of masked tokens. During training, Phase-Constrained MoE restricts the experts available to the router by denoising phase, while keeping routing unrestricted during compute-bound prefill. At inference, the Phase Scheduler groups requests at nearby denoising phases, allowing tokens from different requests to reuse the same expert weights. Under continuous batching, our recommended Phase-MoE (Top-128) preserves generative quality while reducing distinct expert activations by 44.9%, cutting MoE kernel latency by 31.8%, and increasing end-to-end throughput by 7.3% over unconstrained FCFS serving (12.8% over matched-checkpoint FCFS); tightening the pool to Top-96 extends these gains to 56.2%, 38.5%, and 8.3% (13.3% over matched FCFS), respectively.",
+    "authors": [
+     "Van-Hoan Trinh",
+     "Vincent Pauline",
+     "Stefan Bauer"
+    ],
+    "published": "2026-12-16T23:47:58Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27738",
+    "url": "https://arxiv.org/abs/2612.27738",
+    "title": "SOLAR: Neural Operator Training with Solver Online Labeling and Replay",
+    "abstract": "We propose a novel training paradigm for neural operators where the learning targets are provided by a classical PDE solver applied on the neural operator outputs themselves. Training with solver online labeling (SOL) changes the traditional logic of applying the classical solver offline, storing its rollouts, and then training the neural operator on those. The methodology can be applied in principle to any neural operator and classical solver. By training the neural network on outputs of the solver on the network outputs, the neural operator becomes a fast surrogate of the classical solver during inference-time rollouts. Inspired by imitation learning with replay, SOLAR (Solver Online Labeling And Replay) achieves higher training efficiency by storing a limited number of previous pairs of inputs and outputs and not querying the solver at every step. A theoretical analysis shows that the rollout error of an autoregressive neural operator is bounded by its solver residual on its own states and that a SOLAR-trained neural operator that fits the archive drives the residual to the approximation error of the network class. On seven one-dimensional PDE benchmarks, SOLAR-FNO (Fourier Neural Operator with SOLAR training) is more accurate than SOL-FNO without replay on 12 of 14 equation-grid pairs while using one quarter of the solver evaluations, reproduces the Cahn-Hilliard solver to 0.2% where SOL-FNO and a conventionally trained FNO stay at the error of the identity map, and, without any offline dataset, is as accurate as a conventionally trained FNO on half of the pairs where the latter learns; on two-dimensional Navier-Stokes it reaches a lower error than the conventionally trained FNO in less training time.",
+    "authors": [
+     "Átila Ambrósio Luna",
+     "Ulisses Braga-Neto",
+     "Maziar Raissi",
+     "Eduardo Gildin"
+    ],
+    "published": "2026-12-17T01:32:26Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27764",
+    "url": "https://arxiv.org/abs/2612.27764",
+    "title": "Causal Health Agent: From Wearable Sensor Anomalies to Evidence-Grounded Explanations",
+    "abstract": "Smartwatches provide continuous longitudinal measurements of physiological and behavioral health, creating new opportunities for personalized health monitoring. However, translating an individual's anomalous wearable patterns into interpretable explanations of what may have contributed to those changes, and determining whether such relationships are supported by medical evidence, remains underexplored. To address this challenge, we present Causal Health Agent, a personalized framework that connects smartwatch anomalies with lag-aware temporal causal structure, ranks candidate upstream explanations, verifies the resulting pathways against medical evidence, and generates evidence-grounded health narratives. We evaluate the framework on longitudinal smartwatch data by assessing the performance of its individual components, comparing approaches for retrieving medical evidence, and evaluating the generated health narratives through automated assessment and physician evaluation.",
+    "authors": [
+     "Farnaz Sadat Mirnezami",
+     "Heidar Davoudi",
+     "Ali Neshati"
+    ],
+    "published": "2026-12-17T02:17:09Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.HC",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27891",
+    "url": "https://arxiv.org/abs/2612.27891",
+    "title": "Learning symbolic Koopman representations to discover governing equations from sparse observations",
+    "abstract": "Sparse measurements record states at separated times, whereas governing equations specify instantaneous rates of change. Recovering these rates can introduce spurious terms or biased coefficients, compromising mechanistic interpretation and prediction. Here we introduce SEEK (Symbolic Equation Extraction via Koopman operators), which constructs rich symbolic representations of sampled evolution and extracts sparse equations from their estimated Koopman generators. Auxiliary functions may represent evolution without entering the recovered equation, whose agreement with observed increments guides representation selection and expansion alongside propagation accuracy and complexity, and then integral and trajectory fitting refine retained equations. SEEK achieves lower median vector-field errors than baselines on canonical systems and the diverse MDBench, where it also leads in complete-system recoveries. Experimental recordings support accurate prediction and physical-quantity estimation. Coupled power systems and a 50-dimensional hematopoietic surrogate extend to higher-dimensional dynamics. These results establish equation-informed representation search as a practical route to interpretable continuous-time modeling from sparse measurements.",
+    "authors": [
+     "Zhexuan Zeng",
+     "Dongming Xie",
+     "Ruoying Yan",
+     "Kaiqi Fang",
+     "Yiming Meng",
+     "Ruijuan Chen",
+     "Pengyuan Ran",
+     "Jiahao Shi",
+     "Xiaoxiao Lu",
+     "Jun Liu",
+     "Han Ding",
+     "Ye Yuan"
+    ],
+    "published": "2026-12-17T04:39:00Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "eess.SY"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27907",
+    "url": "https://arxiv.org/abs/2612.27907",
+    "title": "Don't Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs",
+    "abstract": "In learning stochastic partial differential equations (SPDEs), the Fourier neural operator (FNO) usually underperforms SPDE-specific models such as the neural operator with regularity structure (NORS). We find that the weak performance of FNO stems mainly from previous studies supplying the entire Brownian trajectory at every space-time point, which creates an information bottleneck in the lifting layer. We prove that this bottleneck imposes a strictly positive lower bound on the error of FNO. To avoid this information loss, we propose FNO with causal features (FNO-CF), which takes the instantaneous Brownian increment as input. FNO-CF requires no prior knowledge of the SPDE while improving on FNO by up to an order of magnitude and even surpassing NORS on the singular dynamical $\\boldsymbolΦ^4_2$ model. Although FNO-CF already challenges NORS, we show that the weak performance of NORS across noise resolutions also arises because previous studies renormalise only the solution data and fail to renormalise the input model feature vectors (MFVs). NORS is thus forced to predict a convergent solution from a divergent input. We develop \\texttt{BPHZ-Renorm}, the first package for BPHZ renormalisation of MFVs, which reduces the error of NORS by up to another order of magnitude. Our results show that FNO is already a strong baseline for many SPDE benchmarks and that theoretically informed adjustments to existing SPDE-specific models unlock substantial further performance. Our code and \\texttt{BPHZ-Renorm} can be found at https://github.com/EEthanShi/FNO-is-already-clean",
+    "authors": [
+     "Dai Shi",
+     "Luke Thompson",
+     "Zhiyong Wang",
+     "Junbin Gao",
+     "José Miguel Hernández-Lobato"
+    ],
+    "published": "2026-12-17T04:57:36Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.27960",
+    "url": "https://arxiv.org/abs/2612.27960",
+    "title": "Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting",
+    "abstract": "Source-free domain adaptation (SFDA) adapts a pre-trained source model to an unlabeled target domain without access to source data. However, existing SFDA studies have predominantly focused on classification tasks, leaving time series forecasting (TSF), a fundamentally different problem with continuous outputs and complex temporal dependencies, largely unexplored. In this work, we identify unique characteristics and key challenges of SFDA in TSF: 1) forecasting labels correspond to future temporal segments of the same underlying signal, enabling us to split target input and construct a self-supervised learning task, thereby training an accurate short-term forecasting model to provide high-quality pseudo-labels; 2) however, such supervision remains inherently local rather than global for long-horizon source model adaptation. To fill this gap, we propose the notion of Spectral Energy Allocation (SEA) pattern, defined over a short-long signal pair. The SEA pattern provides a structured correspondence that bridges signals across different temporal horizons, enabling reliable short-horizon pseudo-labels to guide long-horizon adaptation. Extensive experiments demonstrate that our method substantially outperforms baselines across different forecasting backbones.",
+    "authors": [
+     "Zhimin Mei",
+     "Gezheng Xu",
+     "Mohammad Hossein Moslemi",
+     "Ruiyi Fang",
+     "Nima Hosseini Dashtbayaz",
+     "Ziyan Wang",
+     "Jincheng Zhou",
+     "Haolin Jiang",
+     "Song Tang",
+     "Charles Ling",
+     "Boyu Wang"
+    ],
+    "published": "2026-12-17T05:43:51Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "cs.CL"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.28041",
+    "url": "https://arxiv.org/abs/2612.28041",
+    "title": "Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization",
+    "abstract": "High-dimensional scientific design is central to materials discovery and formulation optimization, but often permits only tens to hundreds of expensive evaluations, making it difficult to localize promising regions from sparse initial observations. Large language models (LLMs) can provide useful semantic guidance at this stage, but such guidance may be incomplete or misleading. We introduce Bucket-TRBO, a semantic-prior-guided restart framework that preserves support over the full search space while using LLMs to propose candidate regions rather than predict objective values or make direct optimization decisions. It combines LLM-guided bucket proposals, verified objective observations, and global exploration to adaptively select restart locations. LLM guidance is limited to selecting regions to explore at initialization and restart, while surrogate modeling, acquisition optimization, and trust-region adaptation remain grounded in objective observations. We show that global exploration guarantees a lower bound on hitting probability despite misleading guidance, while score-based reweighting can improve it under score-utility alignment. Experiments on five high-dimensional scientific composition-design benchmarks show that Bucket-TRBO improves both early-stage optimization efficiency and the final solution quality over the evaluated baselines. These results demonstrate that using LLM knowledge to guide regional exploration at initialization and restarts can improve the efficiency of high-dimensional Bayesian optimization.",
+    "authors": [
+     "Yuxin Li",
+     "Xinzhe Yuan",
+     "Jianshu Zhang",
+     "Nanyang Ye",
+     "Tianhang Zhou",
+     "Qinying Gu"
+    ],
+    "published": "2026-12-17T06:52:13Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.OC"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2612.28043",
+    "url": "https://arxiv.org/abs/2612.28043",
+    "title": "PROPEL: Global Evolutionary Latents for Autoregressive Protein Language Models",
+    "abstract": "Autoregressive protein language models capture rich sequence regularities, but represent protein family information implicitly through shared model parameters and token-level hidden states. We introduce PROPEL (Protein Retargeting by Optimized Posterior over Evolutionary Latents), an autoregressive protein language model with a compact global representation of evolutionary context that complements local autoregressive modeling. A target-specific latent state is shared across the sequence and injected into every decoder layer through cross-attention, separating persistent family-level information from token-level sequence computation. The latent is inferred through iterative variational optimization without an encoder, while the backbone remains frozen at inference time. This representation provides a reusable interface for incorporating both unlabelled homologs and limited fitness supervision, while preserving a single autoregressive model for variant scoring and sequence generation. Across 217 ProteinGym substitution assays, increasing posterior optimization from 16 to 128 steps improves grouped Spearman correlation from 0.209 to 0.360 without fitness labels or backbone updates. With limited experimental supervision, refining the same representation enables parameter-efficient adaptation and improved fitness prediction beyond the labelled sequence neighborhood. These results demonstrate the potential of explicit global representations for inference-time refinement and efficient target adaptation in autoregressive protein language models.",
+    "authors": [
+     "Jingbang Chen",
+     "Chunhe Wang",
+     "Edouardo Honig",
+     "Deqian Kong",
+     "Jianwen Xie",
+     "Ying Nian Wu"
+    ],
+    "published": "2026-12-17T06:54:07Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.28687",
+    "url": "https://arxiv.org/abs/2612.28687",
+    "title": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
+    "abstract": "Computational enzyme function prediction annotates protein sequences that lack experimental characterization, but on standard benchmarks, most test enzymes have a close homolog in the training data, so accuracy may overstate performance on novel enzymes. We describe MechSplit, a benchmark of 34,644 enzymes from 1,003 Mechanism and Catalytic Site Atlas entries, assigning whole entries to training or test. Only 10.0% of its 6,309 test proteins retain a full-length training homolog, against 83.2% on the standard split, and retrained on MechSplit, a leading method (CLEAN) falls from 0.951 on the standard split to 0.372 first-level accuracy (means of four training runs). We evaluate EnzymeForge, a multimodal classifier that combines protein language model embeddings, structure, cofactor context and a predicted active-site feature, using paired intervals combining class resampling with run-to-run training variance. On MechSplit the best configuration exceeds CLEAN's four-run mean by 10.84 percentage points at the first level (95% interval 2.15 to 19.53), and four configurations that share an autoregressive hierarchical output head exceed it at the second level; these intervals are not corrected for the 66 comparisons made, and the configurations were selected on the test set. Among component effects, the one resolved is that output head, which raises second-level accuracy over a flat head by 6.65 points (0.73 to 12.56), but not first-level accuracy. A control using only the language model embedding with that head is not separable from two of three multimodal configurations, so we find no resolved benefit from structure or cofactor inputs, and an active-site contribution remains unresolved. On the standard benchmark the classifier matches CLEAN. Of 66 comparisons, seven exclude zero.",
+    "authors": [
+     "Han Le Hoang Ngoc",
+     "Hieu Nguyen Van",
+     "Truong-Son Hy"
+    ],
+    "published": "2026-12-17T13:44:04Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.29214",
+    "url": "https://arxiv.org/abs/2612.29214",
+    "title": "Logical Distillation of Transformer Encoders",
+    "abstract": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express how information is composed across a sequence. Building on theoretical connections between transformer expressivity and linear temporal logic (LTL), we introduce iterated temporal decision trees (ITDTs), a model that can express any LTL formula as a sequence of decision trees. Each decision tree builds on the previous ones, producing LTL formulas of increasing temporal depth. Our algorithm distills a transformer encoder into an ITDT. Empirically, our algorithm recovers succinct and accurate formulas on established LTL learning benchmarks and distills interpretable rules for multiple protein sequence datasets from ESM-2-T6, an established protein language model.",
+    "authors": [
+     "Matteo Forasassi",
+     "Thomas Gärtner",
+     "Thomas Lukasiewicz",
+     "Sagar Malhotra"
+    ],
+    "published": "2026-12-17T17:31:52Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.29416",
+    "url": "https://arxiv.org/abs/2612.29416",
+    "title": "Executable annotations of SAE features",
+    "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\times$ more prevalent than the feature. In this work, we show that annotating a feature is equivalent to learning a Boolean function over the one-hot encoding of a token and its context. We annotate every feature of three GemmaScope dictionaries by learning this function using a monotone linear threshold function (LTF) over (offset, token) literals, and evaluate it directly as a per-token detector on held-out text. These annotations outscore LLM descriptions on the field's own benchmarks, and score $\\sim$5-24$\\times$ higher at natural prevalence. Scored at this scale, the dictionary resolves into strata that balanced evaluation cannot distinguish, and the LTF weights expose multilingual concepts, boilerplate templates, and superposition directly. Applied without modification to a protein language model, the same method recovers established structural motifs such as zinc-finger spacing, Kelch repeats, and P-loop motifs from sequence-only representations. 147k features across the three Gemma dictionaries are annotated and evaluated in 7 hours on one quad-GH200 node, with no LLM in the pipeline. Code and annotations available at: https://github.com/ansingh1214/feature-dissection.",
+    "authors": [
+     "Aditya N. Singh"
+    ],
+    "published": "2026-12-17T18:56:59Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "cs.CL"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
