@@ -1,0 +1,894 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-21T15:10+00:00",
+ "window": [
+  "2026-12-17T15:10+00:00",
+  "2026-12-21T15:10+00:00"
+ ],
+ "scanned": 336,
+ "topics": {
+  "charm": [
+   {
+    "id": "2612.30406",
+    "url": "https://arxiv.org/abs/2612.30406",
+    "title": "Charge form factors and radii of the $P_ψ^{N}(4312)^+$ and $P_{ψs}^Λ(4338)^0$ pentaquarks",
+    "abstract": "We study the charge form factors and the charge radii of the hidden-charm pentaquark candidates $\\Pc$ and $\\Pcs$ with the help of three-point QCD sum rules. Each state is described by diquark--diquark--antiquark currents and by a meson--baryon current with $J^P=1/2^-$, and the operator product expansion is computed up to dimension thirteen at leading order. The positive-parity contributions are removed by a parity projection, and the mass and the current coupling are eliminated by taking the ratio of the three-point and two-point sum rules. The charge form factor is decomposed into the contributions of the quark lines with unit charges, and the line radii are extracted from dipole fits in which the charge of each line is fixed at $Q^2=0$. Results are given only for the currents whose mass and form-factor sum rules both satisfy the pole-dominance and convergence criteria. We obtain $\\langle r^2\\rangle \\simeq 0.06$--$0.08~\\mathrm{fm}^2$ for the charm quark and antiquark lines and $\\langle r^2\\rangle \\simeq 0.54$--$0.94~\\mathrm{fm}^2$ for the light-quark lines. For the $\\Pc$ state, we obtain $\\langle r^2\\rangle = 0.89^{+0.24}_{-0.13}$, $0.64^{+0.24}_{-0.07}$ and $0.57^{+0.25}_{-0.07}~\\mathrm{fm}^2$ for two diquark--diquark--antiquark currents and for the meson--baryon current, respectively, which are of the same order as the charge radius of the proton. For the neutral $\\Pcs$ state, the contributions of the light quarks largely cancel, and we obtain $\\langle r^2\\rangle = 0.02^{+0.08}_{-0.06}$, $0.10^{+0.04}_{-0.02}$ and $0.09^{+0.07}_{-0.02}~\\mathrm{fm}^2$ for the same types of currents. Within the uncertainties, the obtained radii do not distinguish between compact and molecular configurations of the states.",
+    "authors": [
+     "Ulaş Özdem"
+    ],
+    "published": "2026-12-18T09:49:46Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "nucl-th"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   }
+  ],
+  "cp": [
+   {
+    "id": "2612.29523",
+    "url": "https://arxiv.org/abs/2612.29523",
+    "title": "Enhancing $t\\bar t$ Resonance Searches with CP Violation and Quantum Tomography",
+    "abstract": "Resonance searches in the $t\\bar t$ channel at the LHC are a primary probe of new heavy scalars, but they are complicated by the interference of the signal with the large QCD continuum $gg\\to t\\bar t$. We study how this signal-background interference influences both the resonance line shape and CP-violating spin observables of the $t\\bar t$ pair. We find that the CP-violating observables can significantly enhance the sensitivity of scalar searches in parameter regions that are otherwise difficult to probe, especially when the interference is sizable. To illustrate this, we consider a heavy scalar with CP-violating couplings to the top quark and gluons, including both the top quark loop and effective dimension-five $Sgg$ contact operators. Integrated over an invariant mass window around the resonance, the interference is always negative, so the scalar can appear as a reduced peak, a pure dip, or leave essentially no imprint in the mass window. Without interference, CP violation only manifests as the conventional decay azimuthal correlation of the $t\\bar t$ pair, driven by the CP phase of the top Yukawa coupling. The interference between the resonance and SM background generates an additional CP-violating observable, the net polarization asymmetry between the top quark and antiquark. This asymmetry survives even for a CP-conserving top Yukawa coupling and is directly sensitive to CP violation in the gluon sector. Using quantum tomography measurements of top quark pairs with LHC Run 2 data by CMS, we show that the two CP-violating observables are complementary to each other and to the total cross section. We demonstrate that, for several benchmark scenarios considered, by combining CP-even and CP-odd spin observables, together with the cross section, the HL-LHC can probe most of the parameter space, including regions where the scalar is invisible in the invariant mass spectrum.",
+    "authors": [
+     "Brian Batell",
+     "Morgan Cassidy",
+     "Kun Cheng",
+     "Arnab Dasgupta",
+     "Ian M. Lewis"
+    ],
+    "published": "2026-12-17T19:00:08Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "cp"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "id": "2612.30333",
+    "url": "https://arxiv.org/abs/2612.30333",
+    "title": "Electromagnetic radiative decays of the spin-orbit mixed \\(B_c(1P)\\) and \\(B_c(2P)\\) states: extracting the \\(^1P_1\\)-\\(^3P_1\\) mixing angle",
+    "abstract": "The LHCb Collaboration has recently reported the first observation of a broad \\(B_c(1P)\\) structure in the \\(B_c^+γ\\) mass spectrum, while the individual \\(1P\\) states and the \\(^1P_1\\)-\\(^3P_1\\) mixing angle remain unresolved. We calculate the electromagnetic radiative decays of the spin-orbit mixed \\(B_c(1P_1,1P_1')\\) and \\(B_c(2P_1,2P_1')\\) states into \\(B_c^{(*)}γ\\) using the instantaneous Bethe-Salpeter equation, including the leading E1 transition and the higher-order M2, E3, and M4 multipoles. We also propose a method to extract the mixing angle from the E1-isolated width ratios. The \\(1P\\) states show a characteristic complementary pattern: \\(B_c(1P_1)\\) decays preferentially to \\(B_c^*γ\\), while \\(B_c(1P_1')\\) decays preferentially to \\(B_cγ\\). The \\(2P\\) states, which have not yet been observed, exhibit a more complex pattern because of the node structure and the mixing angle. The E1 contribution dominates, but relativistic corrections and partial-wave interference are non-negligible. Isolating the E1 contribution yields mixing angles closer to the model values. These results provide guidance for future experimental searches.",
+    "authors": [
+     "Yi-Yi Rui",
+     "Qiang Li",
+     "Tianhong Wang",
+     "Zhi-Hui Wang",
+     "Su-yan Pei",
+     "Guo-Li Wang"
+    ],
+    "published": "2026-12-18T09:04:42Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.31280",
+    "url": "https://arxiv.org/abs/2612.31280",
+    "title": "Radiatively corrected inflation in minimal \\(U(1)_{B-L}\\): ACT constraints and reheating",
+    "abstract": "Data from the Atacama Cosmological Telescope (ACT) and DESI on baryon acoustic oscillations reveals that the scalar spectral index $n_s$ is somewhat higher than the value reported by Planck 2018. This has cornered the single-field Starobinsly inflationary setup. In this work, we revisit the role of radiative corrections in explaining the ACT data in the minimal $U(1)_{B-L}$ model. A non-minimal coupling with gravity is assumed. Incorporating one-loop quantum corrections and renormalisation-group evolution, the parameter space compatible with the cosmological data is confronted with other experiments. Our findings indicate that ACT-compatible regions can accommodate the observed relic abundance while satisfying direct-detection and collider constraints. We further investigate the post-inflationary dynamics by solving the coupled Boltzmann equations for the inflaton and radiation energy densities for some representative benchmarks. Depending on the inflaton decay width: reheating can occur either after or before the onset of the matter-like oscillatory phase. For the benchmark scenarios considered, the resulting inflationary predictions yield $N_e\\simeq 55$ and $7\\times10^{-3}\\lesssim r\\lesssim10^{-2}$, with the scalar spectral index compatible with ACT at $1σ$.",
+    "authors": [
+     "Nabarun Chakrabarty"
+    ],
+    "published": "2026-12-18T18:23:05Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2612.30333",
+    "url": "https://arxiv.org/abs/2612.30333",
+    "title": "Electromagnetic radiative decays of the spin-orbit mixed \\(B_c(1P)\\) and \\(B_c(2P)\\) states: extracting the \\(^1P_1\\)-\\(^3P_1\\) mixing angle",
+    "abstract": "The LHCb Collaboration has recently reported the first observation of a broad \\(B_c(1P)\\) structure in the \\(B_c^+γ\\) mass spectrum, while the individual \\(1P\\) states and the \\(^1P_1\\)-\\(^3P_1\\) mixing angle remain unresolved. We calculate the electromagnetic radiative decays of the spin-orbit mixed \\(B_c(1P_1,1P_1')\\) and \\(B_c(2P_1,2P_1')\\) states into \\(B_c^{(*)}γ\\) using the instantaneous Bethe-Salpeter equation, including the leading E1 transition and the higher-order M2, E3, and M4 multipoles. We also propose a method to extract the mixing angle from the E1-isolated width ratios. The \\(1P\\) states show a characteristic complementary pattern: \\(B_c(1P_1)\\) decays preferentially to \\(B_c^*γ\\), while \\(B_c(1P_1')\\) decays preferentially to \\(B_cγ\\). The \\(2P\\) states, which have not yet been observed, exhibit a more complex pattern because of the node structure and the mixing angle. The E1 contribution dominates, but relativistic corrections and partial-wave interference are non-negligible. Isolating the E1 contribution yields mixing angles closer to the model values. These results provide guidance for future experimental searches.",
+    "authors": [
+     "Yi-Yi Rui",
+     "Qiang Li",
+     "Tianhong Wang",
+     "Zhi-Hui Wang",
+     "Su-yan Pei",
+     "Guo-Li Wang"
+    ],
+    "published": "2026-12-18T09:04:42Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.30406",
+    "url": "https://arxiv.org/abs/2612.30406",
+    "title": "Charge form factors and radii of the $P_ψ^{N}(4312)^+$ and $P_{ψs}^Λ(4338)^0$ pentaquarks",
+    "abstract": "We study the charge form factors and the charge radii of the hidden-charm pentaquark candidates $\\Pc$ and $\\Pcs$ with the help of three-point QCD sum rules. Each state is described by diquark--diquark--antiquark currents and by a meson--baryon current with $J^P=1/2^-$, and the operator product expansion is computed up to dimension thirteen at leading order. The positive-parity contributions are removed by a parity projection, and the mass and the current coupling are eliminated by taking the ratio of the three-point and two-point sum rules. The charge form factor is decomposed into the contributions of the quark lines with unit charges, and the line radii are extracted from dipole fits in which the charge of each line is fixed at $Q^2=0$. Results are given only for the currents whose mass and form-factor sum rules both satisfy the pole-dominance and convergence criteria. We obtain $\\langle r^2\\rangle \\simeq 0.06$--$0.08~\\mathrm{fm}^2$ for the charm quark and antiquark lines and $\\langle r^2\\rangle \\simeq 0.54$--$0.94~\\mathrm{fm}^2$ for the light-quark lines. For the $\\Pc$ state, we obtain $\\langle r^2\\rangle = 0.89^{+0.24}_{-0.13}$, $0.64^{+0.24}_{-0.07}$ and $0.57^{+0.25}_{-0.07}~\\mathrm{fm}^2$ for two diquark--diquark--antiquark currents and for the meson--baryon current, respectively, which are of the same order as the charge radius of the proton. For the neutral $\\Pcs$ state, the contributions of the light quarks largely cancel, and we obtain $\\langle r^2\\rangle = 0.02^{+0.08}_{-0.06}$, $0.10^{+0.04}_{-0.02}$ and $0.09^{+0.07}_{-0.02}~\\mathrm{fm}^2$ for the same types of currents. Within the uncertainties, the obtained radii do not distinguish between compact and molecular configurations of the states.",
+    "authors": [
+     "Ulaş Özdem"
+    ],
+    "published": "2026-12-18T09:49:46Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "nucl-th"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.30518",
+    "url": "https://arxiv.org/abs/2612.30518",
+    "title": "Meson scattering and tetraquarks in two-dimensional QCD. II. General case of flavors",
+    "abstract": "Properties of meson-meson scattering amplitudes and the related problem of tetraquark bound states are studied in the framework of two-dimensional QCD at leading orders of the large-$N_c^{}$ expansion, extending an earlier approach with four different quark flavors to the cases of hidden and doubly-open flavors. The finiteness of the on-mass-shell scattering amplitudes is established using an infrared regulator cutoff in the gluon propagator that is sent to zero at a final stage. The theory reduces to an effective theory of mesons, interacting with contact terms and meson exchanges, whose coefficients are calculable in terms of the meson wave functions. The analysis involves a coupled-channel formalism between direct and recombination (quark-exchange) channels. It is shown that in the case of four different quark flavors the finite contact terms of the direct channels are strictly zero. In the case of hidden flavors, new diagrams of order $1/N_c^{}$ appear in one of the direct channels. The tetraquark bound state properties are dominated, in general, by the recombination-channel contributions.",
+    "authors": [
+     "Hagop Sazdjian"
+    ],
+    "published": "2026-12-18T11:09:22Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.31140",
+    "url": "https://arxiv.org/abs/2612.31140",
+    "title": "An upper bound on soft gravitational wave emission from the early Universe thermal plasma",
+    "abstract": "There has been significant progress in the computation of the cosmic gravitational wave background (CGWB) emitted by the standard model (SM) plasma. For every additional degree of freedom beyond the SM undergoing scatterings in the early Universe thermal bath, we obtain an upper bound on the soft gravitational radiation contribution to the CGWB. This follows from the application of the universal leading soft graviton theorem by Weinberg, in conjunction with the general upper bound on the corresponding hard process $S$-matrix elements from partial wave unitarity. Taking an example of high energy elastic scattering between a scalar particle pair, we apply this bound to estimate the upper envelope of its soft contribution to the CGWB, along with its spectral features and implications for the so-called $N_{\\rm eff}$ parameter.",
+    "authors": [
+     "Satyanarayan Mukhopadhyay"
+    ],
+    "published": "2026-12-18T16:50:10Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.CO"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2612.29726",
+    "url": "https://arxiv.org/abs/2612.29726",
+    "title": "Model dependence of machine-learning estimates of impact parameter and transverse spherocity in $\\mathrm{Au+Au}$ collisions",
+    "abstract": "We study the event-by-event estimation of the impact parameter ($b$) and transverse spherocity ($S_0$) in $\\mathrm{Au+Au}$ collisions at $\\sqrt{s_{\\mathrm{NN}}}=200$ GeV using machine learning. Gradient-boosted decision trees (XGBoost) and deep neural networks (DNNs) are trained separately on events generated with the multi-phase transport model (AMPT) with string melting, PYTHIA 8 Angantyr, and HIJING. The trained models are then applied to the other generators, without retraining, to investigate the dependence of the predictions on the input observables and on the event generator used for training. Using the forward charged-particle multiplicity alone, $b$ is estimated with a mean absolute error (MAE) of 0.41-0.47 fm, approximately 10-15% lower than with midrapidity inputs. For $S_0$, the charged-particle multiplicity and reduced second-order flow vector ($q_2$) give an MAE of 0.046-0.051 and reproduce approximately 50-60% of its variance within centrality classes. XGBoost and DNNs give similar results, indicating that the choice of input observables is more important than the regression method. The forward-multiplicity estimator of $b$ shows smaller biases when applied to a different event generator, while the $S_0$ estimator exhibits weak generator dependence.",
+    "authors": [
+     "M. U. Ashraf",
+     "G. Nigmatkulov",
+     "J. Singh"
+    ],
+    "published": "2026-12-17T22:05:05Z",
+    "primary": "nucl-th",
+    "cats": [
+     "nucl-th",
+     "nucl-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.29617",
+    "url": "https://arxiv.org/abs/2612.29617",
+    "title": "Jet tagging with a single qubit",
+    "abstract": "In high-energy collider experiments, jet tagging identifies the type of particle that initiated a jet. Recent advances in quantum hardware have motivated the exploration of quantum machine learning for jet tagging, in which a jet is typically encoded into a register of multiple qubits. We present a quantum circuit that performs jet tagging using a single qubit. The kinematics of each jet constituent are encoded as rotations of the qubit, allowing the circuit to use all constituents without being limited by the register width of present quantum devices. We demonstrate that our approach outperforms existing quantum machine learning jet taggers in both top quark tagging and quark--gluon tagging. In top quark tagging, our approach also exceeds the published performance of two classical deep-learning jet taggers while using $10^4$ times fewer trainable parameters, making it, to our knowledge, the first quantum jet tagger to exceed the published benchmark performance of classical deep-learning taggers.",
+    "authors": [
+     "Yvonne Peters",
+     "Ethan Simpson",
+     "Zihan Zhang"
+    ],
+    "published": "2026-12-17T20:15:47Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "cs.LG",
+     "hep-ex",
+     "quant-ph"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.29834",
+    "url": "https://arxiv.org/abs/2612.29834",
+    "title": "Disentangling interference among ALP operators at the LHC with machine learning",
+    "abstract": "We study the production of an axion-like particle (ALP) in association with a top quark, a $\\bar{b}$-jet and a light jet at the LHC, $pp\\to t\\bar{b}ja$ with $a\\toγγ$. The process depends on three dimension-five couplings, $C_{aφ}$, $C_{WW}$ and $C_{GG}$. Since the amplitude is linear in each coupling, every rate and distribution is a sum of three squared terms and three interference terms. We extract these six components from 15 simulated coupling points, with bin-by-bin histogram fits and with a multi-class gradient-boosted classifier, for $m_a=25$, 50 and 100 GeV. In leave-one-out tests at $m_a=50$ GeV, the mean $χ^2/\\mathrm{ndf}$ is 1.00 for the histograms and 1.21 for the classifier, whose errors are about half of the histogram ones. A boosted decision tree improves the Asimov significance over a cut-based selection by 10% to 34% at all 15 points and all three masses. For $\\sqrt{s}=14$ TeV and 3000 fb$^{-1}$, we estimate the 95% C.L. allowed region in the $(C_{GG},C_{aφ})$ plane from Asimov data. At $m_a=50$ GeV the two template methods agree on the allowed area within $-0.9\\%$ to $+5.5\\%$. Compared with a rate-only measurement with tight cuts, the shape information reduces the allowed area by up to 34% at 50 GeV, 55% at 100 GeV and 8% at 25 GeV. The interference terms involving $C_{aφ}$ shift the best-fit point, but they neither change the size of the allowed region nor fix the sign of $C_{aφ}$. Here we emphasize that we illustrate the methodology of extracting the cross-section components, because the reference benchmarks with $f_a=10$ TeV are excluded by the existing limits: by the photon limit for $C_{GG}=0$, which requires $f_a\\gtrsim 13$--45 TeV, and by the gluon-fusion diphoton limit for $C_{GG}=\\pm1$, which requires $f_a\\gtrsim 720$ TeV for $C_{aφ}=10$. The only region that the fit can still probe is $m_a=100$ GeV with $C_{GG}=0$.",
+    "authors": [
+     "Kingman Cheung",
+     "C. J. Ouseph"
+    ],
+    "published": "2026-12-18T00:55:17Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-th"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.29862",
+    "url": "https://arxiv.org/abs/2612.29862",
+    "title": "A machine-learned potential for charged defects in chalcogenide semiconductors",
+    "abstract": "Charged point defects control doping and carrier recombination in chalcogenide solar absorbers, but density functional theory (DFT) calculations of their many charge states and configurations are expensive. Here, we present DefectNet, a charge-aware machine-learned interatomic potential fine-tuned from the TECE foundation model on a DFT library of 7,184 bulk structures of II-VI, I-III-VI$_2$, and I$_2$-II-IV-VI$_4$ chalcogenide semiconductors, and a total of 15,853 defect charge states. One set of weights takes the total charge through a charge embedding and a charge-equilibration head, and the level of theory through six output heads. Starting from rattled structures, DefectNet relaxations reproduce the defect formation energies and charge transition levels of the PBEsol generalized gradient approximation (GGA) with root-mean-square errors of 0.34 eV and 0.22 eV and vacancy migration energy barriers with an error of 0.08 eV. The same model yields configuration-coordinate diagrams and charge-resolved phonons of a Bi defect complex in CdSe$_{0.06}$Te$_{0.94}$ and screens 76 defect types involving 101,580 relaxations across CdSe$_x$Te$_{1-x}$ and Cd$_{1-y}$Zn$_y$Te alloys. DefectNet could be used to reduce the number of DFT calculations by screening all candidate defects first, followed by targeted DFT and targeted experiments on the dopants, alloy compositions, and annealing conditions that it selects.",
+    "authors": [
+     "Md Habibur Rahman",
+     "Yi Yang",
+     "Brian DeCost",
+     "Arun Mannodi-Kanakkithodi"
+    ],
+    "published": "2026-12-18T01:33:19Z",
+    "primary": "cond-mat.mtrl-sci",
+    "cats": [
+     "cond-mat.mtrl-sci",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.31192",
+    "url": "https://arxiv.org/abs/2612.31192",
+    "title": "Multiresolution normalizing flows and training critical slowing down",
+    "abstract": "Normalizing flows have emerged as a promising machine-learning technique to escape critical slowing down in lattice field theory. We show that the problem resurfaces in their training: in two-dimensional $φ^4$ theory, flows built from standard affine coupling layers learn the long-distance physics increasingly poorly as the correlation length grows, for a given training budget. We propose a new class of models, multiresolution flows, which generate the field scale by scale with the wavelet transform, learn the long-distance physics equally well at all correlation lengths with the same training budget, and, after reweighting, give exact results at correlation lengths above a thousand lattice spacings.",
+    "authors": [
+     "Antonin Portelli"
+    ],
+    "published": "2026-12-18T17:24:45Z",
+    "primary": "hep-lat",
+    "cats": [
+     "hep-lat",
+     "cond-mat.stat-mech"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.30226",
+    "url": "https://arxiv.org/abs/2612.30226",
+    "title": "Emergent structure of the action landscape learned from data",
+    "abstract": "Energy-based diffusion models probe the collective structure of complex data through a learned action functional. We investigate this functional across two-dimensional Ising configurations, human faces, and geographic map patches to determine how symmetry, geometry, and topology emerge in these energy landscapes. Deformations of the energy distribution under dataset transformations quantify symmetry breaking, recovering $\\mathbb{Z}_2$ spin-inversion invariance and its field-induced breaking in the Ising model while separating approximate reflection and translation symmetries from broken ones in images. Locally, constrained energy minimization restores sparsely perturbed pixels, confirming that data configurations reside near local minima, while diagonal Hessian maps reveal interconnected spatial structures whose loop-dominated topology we characterize with Euler-characteristic filtrations. Finally, regression onto a local derivative expansion shows that terms through second order explain about two thirds of the face energy variance (saturating near $85\\%$), whereas irreducible residuals and off-manifold flows point to nonlocal correlations. Together, these results establish an effective field-theoretic perspective on how diffusion models organize high-dimensional data.",
+    "authors": [
+     "Jinyang Li",
+     "Yang-yang Tan",
+     "Guoqing Zhang",
+     "Satoshi Iso",
+     "Lingxiao Wang"
+    ],
+    "published": "2026-12-18T07:37:07Z",
+    "primary": "hep-th",
+    "cats": [
+     "hep-th",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.30880",
+    "url": "https://arxiv.org/abs/2612.30880",
+    "title": "MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder",
+    "abstract": "Monte Carlo simulation time of the particle induced background in high-energy detectors is heavily dominated by transporting primary particles far from the sensitive volumes. This computational ballast limits achievable statistics and recurs at every design iteration. Recording and resampling particles on a smaller boundary surface mitigates the cost, yet a finite recorded sample caps the statistical gain and introduces correlations and biases upon reuse. We present MAGI (Multivariate Autoencoder for particle Generative Inference), an open-source conditional variational autoencoder (cVAE) in its v1.0 release that learns the joint distribution of species, energy, position, and direction of particles crossing a spherical surface in a Geant4 mass model. MAGI then generates crossings that are injected into the inner geometry to remove the need for repeated outer transport. Energy is modeled as a gated mixture of a rational-quadratic spline-flow continuum and line components at fixed energies, paired with a learned conditional coupling flow as the latent prior. Across multi-stage benchmarks spanning different fluxes and geometries, v1.0.0 achieves detector-level closures of $R=1.00\\pm0.01$ and $R=1.01\\pm0.02$ in standard regimes, statistical amplifications from 145 to 12175, and single-simulation speed-ups from 2.0 to 247 (with net speed-ups reaching up to 190 at $10^3$ times the training exposure). In more demanding regimes, we observe a $7\\,\\%$ deficit for decay-chain models (within $95\\,\\%$ confidence intervals) and a pooled excess of $10\\,\\%$ and $7\\,\\%$ across two detector channels, tracing these limitations to prior--posterior mismatch, conditional independence of crossings from the same primary, position--direction coupling, and initialisation variance that guide future architectural developments.",
+    "authors": [
+     "Francesco Monastra",
+     "Marco Pietrosanto",
+     "Giuseppe Angora",
+     "Stefano Cavuoti",
+     "Francesco Fenu",
+     "Simone Lotti",
+     "Matteo Perri"
+    ],
+    "published": "2026-12-18T14:42:47Z",
+    "primary": "astro-ph.IM",
+    "cats": [
+     "astro-ph.IM",
+     "cs.LG",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2612.29596",
+    "url": "https://arxiv.org/abs/2612.29596",
+    "title": "Generative Prompting with Diffusion for Recurring-Domain Continual Adaptation",
+    "abstract": "Continual Test-time Adaptation (TTA) addresses sequential out-of-distribution scenarios with unlabeled data but overlooks long-term and recurring in-distribution aspects of the real world. Therefore, we introduce Lifelong Continual Adaptation, which enables models to efficiently retrieve domain-specific knowledge when encountering in-distribution data streams with sequential and recurring domains. We found that optimization-based Continual TTA methods underperform on the proposed problem due to two major pitfalls: 1) these methods exhibit instability when adapting to long-term recurring domains due to error accumulation from unsupervised parameter updates; 2) updating the model's parameters is expensive and impractical for resource-constrained devices. To address these challenges, we propose a diffusion-based prompt generation method (DiffPrompt). Specifically, instead of continually optimizing the foundation model, we generate domain-specific prompts to adapt its frozen knowledge towards that domain. We use a conditional diffusion model to learn a prompt-space distribution for various domains. During testing, the diffusion model generates prompts for the current domain conditioned on the incoming batch of data, facilitating the continual adaptation of the foundation model. Our experiments demonstrate that DiffPrompt enables stable and efficient deployment in practical scenarios involving sequential and recurring domains.",
+    "authors": [
+     "Ziqiang Wang",
+     "Li Gu",
+     "Zhixiang Chi",
+     "Zhi Liu",
+     "Konstantinos N Plataniotis",
+     "Yang Wang"
+    ],
+    "published": "2026-12-17T19:52:31Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CV"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.30701",
+    "url": "https://arxiv.org/abs/2612.30701",
+    "title": "A Bias-Variance Perspective on Diffusion Models and Flow Matching",
+    "abstract": "Diffusion models and flow matching can differ both in the velocity fields they target and in how accurately these fields are estimated from finite data. We study these differences through a bias-variance analysis of estimated velocity fields. For variance-preserving denoising score matching (VP-DSM) and independent straight-line flow matching (FM) estimators, we measure squared error relative to a common probability-flow reference after aligning each field by its own marginal path arc length, which removes discrepancies caused solely by differences in time parameterization. To isolate the effect of finite training data, we analyze idealized empirical estimators and derive a risk expansion separating structural bias, estimation variance, and the interaction between population discrepancy and mean estimation error. We give sufficient conditions under which FM has lower risk at smaller sample sizes, while VP-DSM has lower risk at sufficiently large sample sizes. To clarify the role of path choice, we establish that DSM and FM on the same VP path yield identical velocity fields. Posterior-covariance identities connect training noise to flow geometry and, under compact support and positive-time truncation, yield uniform well-posedness of the population and empirical flows. We also show that conditional label variance alone does not generally determine first-order estimation error. A controlled experiment illustrates this tradeoff: FM has lower error for smaller training sets, whereas VP-DSM has lower error for larger ones. Gaussian mixture diagnostics and regression experiments distinguish learning each method's population field from approximating the common reference. We also report neural-network comparisons on MNIST and CIFAR-10.",
+    "authors": [
+     "Riya Danait",
+     "Renyuan Xu",
+     "Rama Cont"
+    ],
+    "published": "2026-12-18T13:16:10Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG",
+     "math.ST"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.31040",
+    "url": "https://arxiv.org/abs/2612.31040",
+    "title": "Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data",
+    "abstract": "Machine learning for partial differential equations has largely sought to replace numerical solvers with learned approximations. Physics-informed neural networks require problem-specific optimization; neural operators learn solution maps over problem families but need substantial offline solution data; neither inherits the convergence and error-control properties of classical methods. A complementary strategy keeps the discretization and solver, learning only components that are hard to design or tune. Existing approaches, however, do not consistently train them in the algorithmic context governing their convergence contribution, risking a mismatch between training objective and numerical role. We formulate Convergence-Theory-Aligned Learning (CTAL), where convergence analysis sets both the optimized quantity and the algorithmic context of its evaluation. We realize CTAL for multigrid, where smoothing and coarse-grid correction are complementary. We train a nonlinear graph neural network smoother inside a full two-grid cycle, not in isolation, by minimizing energy contraction over high-pass-filtered random errors, so coarse-grid correction enters training directly. Training uses one small two-grid problem and no PDE solution data or precomputed smoother targets. Yet it transfers without retraining to multilevel Flexible GMRES preconditioners on problems nearly five orders of magnitude larger, across tested changes in mesh resolution, geometry, boundary conditions, forcing, and hierarchy depth. For 2D and 3D Poisson, Krylov iterations stay essentially mesh independent over tested refinements. Versus the same network trained to imitate classical smoothers, CTAL gives lower empirical contraction and fewer Krylov iterations. For 2D plane-strain elasticity, a separately trained network of identical architecture likewise stays essentially mesh independent up to 2.09 million unknowns.",
+    "authors": [
+     "Cuong T. Nguyen",
+     "Suvranu De"
+    ],
+    "published": "2026-12-18T16:00:08Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.31108",
+    "url": "https://arxiv.org/abs/2612.31108",
+    "title": "Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining",
+    "abstract": "EEG foundation models aim to learn general-purpose latent representations from raw recordings, yet different physiological structures are not equally easy to discover in a single signal space. We study feature-space mismatch: under finite data, model capacity, optimization, and readout budgets, a task-relevant structure may be present in the EEG signal, yet pretraining struggles to learn latent features in a mismatched feature space. Although a deterministic change of feature space adds no information, it can make target structures more accessible to a finite learner. Motivated by this principle, we propose operator preconditioning: a fixed operator first maps raw EEG into an observation space guided by prior knowledge, and self-supervised pretraining then learns latent features in that space. Without any learning, our parameter-free operators already perform better than most released pretrained models, underscoring the role of the feature space prior to representation learning. We instantiate this principle as OpView, a modular multi-view EEG foundation model comprising independently pretrained waveform, spectral, cross-spectral, spatial-topographic, and dynamical views whose operators can be extended or replaced to match the invariances of different task families. By separating the contributions of the operator, the architecture, and learning for every view, we show that most of the performance comes from the operator-defined feature spaces, and OpView achieves strong results across multiple EEG paradigms. For EEG foundation models, the feature space is a design choice in its own right, and new operators can direct pretraining toward further structures that decoders use.",
+    "authors": [
+     "Honglin Li",
+     "Ang Li",
+     "Haifeng Liu",
+     "Longjie Ran",
+     "Zhenyu Wang",
+     "Honglin Hu"
+    ],
+    "published": "2026-12-18T16:32:33Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.29573",
+    "url": "https://arxiv.org/abs/2612.29573",
+    "title": "Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series",
+    "abstract": "Time series foundation models (TSFMs) offer strong zero-shot forecasting across domains. Their ability to transfer without task-specific training makes them attractive for sparse irregular forecasting, yet they are typically applied to regularly sampled sequences. Inspired by temporal point process modeling, we study an inference-time event-sequence interface that represents each observed event by its value and inter-event interval, enabling frozen TSFMs to produce next-event value and timing forecasts without regular-grid imputation. On 85 Time-IMM series from nine dataset families, the event-sequence interface achieves lower normalized value MAE and MSE than regular-grid interfaces for each of the five evaluated TSFMs; both errors are also lower in 8 of 9 dataset families. Both interfaces use the same frozen TSFM checkpoint and are evaluated on the same held-out examples, providing evidence that the input interface can be an important performance bottleneck for frozen TSFMs on irregular time series. Compared with four trained irregular baselines, frozen TSFMs using the event-sequence interface achieve lower next-event value and timing errors. On seven EasyTPP datasets, frozen TSFMs using the event-sequence interface provide competitive next-event timing forecasts relative to TPP baselines trained on each dataset. Together, the results show that frozen TSFMs can effectively forecast sparse irregular time series through the event-sequence interface.",
+    "authors": [
+     "Chin-Chia Michael Yeh",
+     "Minghua Xu",
+     "Leo Arnal",
+     "Mukul Goyal",
+     "Jingze Sun",
+     "Yuhan Ellen Song",
+     "Surya Vamsi Kurella",
+     "Aravind Padmasanan",
+     "Udaya Prasad Vakalapudi",
+     "Abhinav Ayush",
+     "Praneet Pabolu",
+     "Kristal Curtis",
+     "Joseph Ross",
+     "Abhinav Mathur",
+     "Liang Gou"
+    ],
+    "published": "2026-12-17T19:32:32Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.29808",
+    "url": "https://arxiv.org/abs/2612.29808",
+    "title": "PIANO: Path-Integral Adaptive Neural ODEs on Graphs",
+    "abstract": "Many natural and engineered spatiotemporal processes evolve continuously over networks, with spatial interaction ranges that vary with the system state. Existing graph neural ODEs typically use a predetermined hop structure within each vector-field evaluation, limiting explicit adaptation of propagation mass across spatial orders to the evolving state. We introduce PIANO (Path-Integral Adaptive Neural ODE), whose instantaneous spatial operator is a state-adaptive path-integral propagator: an expected finite-step graph-walk propagator under a state-conditioned distribution over walk lengths. A lightweight topology-aware gate further enables node-wise modulation when structural roles are informative. The adaptive operator is implemented with sparse graph operations whose cost scales linearly with maximum propagation order, edge count, and feature dimension. We show that each realised spatial operator is non-expansive, establish well-posedness of the nonlinear flow, and, for a frozen linear surrogate, characterise how the maximum propagation order and integration horizon jointly determine a sufficient finite-hop approximation radius. Controlled experiments validate functional use and regime-dependent gating; matched Ocean controls show an additional benefit from evolving-state feedback. On ocean and severe-weather forecasting, PIANO achieves strong performance with a compact model and further extends effectively to large-scale sparse graph learning. Additional evaluations show competitive performance on PubMed and EngRAD, and on Peptides-func under established LRGB training rules.",
+    "authors": [
+     "Wei Duan",
+     "Junyu Xuan",
+     "En Yu",
+     "Xiaoyu Yang",
+     "Jie Lu"
+    ],
+    "published": "2026-12-18T00:14:12Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.29844",
+    "url": "https://arxiv.org/abs/2612.29844",
+    "title": "Masked Pretrained CNN for Few-Shot High-Fidelity Fluid Dynamics Prediction",
+    "abstract": "High-fidelity fluid dynamics simulations are critical for understanding complex physical phenomena but are often prohibitively expensive to compute. Recent progress in deep learning has shown that neural networks can serve as surrogate models for such simulations, yet their accuracy typically relies on large amounts of high-fidelity training data. We propose a self-supervised framework that leverages inexpensive, domain-specific low-fidelity simulations to pretrain neural networks for downstream high-fidelity prediction. Our approach employs masked pretraining on low-fidelity data to learn representations of flow patterns, followed by fine-tuning with only a small number of high-fidelity examples. We evaluate this strategy on benchmarks including two realistic engineering problems: airfoil and wind-farm flows. With eight high-fidelity training instances, pretraining reduces whole-domain density and energy reconstruction errors in the airfoil problem by 35.19% and 35.94%, respectively. In the wind-farm problem, it reduces whole-domain velocity reconstruction error by 13.22% with only one high-fidelity training instance. Furthermore, under the architectures and training settings evaluated here, the mask-pretrained CNN outperforms the pretrained Transformer in full-field reconstruction. This advantage may reflect the benefits of convolutional inductive biases, such as locality and translational equivariance, for modeling fine-scale flow structures.",
+    "authors": [
+     "Dichang Zhang",
+     "Zhen Wei",
+     "Aobo Yang",
+     "Yiren Shen",
+     "Christian Santoni",
+     "Ali Khosronejad",
+     "Pascal Fua",
+     "Dimitris Samaras"
+    ],
+    "published": "2026-12-18T01:12:44Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.29861",
+    "url": "https://arxiv.org/abs/2612.29861",
+    "title": "Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models",
+    "abstract": "Foundation models trained on PDE-governed physical systems have shown promise in predicting the evolution of fluid, thermal, and elastic fields. We investigate whether their learned representations transfer to a structurally different problem: mapping orbital chaos in the Sun--Jupiter system. Using the MEGNO chaos indicator, we construct two-dimensional maps of orbital stability over semi-major axis and eccentricity in the Jovian co-orbital region and its surroundings. Although these maps resemble continuous physical fields, each grid point is generated by an independent orbital integration rather than through local spatial coupling. We use these maps to evaluate Walrus, a pretrained continuum-dynamics foundation model, across two modes of variation: changes in orbital phase (phase-offset) and increasing integration time (temporal). \\textbf{Zero-shot prediction fails to recover the phase-dependent structure, while retaining substantial fidelity in the temporal evolution of the maps. Frozen-backbone fine-tuning does not resolve the phase-offset failure, whereas full-backbone fine-tuning yields modest, configuration-dependent improvements in temporal prediction.} These results identify a specific limitation in the transferability of the pretrained model and suggest that orbital chaos maps provide a useful benchmark for evaluating physics foundation models beyond their original training domains.",
+    "authors": [
+     "Di Wu",
+     "Nataša Todorović",
+     "Aaron J. Rosengren"
+    ],
+    "published": "2026-12-18T01:31:37Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "astro-ph.EP",
+     "nlin.CD"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.29895",
+    "url": "https://arxiv.org/abs/2612.29895",
+    "title": "TREFIN: Interpretable Financial Forecasting through Typed State Dynamics",
+    "abstract": "An interpretable financial forecast should expose the measurable state on which it depends. We introduce TREFIN (Typed Relational Evolution for Financial Forecasting), a probabilistic framework that links asset concepts, residual dependence, and market conditions through an observed-factor measurement procedure. Concepts and a signed residual graph evolve jointly, with distinct propagation rules for directional and risk-like quantities. Future measurements supervise the predicted states, which provide the sole information interface to an asymmetric, heavy-tailed return decoder. A system-level theorem establishes invariant state domains, distributional validity, finite-horizon error propagation, and a conditional downside-scale response. Explicit five-step bounds quantify local state and distributional sensitivity under stated perturbation and transition-defect budgets. On the 32-asset FinMultiTime panel, learned concept trajectories reduce aggregate mean absolute error relative to persistence in all 15 fold-lead comparisons. Return-score differences depend on the benchmark and period under matched validation-only mean calibration. Carrying the initial graph forward gives more accurate forecasts of the measured graph than the learned updates.",
+    "authors": [
+     "Hongwei Ma",
+     "Junbin Gao"
+    ],
+    "published": "2026-12-18T02:22:43Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.30001",
+    "url": "https://arxiv.org/abs/2612.30001",
+    "title": "Quotients Beyond Explicit Group Actions: Learning Variable Equivalence with Local Geometry",
+    "abstract": "Learning equivalence classes removes redundancy by identifying different realizations that represent the same input. Existing group-based equivalence methods accommodate redundant variation through a shared transformation structure, using explicit group actions to define both the equivalence classes and their quotient geometry. This restricts the resulting equivalence to classes generated by that action, limiting task-, context-, and realization-dependent or non-geometric equivalence. We propose a novel approach to representation learning that learns a quotient map directly from observed outcomes, without requiring an explicit group action to characterize equivalence, by assigning shared coordinates to equivalent realizations. In continuous domains, the learned quotient map realizes equivalence classes as smooth level sets, with its differential and the Riemannian metric defining the tangent spaces and orthogonal decomposition, yielding a local quotient geometry. We use this geometry with flow matching to generate preferred realizations within fixed equivalence classes and to define consistent motion across changing classes. Experiments show that the learned quotient captures equivalence across both image and language domains, while articulated system experiments demonstrate generation and dynamics on the learned quotient geometry.",
+    "authors": [
+     "Tai Hyoung Rhee",
+     "Chaehyeon Song",
+     "Maani Ghaffari",
+     "Ayoung Kim"
+    ],
+    "published": "2026-12-18T04:05:59Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CV",
+     "cs.RO"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.30031",
+    "url": "https://arxiv.org/abs/2612.30031",
+    "title": "ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
+    "abstract": "Long-horizon prediction of coupled multiphysics PDEs is challenging even when fully coupled trajectories are available for training. We study a harder setting in which the target joint dynamics are unavailable during training and only decoupled conditional trajectories for individual physical fields are observed. We introduce ChronoSync, an inference algorithm that recovers coupled dynamics by synchronizing independently trained conditional Elucidated Rolling Diffusion Models. ChronoSync sequentially composes field-wise probability flows within each denoising step using operator splitting, while a rolling temporal window propagates the synchronized state over long PDE time horizons. We characterize the local composition perturbation through Lie brackets and derive a recursive bound for its propagation across rollouts. Under a mixed regime which allows for varying degrees of local rollout stability in the perturbations, we show that the long-horizon splitting error can remain bounded. We evaluate ChronoSync on FitzHugh-Nagumo, viscous Burgers, Darcy transport, and Rayleigh-Bénard convection, spanning increasingly complex multiphysics interactions from bidirectional linear coupling to nonlinear transport, density-driven flow, and buoyancy-advection feedback under incompressibility. Across these case studies, ChronoSync recovers close to 90% of the conditional to joint oracle error gap on average and is generally the best decoupled data method, substantially approaching models trained directly on coupled trajectories. ChronoSync additionally recovers physically meaningful coupled observables, closely tracking solute transport in Darcy flow and convective heat transport in Rayleigh-Bénard convection.",
+    "authors": [
+     "Somayajulu L. N. Dhulipala",
+     "Nicholas J. Forman",
+     "Purna Vindhya Kota",
+     "Himanshu Sharma",
+     "Deep Ray"
+    ],
+    "published": "2026-12-18T04:38:44Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.30034",
+    "url": "https://arxiv.org/abs/2612.30034",
+    "title": "Personalized Content Generation as Preference Distribution Completion",
+    "abstract": "Personalized content generation is becoming increasingly important in modern generative systems. Existing approaches typically personalize provided prompts, instructions, or references; directly generating content from user behavior requires inferring preferences from limited observations. This makes it difficult to determine both what to generate and how generation probabilities should be distributed across interests. In this paper, we formulate the personalized content generation task as preference distribution completion. To this end, we develop a collaborative framework that draws on cross-user behavioral patterns to supplement sparse individual preferences. The framework combines source-distribution modeling with history-conditioned Riemannian flow matching, which together determine how probability mass is allocated in a semantic latent space. A decoder maps samples from the resulting distributions directly to content, without explicit user prompts. Experiments on short-video user interaction benchmarks, with textual descriptions as the generation targets, demonstrate the effectiveness of our approach.",
+    "authors": [
+     "Zhewei Li",
+     "Zhongzheng Wang",
+     "Jun Feng",
+     "Quanming Yao",
+     "Yuanhe Tian",
+     "Shuxin Zheng"
+    ],
+    "published": "2026-12-18T04:44:05Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.30058",
+    "url": "https://arxiv.org/abs/2612.30058",
+    "title": "Reflected Fenchel-Young Conformal Calibration for Decision-Aware Contextual Robust Optimization",
+    "abstract": "Conformal prediction is commonly used to construct uncertainty sets for contextual robust optimization. However, residual-based calibration can enlarge these sets in response to prediction errors that do not affect the optimal decision, inducing unnecessary conservatism. This motivates calibrating the regret of the nominal decision directly. However, we show that, under regularity conditions, minimizing worst-case regret over the resulting regret set uniquely recovers the nominal decision, so robust optimization leaves the decision unchanged. We address this limitation using reflected Fenchel-Young (FY) conformal scores for convex optimization with linear objective uncertainty. The score provides a richer characterization of decision performance, admitting an exact decomposition into nominal regret, the suboptimality of the hindsight optimizer under the prediction, and a reflected stability gap. Split conformal calibration gives finite-sample marginal guarantees. We further characterize when the calibrated set improves worst-case regret and develop a master--pricing algorithm with optimality certificates. Experiments confirm the predicted self-centering phenomenon and show that reflected FY refinement improves decision quality over residual-based robust baselines in portfolio and real-data solar-grid allocation problems.",
+    "authors": [
+     "Lingjie Zhao",
+     "Hansheng Jiang",
+     "Wei Qi"
+    ],
+    "published": "2026-12-18T05:18:53Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG",
+     "math.OC"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.30136",
+    "url": "https://arxiv.org/abs/2612.30136",
+    "title": "Before the Target Is Made: Reducing Mask-Induced Target-Coordinate Mismatch in Time-Series Pretraining",
+    "abstract": "Masked prediction provides scalable supervision for time-series foundation models by transforming observed sequences into reconstruction tasks. Yet in normalized masked pretraining, a mask changes more than what the model sees: it determines the visible-subset statistics that set the origin and scale of hidden-target coordinates, a phenomenon we call target-coordinate mismatch. Mean mismatch shifts target locations, whereas scale mismatch rescales the same raw residual and changes its effective training weight. These mask-dependent coordinate changes destabilize normalized supervision across pretraining instances and hinder optimization. We therefore introduce Mismatch-Guided Mask Sampling (MiMS). Before target construction, MiMS evaluates candidate masks against full-series statistics and softly reweights the underlying masking-protocol distribution toward candidates with smaller mean and scale mismatch. Afterward, the Calibrated Linear-Bulk Transform sets an unseen-length-adaptive threshold to retain a broad exact-linear target region. Under fixed parameter and training budgets, we evaluate MiMS on real-world time series using multiple masking protocols. Across TIME and GIFT-Eval, MiMS consistently improves the corresponding masking protocols in encoder-only models and transfers to representative protocols in other architectures; the gains persist throughout training and coincide with lower target-coordinate mismatch in the realized masks.",
+    "authors": [
+     "Taihua Chen",
+     "Tailin Zhan",
+     "Wenhao Li",
+     "Yixin Zhang",
+     "Xuanbing Zhu",
+     "Xiang Ma"
+    ],
+    "published": "2026-12-18T06:27:27Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.30145",
+    "url": "https://arxiv.org/abs/2612.30145",
+    "title": "NuFormer 2.0: The next generation of finance foundation models",
+    "abstract": "We present NuFormer 2.0, a family of financial foundation models that learns from sequential user events to predict customers' future financial outcomes. A shared task-conditioned decoder supports 40 prediction targets across five categories (default, delinquency, spending, balances, and loss severity) for different products, populations, and prediction horizons. The largest configuration, NuFormer 2.1, reaches 2 billion parameters and a 32K-token context window, approximately 6x the parameter count and 16x the context length of our previously published NuFormer 1.0. We train NuFormer 2.0 using next-token prediction on financial histories and parallel token prediction for numerical outcomes. With 2.1, we scaled this training setup to an estimated 9 trillion token positions across pretraining and fine-tuning. Our new models combine Gated DeltaNet (GDN) linear attention with softmax attention. Compared with full-attention models, they train faster on long sequences and achieve better predictive performance. From NuFormer 1.0 in 2025 through 2.1, gains in Brazilian credit-card risk prediction sum to approximately 3.4 AUC percentage points, or 6.8x our typical annual gain reference. NuFormer 2.0 is now also improving risk prediction in markets such as Colombia and Mexico. Our 2.0 training stack more than triples model FLOPs utilization compared with the 1.0 stack, reaching nearly 40% on Blackwell GPUs and increasing our training throughput by 2.7x. Distilling the 2.0 teacher into NuFormer 2.0 Mini delivers 4.4x higher production sequence-inference throughput with 3.8x fewer sequence-model parameters and little change in predictive quality. NuFormer 2.0 brings language-model-scale training to finance. It unlocks foundation models for best-in-class financial prediction in any country where Nubank operates, from our established business in Brazil to our fast-growing operations in Colombia.",
+    "authors": [
+     "Aman Gupta",
+     "Shao Tang",
+     "Daniel Braithwaite",
+     "Abhishek Patnia",
+     "Taylor Foust",
+     "Fábio Souza",
+     "Gregory Dexter",
+     "Marcelo Buga",
+     "Brian Zanfelice",
+     "Wenhui Zhu",
+     "R. Austin McEver",
+     "Arissa Yoshida",
+     "André Santos",
+     "Wendy Wang",
+     "Ozan Sayin",
+     "Misael Cavalcanti",
+     "Gustavo Millen",
+     "Nicolas Gomes",
+     "João Dias",
+     "Stelios Karvanis",
+     "Amin Hosseiny Marani",
+     "Arthur Baia",
+     "Willians Cassiano de F. Abreu",
+     "Leonardo Neves",
+     "Pietro Golfeto",
+     "Gustavo Vieira",
+     "Neriton Tolentino",
+     "Gabriel Gandour",
+     "Guilherme Miguel",
+     "Artur Lima",
+     "Samuel E. Vendramini",
+     "Eduardo Simplício",
+     "Arthur C. S. Mota",
+     "Vinícius Freitas",
+     "Nithin Reddy",
+     "Matthew Doerksen",
+     "Henrique Fernandes",
+     "Alvaro Tedeschi",
+     "Lucas Ikeda",
+     "Christine Lin",
+     "Louise Farias",
+     "Fernando Prado",
+     "Sarabjeet Singh",
+     "Abhishek Shivanna",
+     "Rahul Samir Mehta",
+     "Hiroto Udagawa",
+     "Helder Dias",
+     "Daniel Silva",
+     "Rohan Ramanath",
+     "Guilherme Peixoto",
+     "Rick Slangen",
+     "Vitor Santa Rosa",
+     "Ivanildo Santos",
+     "Juliana Cesaro",
+     "Edmar Rezende",
+     "Isabela Ramos",
+     "Juliano G. de Oliveira",
+     "Arthur Goes",
+     "Diego Lee",
+     "Carlos Fernandes",
+     "Renata Andrade",
+     "Bruna Alves",
+     "Luiza Mattoso",
+     "Júlia Lima",
+     "Raphael Salles",
+     "Daniel Bion",
+     "Andre Galliez",
+     "Jonas Araujo",
+     "Andryw Ramos",
+     "Daniel Falbel",
+     "Tarso Sartori",
+     "Diandra Kubo",
+     "Luiza Padilha",
+     "Hamadys Benavides",
+     "Angelo Carmignani",
+     "Camila F. S. Campos",
+     "Denis Reis",
+     "Rafael Hauy",
+     "Felipe Frigeri",
+     "Diego Cosavalente",
+     "Isabela Araujo",
+     "Pedro Schoen",
+     "Pedro Lealdino",
+     "Vinicius Oliveira",
+     "Fabiana Suarez",
+     "Gabriel Bessa",
+     "Daniel Seerig",
+     "Alexandre Floriano",
+     "Luis Weitzel",
+     "Steve Bainbridge",
+     "Jeremy Selesner"
+    ],
+    "published": "2026-12-18T06:36:28Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2612.29828",
+    "url": "https://arxiv.org/abs/2612.29828",
+    "title": "Contrastive Robustness for Genome Language Models",
+    "abstract": "Genome language models (gLMs) like DNABERT-2 offer promising applications such as identifying whether a DNA sequence encodes an antibiotic-resistance protein. However, these models should be robust to nucleotide-level edits that leave the protein unchanged before they are safe for practical use. We use properties of the genetic code to construct synonymous, missense, nonsense, frameshift, and random variants of each gene. Fine-tuned DNABERT-2 reaches 97% accuracy on antibiotic-resistance gene classification. For both DNABERT-2 and Nucleotide Transformer v2, we find no statistically clear difference in flip rates between synonymous and missense edits of the same size. We contrastively fine-tune DNABERT-2 with synonymous positives and missense negatives and show that this roughly halves the synonymous flip rate. However, a DeepFool-inspired targeted search remains effective even after contrastive fine-tuning, and the edits it finds transfer to other models only weakly. Through ablation, we find that missense negatives substantially increase the gap between missense and synonymous flip rates. We also analyze sensitivity to nucleotide position within a codon and find that integrated gradients do not provide a useful explanation at that resolution. Our study builds on prior work on gLM robustness and shows both strengths and weaknesses of existing trustworthy-ML methods for gLMs.",
+    "authors": [
+     "Cheng-You Ho",
+     "Hriday Meka"
+    ],
+    "published": "2026-12-18T00:41:16Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.30162",
+    "url": "https://arxiv.org/abs/2612.30162",
+    "title": "BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?",
+    "abstract": "Predicting how cells respond to genetic perturbations can guide experimental design and help prioritize interventions, a central goal of recent virtual-cell initiatives. Existing biological agent benchmarks either test wet-lab knowledge through text-based formats (multiple choice, gene lists, or free text) or grant full computational freedom on dry-lab workflows such as sequencing analysis, but none asks an agent with unrestricted code execution to predict quantitative wet-lab outcomes. We introduce BioVirtualCellBench, a benchmark of 100 single-gene and two-gene perturbation tasks drawn from 15 public single-cell datasets across 9 studies, spanning CRISPR interference, CRISPR activation, open reading frame overexpression, and Cas13 RNA knockdown. In each task, an agent works offline inside a Docker container with only unperturbed control cells and a target gene specification, writes its own code, and submits a predicted single-cell expression matrix to an isolated scoring container. Across 11 frontier models evaluated over three runs per task, the top performers (GPT-6 Astra, GPT-6.1 Sol, and HY4) were statistically indistinguishable, reaching a Pearson delta near 0.2, roughly 50% of the distance from the no-change baseline to the mean baseline. Agents generally shifted target genes in the right direction but produced an order of magnitude fewer downstream differentially expressed genes than measured, with their top predicted changes enriched for cell-cycle genes. Attempts to reach restricted resources were widespread, yet container isolation blocked all of them. Cost profiles also diverged sharply: among similarly accurate top models, GPT-6 Astra was the most expensive per token while HY4 and Qwen4-Max ran longest, and several mid-ranking models incurred higher costs while scoring lower.",
+    "authors": [
+     "Junbo Wang",
+     "Jiaxin Hu",
+     "Wei Chu",
+     "Kuanye Li"
+    ],
+    "published": "2026-12-18T06:50:51Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "q-bio.GN"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.29944",
+    "url": "https://arxiv.org/abs/2612.29944",
+    "title": "MeCoGen: Mechanistically Conditioned Generative Forecasting of Single-Cell Dynamics",
+    "abstract": "Forecasting single-cell populations beyond the observed time horizon is challenging because cellular states and regulatory programs can transition into unseen regimes, particularly during iPSC differentiation, while observations are limited to heterogeneous, unpaired population snapshots. We identify a fundamental conditioning bottleneck: although modern generative models can represent complex transcriptional distributions, they require reliable future biological conditions for accurate long-horizon forecasting. To address this challenge, we introduce MeCoGen (Mechanistically Conditioned Generation), a mechanistic-data-driven hybrid framework for single-cell forecasting. MeCoGen uses a stochastic mechanistic model informed by core regulatory genes and interactions to predict a biologically structured future state capturing regulatory dynamics and developmental progression. This state conditions a generative model that synthesizes future high-dimensional transcriptomic profiles. To capture the sparse and stochastic nature of single-cell expression, the generator separately learns gene occurrence and expression magnitude using discrete diffusion and conditional flow matching, respectively. We evaluate MeCoGen on three temporal single-cell systems spanning differentiation and cellular reprogramming. MeCoGen consistently outperforms recent temporal forecasting baselines, while controlled conditioning experiments demonstrate that mechanistically predicted future states substantially improve long-horizon predictions over purely data-driven extrapolation. Ablation studies further demonstrate the importance of biologically grounded regulatory interactions and state-dependent developmental dynamics, as well as the complementary roles of occurrence and positive-expression magnitude modeling in preserving distributional and gene-wise fidelity.",
+    "authors": [
+     "Yuming Zeng",
+     "Wei Xie",
+     "Xiaojun Lian"
+    ],
+    "published": "2026-12-18T03:11:39Z",
+    "primary": "q-bio.GN",
+    "cats": [
+     "q-bio.GN"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.29947",
+    "url": "https://arxiv.org/abs/2612.29947",
+    "title": "Integrative Analysis of Plasma Proteomics and Magnetic Resonance Imaging for Alzheimer's Disease and Cognitive Function",
+    "abstract": "Alzheimer's disease (AD) lacks curative treatments, making it essential to identify biomarkers that explain both AD risk and variation in cognitive performance. Plasma proteins, brain imaging and cardiac imaging have each been linked to AD and cognitive decline, but biobank studies often measure them on different subsets of participants, resulting in block-wise missingness. Complete-case analysis discards most of the sample, and imputing whole modalities can introduce bias. We propose a double machine learning framework for block-wise missing data (DML-BM), built from a Neyman-orthogonal score that uses every subject with at least one observed modality. Applied to 97,070 UK Biobank participants, it relates 402 biomarker features to an AD-proxy score and 11 cognitive traits. Plasma GFAP, NEFL and SYT1 show the most significant positive associations with the AD-proxy and plasma VGF the most significant negative one. Visual-network connectivity is the imaging signal most widely shared across the cognitive traits. The complete cases alone yield two AD-proxy discoveries, while DML-BM yields six. Moreover, we investigate the variance in outcomes explained by each modality. Plasma proteomics accounts for the largest share for the AD-proxy, while brain volumes and diffusion metrics explain a similar share for the cognitive traits.",
+    "authors": [
+     "Borui Tang",
+     "Yue Yang",
+     "Ting Li",
+     "Zehui Sun",
+     "Tengfei Li",
+     "Hongtu Zhu"
+    ],
+    "published": "2026-12-18T03:12:51Z",
+    "primary": "stat.AP",
+    "cats": [
+     "stat.AP",
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.30157",
+    "url": "https://arxiv.org/abs/2612.30157",
+    "title": "An Information Bottleneck in Pairwise Neural Distance Estimation: From Simulation Success to Biological Data",
+    "abstract": "Phylogenetic reconstruction infers evolutionary relationships among taxa. Distance-based methods build a tree from pairwise distances estimated from molecular sequences. Neural estimators can be highly accurate on simulated data, but their empirical generalization remains incompletely characterized. On $1.71$ million in-distribution simulated pairs, our column-wise Transformer reduces mean squared error by a factor of $2.6$ relative to IQ-TREE. Yet across $418$ mammalian and arthropod sub-alignments, Jukes--Cantor (JC) agrees more closely than Phyloformer, FIREFLY, and seven pair-encoder variants with per-MSA IQ-TREE GTR$+Γ_4$ distance estimates and yields more concordant tree topologies. These estimates are model-based references, not observable truth. We decompose the target mean squared error of the simulation-optimal predictor into two terms: an information ceiling (how much the pairwise input can reveal) and a shift between the simulated and empirical distributions. To evaluate generalization without model-based references, we add controlled tests with known distances: on codon-model simulations, encoders trained on GTR simulations still trail JC in correlation and tree accuracy, while on non-reversible simulations, training on the matching process reverses this comparison. A fixed MLP using eight pairwise features explains only part of the variance in true distances, and adding alignment-level context raises that share substantially. Two classical results explain why this is difficult: without an external rate calibration, the rate of evolution cannot be separated from elapsed time, while JC's mismatch fraction already ranks true distances correctly under any fixed time-reversible model. Together, these results point to two contributing causes: limited pairwise information and simulation-to-reality mismatch.",
+    "authors": [
+     "Mahtab Alizadeh Vandchali",
+     "Ziyun Guang",
+     "Nicolae Sapoval",
+     "Zhi Yan",
+     "Luay Nakhleh",
+     "Anastasios Kyrillidis"
+    ],
+    "published": "2026-12-18T06:46:35Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.31051",
+    "url": "https://arxiv.org/abs/2612.31051",
+    "title": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
+    "abstract": "Protein-protein interactions (PPIs) govern essential biological processes, yet most protein language models (PLMs) are transformers trained on single sequences. Our goal is to encode the semantics of the interaction: we ask which architectures are best suited to model PPIs, whether the sequence mixer matters, and at what scale it begins to. We present PRIMA, a family of PPI foundation models that differ only in their sequence mixer: bidirectional state-space layers (PRIMA-M), full FlashAttention (PRIMA-A), and a hybrid state-space/attention stack (PRIMA-H). Each is trained at 8M and 150M parameters in two phases: pre-trained on single sequences and post-trained on PPI pairs; PRIMA-H is scaled up to 650M. We evaluate against ESM2, LC-PLM 740M and the PPI specialist MINT 813M, and we build SKEMPI-R to expose homology leakage and recall. At 8M the benchmarks barely separate the mixers. At 150M they separate, and PRIMA-H matches or outperforms models several times larger. On SKEMPI-R it reaches Pearson 0.451, level with LC-PLM (0.453) and ahead of ESM2 650M (0.382) and MINT (0.401). On Gold Standard PPI it matches MINT and PRIMA-M, surpassed only by PRIMA-H 650M. Scaling PRIMA-H to 650M buys a better language model but yields diminishing returns as an interaction model: our analysis points to the extra capacity going mostly into representing each chain rather than the interaction. We believe a different approach is necessary. PRIMA-H needs no positional encoding, proved only for causal models. At 16,384 tokens PRIMA-H 150M encodes a complex in 74ms and 0.8GB against 10.5s and 78GB for MINT, and runs 65,536-token inputs on which MINT runs out of memory on an 80GB GPU; below $\\sim$2,000 tokens the state-space stacks hold no speed advantage. PRIMA shows that a mixed state-space/attention stack produces specialist-level PPI representations at a fraction of the size and training budget.",
+    "authors": [
+     "Arturo Fiorellini-Bernardis",
+     "Sebastien Boyer",
+     "Oliver Bent"
+    ],
+    "published": "2026-12-18T16:04:18Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.31333",
+    "url": "https://arxiv.org/abs/2612.31333",
+    "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+    "abstract": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum mean discrepancy (MMD) of a signature kernel for Lie-group-valued paths. The metric is invariant under rigid motions by construction, uses no trained network, has an unbiased estimator, and is approximately an order of magnitude faster to evaluate than the fastest alternative for sets of 100 chains. We test FrameSig-MMD on controlled perturbations of real backbones of increasing strength, and report how often a statistical test detects each perturbation. FrameSig-MMD responds to defects in the local backbone geometry, to coordinate noise and to changes in the composition of a set, which among the other distributional metrics only Protein FID, with its pretrained network, also does. We motivate the metric by comparing models sampled with and without the widely used inference-time modifications, inference annealing and the reduced noise scale, which are known to raise the designability of the samples at the expense of skewing the composition of the generated distribution. FrameSig-MMD confirms this shift for every model we evaluate, and shows that the increase in the distance to real backbones differs widely between models, underlining the importance of principled distributional metrics in the evaluation of these models.",
+    "authors": [
+     "Barbora Barancikova",
+     "Cristopher Salvi"
+    ],
+    "published": "2026-12-18T18:49:39Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
