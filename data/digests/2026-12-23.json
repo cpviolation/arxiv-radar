@@ -1,0 +1,1226 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T13:43+00:00",
+ "window": [
+  "2026-12-21T13:43+00:00",
+  "2026-12-23T13:43+00:00"
+ ],
+ "scanned": 312,
+ "topics": {
+  "charm": [
+   {
+    "id": "2612.35871",
+    "url": "https://arxiv.org/abs/2612.35871",
+    "title": "When Supernuclei Decay",
+    "abstract": "This work makes predictions about the branching fractions of supernuclei - nuclei containing a charm baryon - into regular nuclei. It considers $A=2$ and $A=3$ supernuclei and \\LhThree as a benchmark. Overall the conditional branching fractions $\\mathcal{B}(\\rightarrow d+π^++K^-)$ are below 5\\%, while for $A=3$, $\\mathcal{B}(\\rightarrow{}^{3}\\mathrm{He}+π^++K^-)$ lie below 10\\%, and depend strongly on the binding energy and baryonic content. Their values must be multiplied by the $Λ_c^+\\rightarrow p+π^++K^-$ branching fraction, which can be modified by finite density effects, to obtain the absolute one. However, it appears to not depend on the shape of the $Λ_c^+N$ interaction potential. These values can be used to determine the yield of measured supernuclei in upcoming analyses by the ALICE and CBM experiments.",
+    "authors": [
+     "Maximilian Mahlein"
+    ],
+    "published": "2026-12-21T21:22:23Z",
+    "primary": "nucl-th",
+    "cats": [
+     "nucl-th",
+     "hep-ph"
+    ],
+    "topics": [
+     "charm"
+    ]
+   },
+   {
+    "id": "2612.35989",
+    "url": "https://arxiv.org/abs/2612.35989",
+    "title": "Hyperon Decays and Strangeness Sectors of $|ΔB|=2$ Interactions",
+    "abstract": "Processes that change baryon number by two units are currently best constrained by neutron-antineutron oscillation and by dinucleon decays into two pseudoscalar mesons. We propose extending these searches to hyperon decays into an antibaryon and a pseudoscalar meson, and to this end organize the $|ΔB|=2$ operators of the effective Lagrangian into sectors according to their strangeness. The CLAS search for $Λ\\to\\bar pπ^+$ bounds the $Λ-\\barΛ$ mixing mass parameter at the level of $10^{-18}\\,\\mathrm{GeV}$, which can be compared with the dedicated BESIII search. In the sectors with one to three strange quarks, the constraints from dinucleon decays remain stronger than those from hyperon decays by at least eleven orders of magnitude. For operators with four strange quarks, however, the existing dinucleon bounds arise only at second order in the weak interaction, so that a sensitivity to the branching ratio of $Ξ^0\\to\\barΛπ^0$ of order $10^{-8}$ would be competitive with them. Finally, searches for dinucleon decays into one or three kaons could improve the bounds on every coupling with one, three or four strange quarks by five to ten orders of magnitude.",
+    "authors": [
+     "Arnau Bas i Beneito",
+     "Svjetlana Fajfer",
+     "Ajdin Palavrić",
+     "Alexey A. Petrov"
+    ],
+    "published": "2026-12-21T23:07:46Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "charm"
+    ]
+   }
+  ],
+  "cp": [
+   {
+    "id": "2612.35682",
+    "url": "https://arxiv.org/abs/2612.35682",
+    "title": "Quantum Imprints of Higgs and Light-Scalar CP Violation in $t\\bar{t}$ production",
+    "abstract": "We explore the $CP$ structure of Higgs and light-scalar couplings to the top quark through their one-loop effects on $t\\bar t$ production at the LHC. In spin-summed observables, the scalar and pseudoscalar contributions can partially cancel near threshold, while their $CP$-violating interference vanishes. We show that quantum tomography of the $t\\bar t$ spin state addresses both limitations. The $CP$-even spin coefficients help disentangle the scalar and pseudoscalar contributions, whereas $CP$-odd spin observables isolate their interference, which is linear in the Higgs-top $CP$ phase near the Standard Model (SM) point. Despite the loop suppression, the expected sensitivity to the pseudoscalar Higgs-top coupling with $304~\\mathrm{fb}^{-1}$ is already stronger than the observed ATLAS constraint from $t\\bar t h$ and $th$ production. At the HL-LHC, the expected $95\\%$ CL bound on the Higgs-top $CP$ phase improves from $|α|\\lesssim26^\\circ$ with the spin-summed differential rate alone to $6^\\circ$ with full tomography. For additional top-philic scalars in the mass range $50$--$300~\\mathrm{GeV}$, we find that the HL-LHC can probe couplings of approximately half the SM top Yukawa strength, independently of the scalar decay branching fractions.",
+    "authors": [
+     "Dorival Gonçalves",
+     "André Lessa",
+     "Alberto Navarro"
+    ],
+    "published": "2026-12-21T19:07:59Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "cp"
+    ]
+   },
+   {
+    "id": "2612.36083",
+    "url": "https://arxiv.org/abs/2612.36083",
+    "title": "Paleo-detector sensitivities to electromagnetic form factors of dark matter",
+    "abstract": "Paleo-detectors, ancient minerals that record nuclear recoils as damage tracks over geological timescales, offer an alternative approach to searching for dark matter (DM), particularly in the light mass regime, where conventional direct detection experiments lose sensitivity. We study their reach for the electromagnetic form factors of DM, namely the charge radius, the magnetic and electric dipole moments, and the anapole moment, each of which produces a distinct nuclear-recoil spectrum. We compute the track-length spectra in olivine with track responses simulated for each recoiling nucleus and derive projected limits in the presence of neutrino and radiogenic backgrounds. A $100~{\\rm g}$, billion-year-old sample read out with $10~{\\rm nm}$ resolution, or a $10~{\\rm mg}$ sample with $1~{\\rm nm}$ resolution, improves on current direct-detection limits on all four form factors for DM masses below $6$--$9~{\\rm GeV}$, by up to an order of magnitude in the coupling at a few GeV. Reading out $100~{\\rm g}$ with $1~{\\rm nm}$ resolution would extend this to $9$--$15~{\\rm GeV}$ with an improvement of about two orders of magnitude. In a muon-portal model with a light neutral scalar, where the charge radius, magnetic dipole and anapole arise at one loop, paleo-detectors can test thermal Dirac DM at a few GeV in a region allowed by direct-detection and cosmic microwave background constraints.",
+    "authors": [
+     "Kento Asai",
+     "Shohei Okawa",
+     "Riasat Sheikh"
+    ],
+    "published": "2026-12-22T01:14:11Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "cp"
+    ]
+   },
+   {
+    "id": "2612.36841",
+    "url": "https://arxiv.org/abs/2612.36841",
+    "title": "Low-scale leptogenesis implications of the residual CP symmetry scenario",
+    "abstract": "In this paper, we investigate the leptogenesis implications of a specific scenario within the type-I seesaw framework involving three right-handed neutrinos (RHNs): all three RHNs participate in the generation of light-neutrino masses, whereas only two of them are responsible for leptogenesis; moreover, the CP violation necessary for leptogenesis arises exclusively from either the Dirac phase or the relevant Majorana-phase combination of the PMNS neutrino mixing matrix. Such a scenario can be naturally realized via residual CP symmetries. To render the leptogenesis mechanism poten- tially accessible to low-energy experiments, we focus on realizations of low-scale leptogenesis, which can be achieved through quasi-degenerate RHNs in either the resonant or the Akhmedov-Rubakov- Smirnov leptogenesis regimes. For completeness, we consider two distinct RHN mass spectra: one with three quasi-degenerate states, and another with a leptogenesis-sourcing pair accompanied by a much heavier state. For each of these possibilities, we identify the parameter regions that allow for successful leptogenesis and explore their implications for low-energy observables, including the neutrinoless double-beta decay effective mass $m_{ββ}$ and the active-sterile neutrino mixing strength and flavor compositons.",
+    "authors": [
+     "Shuai Zhang",
+     "Zhen-hua Zhao"
+    ],
+    "published": "2026-12-22T11:39:14Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "id": "2612.36900",
+    "url": "https://arxiv.org/abs/2612.36900",
+    "title": "$SU(3)$ breaking in $B_{(s)}\\to(π,K)$ form factors at large recoil from soft-collinear chiral perturbation theory",
+    "abstract": "We investigate the pattern of $SU(3)$ flavor symmetry breaking in ${B\\toπ}$, ${B_s\\to K}$ and ${B\\to K}$ form factors at large hadronic recoil using an adaptation of chiral perturbation theory which we recently developed for SCET-2 problems with underlying non-local partonic operators. We work in the isospin limit and determine the light- and strange-quark mass dependence of each form factor at one loop, including analytic corrections at the same chiral order induced by a finite set of subleading currents. In the heavy-quark limit, the three channels are described by two chiral-limit contributions and three independent combinations of subleading terms, i.e. five recoil-dependent functions to be determined non-perturbatively. In general, this work provides a theoretical basis for chiral and kinematic extrapolations of all considered form factors in the context of a comprehensive analysis of lattice data. We also identify specific relations among the form factors at different quark masses that are sensitive to a reduced set of subleading terms.",
+    "authors": [
+     "Thorsten Feldmann",
+     "Jack Jenkins",
+     "Jaime del Palacio Lirola"
+    ],
+    "published": "2026-12-22T12:16:35Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-lat"
+    ],
+    "topics": [
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2612.36448",
+    "url": "https://arxiv.org/abs/2612.36448",
+    "title": "Mass Spectrum and Magnetic Moments of Fully Light Tetraquark within the SU(6) Framework",
+    "abstract": "Despite significant theoretical interest, fully light tetraquarks have yet to be experimentally confirmed. Their study offers significant insights into the internal structure of exotic hadrons, so reliable predictions of their masses and electromagnetic properties are needed. In this work, fully light compact tetraquarks are studied in a diquark--antidiquark model based on SU(6) spin--flavor symmetry. Masses of the flavor-octet states are obtained from a generalized Gürsey--Radicati mass formula whose parameters are fixed by a Markov chain Monte Carlo (MCMC) fit to 41 baryon masses, and the full posterior is propagated into the tetraquark masses. Among all the octet states, the largest splittings arise from the strange-quark content of the flavor wave functions, whereas the spin term raises the $6 \\otimes \\bar{6}$ states by 112~MeV from $S=0$ to $S=2$. Since the lightest state lies 229--239~MeV above $f_0(980)$ and $a_0(980)$, these states are not identified with the lightest scalar mesons. In addition, the magnetic moments of fully light tetraquarks are systematically evaluated in the spin--flavor basis, providing a direct probe of their internal structure. Although the two configurations $6\\otimes3$ and $\\bar3\\otimes\\bar6$ have the same $J^P=1^+$ values and, being charge conjugates of each other, identical masses for the neutral states, their magnetic moments carry opposite signs. Therefore, the internal spin-flavor structure of states with the same JP and mass can yet differ, and the magnetic moments provide a sensitive probe of this structure. Future experimental searches and lattice QCD investigations of totally light tetraquark may benefit from the current predictions.",
+    "authors": [
+     "Geeta Sharma",
+     "Alka Upadhyay"
+    ],
+    "published": "2026-12-22T07:30:21Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.37520",
+    "url": "https://arxiv.org/abs/2612.37520",
+    "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+    "abstract": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models to data. With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven analyses. We present \\texttt{Auto-PWA}, a goal-driven agentic AI framework in which a large language model (LLM) autonomously performs PWA through an iterative loop of model selection, fitting, and physics validation. A deterministic gate enforces the symmetries and conservation laws for each proposed model and supplies guidance from a knowledge base, while a persistent memory maintains the analysis status across successive rounds. In three blind truth level channels of increasing complexity, \\texttt{Auto-PWA} reconstructs the correct partial wave models from an empty configuration without human intervention. A controlled comparison shows that both the knowledge base guidance and the memory contribute to reliable autonomous model selection. \\texttt{Auto-PWA} thus bridges the capability gap between a general-purpose LLM and the specialised task of PWA, providing an approach to accelerating data analyses.",
+    "authors": [
+     "Benhou Xiang",
+     "Shuangshi Fang",
+     "Beijiang Liu"
+    ],
+    "published": "2026-12-22T17:20:34Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "hep-ex"
+    ],
+    "topics": [
+     "spectroscopy",
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.35624",
+    "url": "https://arxiv.org/abs/2612.35624",
+    "title": "Hadron masses from the lattice bootstrap",
+    "abstract": "We show that the spectrum of a lattice gauge theory can be bounded from its Hamiltonian Schwinger-Dyson equations. A hypothetical mass gap implies a positivity condition on vacuum expectation values of commutators; excluding it gives rigorous upper bounds on masses at fixed lattice spacing, in infinite volume, at finite $N$ or directly at $N=\\infty$. The same method estimates decay constants and cubic hadron couplings. In the 't Hooft model the bounds on the four lowest mesons lie close to the exact lattice levels and extrapolate to 't Hooft's spectrum. We also bound the two lightest bosons of adjoint QCD$_2$ at large $N$, and present first results for large $N$ mesons and glueballs in $2+1$ dimensions.",
+    "authors": [
+     "Andrea Guerrieri",
+     "Alessio Miscioscia",
+     "Leonardo Rastelli"
+    ],
+    "published": "2026-12-21T19:00:03Z",
+    "primary": "hep-th",
+    "cats": [
+     "hep-th",
+     "hep-lat"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.35876",
+    "url": "https://arxiv.org/abs/2612.35876",
+    "title": "Doubly heavy tetraquarks in the QCD string model",
+    "abstract": "We employ the QCD string model to investigate doubly heavy compact tetraquarks with the quantum numbers $J^P=1^+$. The calculations are made in the diquark-antidiquark picture favoured by lattice calculations. The isoscalar nonstrange doubly bottom tetraquark and its strange partner are found to reside approximately 40-50 MeV below the relevant two-meson thresholds. Other compact doubly heavy tetraquarks are found to appear above the two-meson thresholds.",
+    "authors": [
+     "Alexey Nefediev"
+    ],
+    "published": "2026-12-21T21:31:29Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.36064",
+    "url": "https://arxiv.org/abs/2612.36064",
+    "title": "There is no 2 GeV tetraquark in the exotic $S$-wave of $ππ$ scattering",
+    "abstract": "We analyse the claim by Guerrieri, Häring and Su~\\cite{Guerrieri:2024jkn}, based on the $S$-matrix bootstrap approach, that there is a resonance around 2 GeV in the exotic $S$-wave of $ππ$ scattering. Comparing the bootstrap amplitude with the Roy-equation representation, we find that a main driver of this pole is a large, unphysical bump in the $P$-wave imaginary part around 1.4 GeV, which the authors associate with the $ρ(1450)$. Such a bump is excluded by experiment, and its appearance in the bootstrap framework can be traced back to how the optimization procedure compensates for deficits both at high energy---from the unphysical asymptotic falloff of the parametrization---and below 1 GeV in the $S0$ wave. The compensation mechanism can be understood through the Olsson sum rule: keeping this in balance simultaneously generates the unphysical $ρ(1450)$ bump and pulls the exotic $S$-wave towards a zero near 2 GeV, thereby producing the resonance. This demonstrates that there is no physical basis for the claimed tetraquark.",
+    "authors": [
+     "Gilberto Colangelo"
+    ],
+    "published": "2026-12-22T00:52:54Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-lat",
+     "nucl-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.36996",
+    "url": "https://arxiv.org/abs/2612.36996",
+    "title": "Three-dimensional proton--proton femtoscopy: direction dependence of final-state-interaction effects",
+    "abstract": "Femtoscopic correlations are used to measure the space--time structure of the particle-emitting source and to study the strong interaction between hadrons. For identical pions, three-dimensional measurements are common, and they resolve the shape of the source and the duration of the emission. Proton--proton femtoscopy at high energies would give the same information for baryons, but so far it has been one-dimensional. The reason is that the Coulomb and strong final-state interactions shape the $pp$ correlation function, so a three-dimensional fit needs both of them at every point of the relative-momentum space and for every trial source. In this Letter, we give this correlation function, $C(Q_{\\rm out},Q_{\\rm side},Q_{\\rm long})$ with both interactions, for Lévy-stable sources (Gaussian sources included) with any scale matrix, including the cross terms. In partial waves, the strong--Coulomb interference term depends on the direction of the relative momentum only through the Legendre moments of the source about that direction. In Fourier space, all master integrals become one-dimensional integrals with kernels that do not depend on the source. The correlation function on $10^5$ bins then takes 6--10~ms on one CPU core, and it agrees with independent calculations to about $10^{-4}$. For a typical source at pair-rest-frame momenta $k=30$--$60$~MeV/$c$, the out--side difference of the strong--Coulomb interference term is similar in size to that of the quantum-statistical term, and at $k\\ge40$~MeV/$c$ it is larger. For this reason, approximations that use angle-averaged final-state-interaction terms, even together with the exact three-dimensional quantum-statistical term, deviate from the full result by up to about 2\\% for transverse pair velocities $β_T\\le0.7$, and by 3--4\\% at $β_T=0.9$. We also provide a ready-to-use software package.",
+    "authors": [
+     "Marton Nagy",
+     "Mate Csanad"
+    ],
+    "published": "2026-12-22T13:10:12Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "nucl-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.37384",
+    "url": "https://arxiv.org/abs/2612.37384",
+    "title": "The quark model of baryons: history and developments",
+    "abstract": "We present the quark-model picture of baryons, highlighting both its major successes and its limitations. We discuss some of the most debated issues, such as the Roper resonance, diquark clustering, the relationship between quark-antiquark interactions in mesons and quark-quark interactions in baryons, and the role of three-body forces.",
+    "authors": [
+     "Jean-Marc Richard"
+    ],
+    "published": "2026-12-22T16:15:57Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "nucl-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.37499",
+    "url": "https://arxiv.org/abs/2612.37499",
+    "title": "Search for True Muonium and Precision Study of Muon $g\\!-\\!2$ at a Dedicated Electron--Positron Collider",
+    "abstract": "True muonium and the muon anomalous magnetic moment are among the most promising topics in muon physics. We propose a dedicated $e^+e^-$ collider to study both of them simultaneously at its two interaction points. Including initial-state radiation, beam energy spread, and angular divergence, we find that the visible $1^3S_1$ state cross section peaks at a nominal center-of-mass energy 23~keV above the $μ^+μ^-$ threshold for a beam energy of 512~MeV. At the design luminosity of $1.33\\times10^{32}~\\mathrm{cm}^{-2}\\mathrm{s}^{-1}$, we predict 73 visible $1^3S_1$ state decays per hour. Simulations of an hourglass-shaped gas-pixel detector yield a longitudinal vertex resolution well below the 2.55~mm mean decay length. Restricting the azimuthal acceptance to two opposite $90^\\circ$ sectors suppresses the Bhabha background. We also study spectroscopic signatures of light scalars and axionlike particles in leptonic atoms and assess the precision of an $e^+e^-\\toπ^+π^-$ scan.",
+    "authors": [
+     "Huai-Cong Hu",
+     "Heng Ma",
+     "Lian-Jie Wu",
+     "Shan Cheng",
+     "Ling-Yun Dai",
+     "Wei-Jun Deng",
+     "Zhen Fang",
+     "Yu-Xing He",
+     "Hao-Yan Jia",
+     "Jin-Jing Li",
+     "Hao Liu",
+     "Ting-Ting Liu",
+     "Shuai Y. F. Liu",
+     "Tan Luo",
+     "Jian-Ming Shen",
+     "Chen-Zhuo Xiao",
+     "He-Mei Wang",
+     "De-Liang Yao",
+     "Jie-Sheng Yu",
+     "Jin-Qing Yu",
+     "Shu-Lei Zhang",
+     "Yuan Zhang",
+     "Yi Zheng",
+     "Yi Zhong"
+    ],
+    "published": "2026-12-22T17:12:47Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex",
+     "hep-ph"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2612.36373",
+    "url": "https://arxiv.org/abs/2612.36373",
+    "title": "Enhanced Angular Reconstruction with Deep Learning in LHAASO-KM2A",
+    "abstract": "Very-high-energy (VHE) and ultrahigh-energy (UHE) gamma-ray observations probe cosmic-ray acceleration, and the performance of ground-based extensive-air-shower (EAS) arrays depends critically on arrival-direction reconstruction. Although machine learning has been widely used for event classification, systematic investigations of direction reconstruction remain less common. We develop a GNNTransformer for LHAASO-KM2A direction reconstruction from TeV to PeV energies. Using the same detector-level inputs as the conventional reconstruction, our model achieves the best final angular resolution and convergence among the tested architectures. For gamma-ray showers, the 68\\% containment angular resolution improves by 22.1--30.6\\% over the reconstructed-energy range of 4--1000~TeV. The model also improves proton reconstruction and shows no appreciable directional bias for either gamma rays or protons. The resulting relative point-source sensitivity improvement is approximately 28--34\\% in the principal LHAASO source-analysis bands. These results indicate that improved directional reconstruction can enhance the significance of sources within the current analysis region and may enable the source-analysis zenith-angle limit to be extended from $50^\\circ$ to $60^\\circ$ above 25~TeV, including parts of the Galactic-center region. We document the key model-design and training choices as a reference for related EAS reconstruction tasks.",
+    "authors": [
+     "Chenyuan Xu",
+     "Xiangting Liu",
+     "Zhe Li",
+     "Xiaopeng Zhang",
+     "Yunxiang Bai",
+     "Songzhan Chen",
+     "Zhi Wang",
+     "Chang Liu"
+    ],
+    "published": "2026-12-22T06:22:29Z",
+    "primary": "astro-ph.IM",
+    "cats": [
+     "astro-ph.IM",
+     "astro-ph.HE",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.37245",
+    "url": "https://arxiv.org/abs/2612.37245",
+    "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest",
+    "abstract": "Simulation-based inference uses simulated experiments to determine which values of a model's parameters are consistent with measured data. A neural network may learn the combined effect of several physical processes and the detector response. Improving the calculation of one process can then require new simulations and retraining. We develop a theory-improved version of simulation-based inference (TI-SBI), where the physical quantities linking successive simulation stages guide what the model learns. We construct the likelihood by calculating how often a state occurs and learning the response to it, or by using control measurements to correct predicted transition probabilities. Where controls distinguish these contributions, we can test them separately and reuse valid calibrations without retraining the entire model. In simulated Higgs production we predict how changes to quark radiation and fragmentation together shift the inferred production rate. By training a network to predict the response from three properties of the parton shower, we can revise the radiation calculation without retraining. Averaging over the original radiation patterns gives the wrong sign. In a reduced model, changes to radiation and fragmentation amplify the effect of a revised detector calibration on a Higgs coupling. For gravitational waves injected into measured noise, data compression determines whether a more detailed waveform improves our estimate of a binary's orientation. Across different fields, TI-SBI could allow advances in theory and calibration to improve measurements and searches long after data taking ends.",
+    "authors": [
+     "Vishal Ngairangbam",
+     "Michael Spannowsky"
+    ],
+    "published": "2026-12-22T15:10:34Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.CO",
+     "cs.LG",
+     "hep-ex",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.37467",
+    "url": "https://arxiv.org/abs/2612.37467",
+    "title": "Fast Machine Learning for Science: A Roadmap",
+    "abstract": "The fast machine learning (ML) community has demonstrated that ML can operate within the real-time constraints of scientific experiments. This roadmap draws on 65 contributions to the 7th Fast Machine Learning for Science Conference and looks ahead 5-10 years. Over this period, the field is expanding beyond particle physics into many other domains such as fusion energy, quantum computing, neutrino and dark matter experiments, gravitational-wave astronomy, accelerator control, materials science, and superconducting magnets, and its focus is shifting from fast inference toward adaptive, closed-loop scientific instruments for current and future experiments. We review progress and identify open challenges in efficient algorithms, hardware and toolchains, intelligence at the sensor, real-time ML across science, inference as a service, and community infrastructure and benchmarks, as well as emerging directions such as foundation models and artificial intelligence (AI) agents. For each area, we propose shared milestones for the community.",
+    "authors": [
+     "Javier Duarte",
+     "Ryan Kastner",
+     "Thea Aarrestad",
+     "Gert Cauwenberghs",
+     "Yuan-Tang Chou",
+     "Philip Harris",
+     "Tae Min Hong",
+     "Maira Khan",
+     "Zepeng Li",
+     "Mia Liu",
+     "Yue Ma",
+     "Benedikt Maier",
+     "Joey McClenaghan",
+     "David W. Miller",
+     "Corrinne Mills",
+     "Jennifer Ngadiuba",
+     "Joseph D. Osborn",
+     "Rayan Saab",
+     "Jan-Frederik Schulte",
+     "Nhan Tran",
+     "Daniel Abadjiev",
+     "G Abarajithan",
+     "Sagar Addepalli",
+     "Divij Agarwal",
+     "Samer Ali",
+     "Kevin H. Alvarez",
+     "Chiara Amendola",
+     "Benedict Armstrong",
+     "Aman Arora",
+     "Akbota Assan",
+     "Curt Bansil",
+     "Daniel Baxter",
+     "Doug Berry",
+     "Prajita Bhattarai",
+     "Giulio Bianchini",
+     "Oleksandr Borysov",
+     "Daniel Bowring",
+     "Davide Braga",
+     "Grace Bratrud",
+     "Samuel Kai Bright-Thonney",
+     "Christopher Edward Brown",
+     "Luca Buonanno",
+     "David Burnette",
+     "Ivan Amos Cali",
+     "Ana Sofía Calle Muñoz",
+     "Ben Carlson",
+     "Richard Cavanaugh",
+     "Buğra Ceylan",
+     "Fabien Chaix",
+     "Chia-En Chang",
+     "Deep Chatterjee",
+     "Frederic T. Chong",
+     "Seokju Chung",
+     "Diego Ciangottini",
+     "Noah Clarke Hall",
+     "Miles Cochran-Branson",
+     "Max Michael Cohen",
+     "Isaiah Conway",
+     "Arianna Cox",
+     "Matteo Cremonesi",
+     "Dimitrios Danopoulos",
+     "Arghya Ranjan Das",
+     "Abhilasha Dave",
+     "André David",
+     "Suleyman Demirsoy",
+     "Dmitri Peter Demler",
+     "Paul Devouge",
+     "Giuseppe Di Guglielmo",
+     "Karri Folan Di Petrillo",
+     "Daniel Diaz",
+     "Jennet Dickinson",
+     "Sebastian Dittmeier",
+     "Rotem Dover",
+     "Raymond Duenas",
+     "Yuvaraj Elangovan",
+     "Farah Fahim",
+     "Yongbin Feng",
+     "Georgios Flengas",
+     "Abhijith Gandrakota",
+     "Dolores Garcia",
+     "Daniel Gaytan-Villarreal",
+     "Donatella Genovese",
+     "Lino Oscar Gerlach",
+     "Manuel Giffels",
+     "Sabrina Giorgetti",
+     "Maciej Mikolaj Glowacki",
+     "Julia Gonski",
+     "Shitij Govil",
+     "Lindsey Gray",
+     "Eilam Gross",
+     "Andi Gu",
+     "Madhusudan Gujral",
+     "Aarush Gupta",
+     "Bhavya Gupta",
+     "Harshul Gupta",
+     "Rajat Gupta",
+     "Ramya Gurunathan",
+     "Cong Hao",
+     "Ciaran Hasnip",
+     "Benjamin Hawks",
+     "Fabian Helmberger",
+     "Javier Hernandez Nicolau",
+     "James Hirschauer",
+     "Duc Hoang",
+     "Abraham Thomas Holtermann",
+     "Sterre Hoogendoorn",
+     "Eliza Howard",
+     "Shih-Chieh Hsu",
+     "Yu-Hao Hu",
+     "James Ignowski",
+     "Gian Michele Innocenti",
+     "Angelos Ioannou",
+     "Harish Jamakhandi",
+     "Thomas Owen James",
+     "David Jiang",
+     "Chenyang Jin",
+     "Yuheon Joh",
+     "Xiangyang Ju",
+     "Nilotpal Kakati",
+     "Georgia Karagiorgi",
+     "Erik Katsavounidis",
+     "Jan Kieseler",
+     "Dmitry Kondratyev",
+     "Nikos Konstantinidis",
+     "Marius Snella Köppel",
+     "Rachel Kovach-Fuentes",
+     "Steven Krave",
+     "Shiqi Kuang",
+     "Chih-Chun Kuo",
+     "Ka Hei Martin Kwok",
+     "Lauri Laatu",
+     "Bo-Cheng Lai",
+     "Kam Wai Lai",
+     "Jelena Lalic",
+     "Jeremy Lau",
+     "Kibeck Trevin Lee",
+     "Elias Leutgeb",
+     "Pan Li",
+     "Ron Lipton",
+     "Mira Littmann",
+     "Qibin Liu",
+     "Vaibhav Lohia",
+     "Vladimir Loncar",
+     "Karma Luitel",
+     "Wayne Luk",
+     "Zhenghua Ma",
+     "Abdulrahman Mahmoud",
+     "Amit Majumdar",
+     "Petar Maksimovic",
+     "Nicholas Manganelli",
+     "Vittorio Marinozzi",
+     "Paula Martinez Suarez",
+     "Peter Eduard Meiring",
+     "Andres Meza",
+     "Siqi Miao",
+     "Ryan Michaud",
+     "Amitav Mitra",
+     "Jovan Mitrevski",
+     "Jason Mohoney",
+     "Romina Soledad Molina",
+     "John Moon",
+     "Eric Moreno",
+     "Dania Mosuli",
+     "Aishwarya Natarajan",
+     "Mark S. Neubauer",
+     "Stephen Neuendorffer",
+     "Tan Nguyen",
+     "Marc D. Nichitiu",
+     "Aidan Nicholas",
+     "Alisa Nikiforova",
+     "Andrzej Novak",
+     "Noah Paladino",
+     "Benjamin Parpillon",
+     "Joosep Pata",
+     "Jannicke Pearkes",
+     "Kevin Pedro",
+     "Vasilije Perovic",
+     "Vila Andela Petrovic",
+     "Tu Pham",
+     "Maurizio Pierini",
+     "Philip Ploner",
+     "Doru Thom Popovici",
+     "Rose Powers",
+     "Zhiqiang Que",
+     "Adam Quinn",
+     "Benjamin Ramhorst",
+     "Dylan Sheldon Rankin",
+     "Christina Reissel",
+     "Francesco Restuccia",
+     "Benedikt Riedel",
+     "Benjamin Ryan Roberts",
+     "Stephen Roche",
+     "Jack Patrick Rodgers",
+     "Benjamin Rosser",
+     "Leo Rozanov",
+     "T. Konstantin Rusch",
+     "Mehmet Özgür Sahin",
+     "Jean-Baptiste Sauvan",
+     "Ellison Scheuller",
+     "Jeff Schneider",
+     "Matthias Schnepf",
+     "David Schultz",
+     "Sergey Alexander Scoville",
+     "John Shalf",
+     "Aadeesh Sharma",
+     "Danush Shekar",
+     "Timothy Sherwood",
+     "David Shih",
+     "Ricardo Silvestre",
+     "Arnav Chandra Singh",
+     "Pritam Singh",
+     "Rohit Sonker",
+     "Brock Sorenson",
+     "Daniele Spiga",
+     "Maria Spiropulu",
+     "Stoyan Stoynev",
+     "Sioni Paris Summers",
+     "Chang Sun",
+     "Morris Swartz",
+     "Jen Switzer",
+     "Chinar Syal",
+     "Tara Tahseen",
+     "Noam Tal Hod",
+     "Alexander Tapper",
+     "Mahidhar Tatineni",
+     "Kazuhiro Terao",
+     "Adam Thompson",
+     "Amit Ranjan Trivedi",
+     "Ho Fung Tsoi",
+     "Keith Ulmer",
+     "Liv Helen Våge",
+     "Mario Vega",
+     "Pedro Vicente Leitao",
+     "Keerthivasan Vijayakumar",
+     "Mohammad Abrar Wadud",
+     "Grace Wagner",
+     "Matthew R. Walter",
+     "Aaron Wang",
+     "Hershel Weiner",
+     "Benjamin Weiss",
+     "Jason Weitz",
+     "Olivia Weng",
+     "Andrew Whitbeck",
+     "Kyle Woodworth",
+     "Alan Xia",
+     "Bowen Xiao",
+     "Aiken Xie",
+     "Ioannis Xiotidis",
+     "Yue Xu",
+     "Xiaokun Yang",
+     "Susanne F. Yelin",
+     "Deniz Yilmaz",
+     "Kyungseop Yoon",
+     "Tsz Ngong You",
+     "Aaron R. Young",
+     "Rose Yu",
+     "Bakhtiar Zadeh",
+     "Yiyang Zhao",
+     "Zihan Zhao",
+     "Reng Zheng",
+     "Danial Zuberi"
+    ],
+    "published": "2026-12-22T16:52:31Z",
+    "primary": "physics.ins-det",
+    "cats": [
+     "physics.ins-det",
+     "astro-ph.IM",
+     "hep-ex",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.37520",
+    "url": "https://arxiv.org/abs/2612.37520",
+    "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
+    "abstract": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models to data. With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven analyses. We present \\texttt{Auto-PWA}, a goal-driven agentic AI framework in which a large language model (LLM) autonomously performs PWA through an iterative loop of model selection, fitting, and physics validation. A deterministic gate enforces the symmetries and conservation laws for each proposed model and supplies guidance from a knowledge base, while a persistent memory maintains the analysis status across successive rounds. In three blind truth level channels of increasing complexity, \\texttt{Auto-PWA} reconstructs the correct partial wave models from an empty configuration without human intervention. A controlled comparison shows that both the knowledge base guidance and the memory contribute to reliable autonomous model selection. \\texttt{Auto-PWA} thus bridges the capability gap between a general-purpose LLM and the specialised task of PWA, providing an approach to accelerating data analyses.",
+    "authors": [
+     "Benhou Xiang",
+     "Shuangshi Fang",
+     "Beijiang Liu"
+    ],
+    "published": "2026-12-22T17:20:34Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "hep-ex"
+    ],
+    "topics": [
+     "spectroscopy",
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.35603",
+    "url": "https://arxiv.org/abs/2612.35603",
+    "title": "Improving searches for off-axis beam-produced dark matter at ICARUS",
+    "abstract": "We study the production and detection of light, sub-GeV dark matter in neutrino facilities, with a particular emphasis on the ICARUS detector situated in Fermilab's NuMI beamline. We highlight a number of improvements to previous analyses, in light of background neutrino/electron scattering events. Additionally, we consider alternative dark-sector models to previous considerations, including the standard dark-photon mediated scenario as well as an electrophilic gauge boson model. In both cases, we consider standard production mechanisms (light meson decay) as well as secondary production through electromagnetic showers (electron/positron bremsstrahlung as well as resonant annihilation producing the mediator particle). The different models yield different production distributions, enabling ICARUS to target different signal classes in order to optimize its sensitivity. Most notably, the fact that ICARUS sits off-axis in the NuMI beamline allows it to leverage precision angular reconstruction to better separate the signatures of dark matter scattering with electrons from those of neutrino/electron scattering backgrounds. Using a gradient-boosted decision tree (GBDT) to best separate signal from background, we find that with modest exposure, ICARUS has world-leading sensitivity to both the dark-photon- and electrophilic-mediated dark-matter scenarios, competitive with the NA64 experiment. Both the GBDT separation and the consideration of electromagnetic production are critical in ICARUS reaching such strong sensitivity.",
+    "authors": [
+     "Lua F. T. Airoldi",
+     "Kevin J. Kelly",
+     "Pedro A. N. Machado",
+     "Kiet Nguyen",
+     "Renata Zukanovich Funchal"
+    ],
+    "published": "2026-12-21T19:00:01Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.35622",
+    "url": "https://arxiv.org/abs/2612.35622",
+    "title": "PRAXIS: PRocess-Aware eXploration In SMEFT",
+    "abstract": "Effective field theory (EFT)-based approaches to constrain physics beyond the Standard Model (BSM) have been adopted widely in recent years. Among such EFT approaches, the phenomenological deployment of the Standard Model EFT (SMEFT) has been complicated by the large number of operators and the challenging question of which SMEFT-mediated interactions a given measurement is actually able to probe. We confront this question by direct calculation, introducing PRAXIS, a process-aware framework which steers MadGraph5_aMC@NLO and SMEFTsim to determine, coefficient-by-coefficient, whether a dimension-6 operator interferes with the SM at $O(Λ^{-2})$ for a specified process and consistent set of theory assumptions. We illustrate our approach in a phenomenological study, applying PRAXIS to twelve hadronic processes and to $e^+e^- \\to μ^+μ^-$ over the 60 CP-even Warsaw-basis coefficients of the $U(3)^5$-symmetric SMEFT; we find that the operator basis separates into those which interfere in the massless limit, those admitted only through fermion-mass and Yukawa effects, and those absent at this order; e.g., the reachable set for neutral-current Drell-Yan grows from 17 to 31 operators once masses are restored. We further show that the hierarchy among reachable operators is a property of the observable rather than of the operator, and that the computed responses satisfy exact relations fixed by the electroweak input scheme. Finally, we illustrate the use of PRAXIS as a preprocessing layer for likelihood analyses of the kind arising in agentic workflows, and compare against a frontier language model.",
+    "authors": [
+     "Brandon Kriesten",
+     "T. J. Hobbs"
+    ],
+    "published": "2026-12-21T19:00:03Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-th"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.36955",
+    "url": "https://arxiv.org/abs/2612.36955",
+    "title": "Quantifying the Impact of Birefringence on Radio-Based In-Ice Neutrino Detectors",
+    "abstract": "Polar ice is the detector medium of choice for several current and future radio-based neutrino detectors. To understand and interpret the signals measured by their antennas, the glacial ice through which the radio waves propagate for several kilometers must be modeled with sufficient precision. Due to gravitational pressure and glacial ice flow, South Polar ice is an anisotropic medium, i.e., the refractive index has a small directional dependency. This alters radio signals traversing it by changing their polarization and introducing a time shift. For the first time, we quantify the impact on the ability to reconstruct the neutrino's energy and direction. We find that these birefringence effects can be learned by a deep-learning model used to reconstruct neutrino properties, achieving energy and direction resolution similar to or better than that of previous studies that ignored birefringence. Furthermore, the sensitivity of radio detectors is impacted by birefringence in a small but non-negligible way, by reducing the amount of detectable neutrino interactions by up to 5\\% when the trigger is based on a vertically polarized antenna but increasing the detection rate by up to 10\\% when the trigger is based on a horizontally polarized antenna.",
+    "authors": [
+     "Nils Heyer",
+     "Christian Glaser"
+    ],
+    "published": "2026-12-22T12:53:30Z",
+    "primary": "astro-ph.IM",
+    "cats": [
+     "astro-ph.IM",
+     "hep-ph"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.37540",
+    "url": "https://arxiv.org/abs/2612.37540",
+    "title": "Beyond class labels: Rich generator supervision for collider foundation models",
+    "abstract": "Accumulating evidence has established supervised pretraining as a powerful strategy for collider foundation models, yet generator-level information is typically exploited only through discrete class labels. We introduce Sophon++, an extension of the jet foundation model Sophon that combines classification with label-aware contrastive matching between reconstructed jets and their generator-level particle descriptions. We establish a likelihood-ratio connection between contrastive matching and supervised classification, and verify its implications for jet tagging. Pretrained on JetClass-II, Sophon++ retains the original tagging performance while making intra-class physics information more accessible from frozen representations and improving sensitivity in an idealized weakly supervised anomaly search. We further outline a unified pretraining framework for classification and likelihood-based regression, suggesting a broader role for rich generator supervision in collider foundation models.",
+    "authors": [
+     "Zixun Kou",
+     "Qiang Li",
+     "Congqiao Li"
+    ],
+    "published": "2026-12-22T17:30:16Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex",
+     "hep-ph",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.37673",
+    "url": "https://arxiv.org/abs/2612.37673",
+    "title": "Neural-Network Parametrisations of the $e^+e^- \\to$ Hadrons Cross-Sections for Data-Driven Evaluations of the Hadronic Vacuum Polarization",
+    "abstract": "Precise knowledge of the $e^+e^- \\to$ Hadrons cross-sections, and especially the $π^+π^-$ channel that dominates in the low-energy region, is required for data-driven evaluations of the Hadronic-Vacuum-Polarization (HVP) contribution to the muon anomalous magnetic moment. We present a Neural Network parametrisation for hadronic cross-sections (NNxsec), a flexible data-driven description of scan and binned measurements that retains their published covariance information, and apply it to the $π^+π^-$ channel. A three-level closure programme validates the method: repeated pseudo-experiments give a $(-0.03\\pm0.02)$% mean integral bias with a 0.21% standard deviation, and the NN-replica uncertainties are statistically calibrated. The NN is trained on each data set independently, as well as in a global fit to all measurements. As an example, in the energy range between 0.3 and 1.8 GeV, rescaling the uncertainties to account for local tensions among data sets, the leading-order contribution $a_μ^{ππ,\\mathrm{LO}}$ is determined with an uncertainty of $1.53\\times10^{-10}$ by the global fit and of $2.67\\times10^{-10}$ by a combination of the single-experiment fits, performed locally in energy. The two results differ by $(1.40\\pm2.51)\\times10^{-10}$, where the uncertainty of the difference accounts for their correlations. Removing the CMD-3 or the KLOE data shifts the result by $-11.5$ and $+4.6\\times10^{-10}$ for the global fit, and by $-5.6$ and $+3.2\\times10^{-10}$ for the combination of the single-experiment fits, respectively.",
+    "authors": [
+     "Andrés Pinto",
+     "Bogdan Malaescu"
+    ],
+    "published": "2026-12-22T18:35:56Z",
+    "primary": "physics.data-an",
+    "cats": [
+     "physics.data-an",
+     "hep-ph"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2612.35789",
+    "url": "https://arxiv.org/abs/2612.35789",
+    "title": "Deconstructing Time-Series Foundation Model: From Architecture to Attribution",
+    "abstract": "Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute to their performance and on which tasks. This work investigates how the tokenizer, the Transformer block with its position encoding, the attention support across channels, the pretraining objective, and the synthetic data generator affect a simple patch Transformer pretrained under a single recipe. These design components are varied progressively under a fixed compute budget. Each model is evaluated as a zero-shot forecaster and, with its encoder frozen, on classification, anomaly detection, and long horizon forecasting. The results show that the design components that shape the frozen embeddings differ from those that shape zero-shot forecasting. Some convolutional tokenizers and a latent prediction term in the style of I-JEPA improve classification and anomaly detection but increase the zero- shot error, the position encoding mainly affects zero-shot forecasting and depends on the tokenizer, and factored attention across channels and the alternative synthetic generators change the scores only marginally. These findings indicate that the benefit of a design component depends on the task for which the model is used",
+    "authors": [
+     "Gerardo Pastrana",
+     "Anoushka Vyas",
+     "Sina Khoshfetrat Pakazad",
+     "Henrik Ohlsson"
+    ],
+    "published": "2026-12-21T20:15:23Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35839",
+    "url": "https://arxiv.org/abs/2612.35839",
+    "title": "ScorePlace: Physical-Feedback Score-Based Diffusion for Timing-Aware Chip Placement",
+    "abstract": "Diffusion-based generative placers take circuit graphs as input and learn the distribution of placement solutions for each circuit. A single learned generative placer can produce diverse layouts and generalize to circuits unseen during training. Existing methods construct these distributions from offline synthetic datasets generated by optimizing proxy objectives such as compactness and wirelength. However, recent benchmarks show that these proxies correlate weakly with timing after routing. This paper proposes ScorePlace, which learns a generative placement distribution from measured timing feedback without external training data. ScorePlace generates its own candidates, uses inexpensive macro-level features to allocate a fixed post-global-routing evaluation budget, and weights these candidates according to Pareto dominance and diversity across measured routed timing, wirelength, and congestion. A score-based diffusion model then learns from the resulting feedback-weighted archive. Once trained, the same model can generate macro placements for unseen circuits or refine macro outputs from existing placers without retraining. On six ChiPBench designs held out from training, ScorePlace achieves the best mean post-route worst negative slack on four designs and total negative slack on five among all evaluated methods. ScorePlace also improves both metrics on all four unseen ICCAD2015 circuits when it refines analytical placements.",
+    "authors": [
+     "Ruogu Chen",
+     "Jie Han"
+    ],
+    "published": "2026-12-21T20:53:46Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AR"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35952",
+    "url": "https://arxiv.org/abs/2612.35952",
+    "title": "Geometric Deep Learning for Molecular Modelling and Design",
+    "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
+    "authors": [
+     "Chaitanya K. Joshi"
+    ],
+    "published": "2026-12-21T22:32:58Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.36351",
+    "url": "https://arxiv.org/abs/2612.36351",
+    "title": "Elastic Rank Allocation for Fine-Grained Quality-Latency Control in Diffusion Transformers",
+    "abstract": "Advances in flow matching and distillation have enabled modern diffusion models to generate high-quality outputs with fewer sampling steps. With fewer steps, however, changing the step count by one alters a larger fraction of per-request computation, making step-count-based quality-latency control increasingly coarse. We propose ElasticRank, which enables fine-grained quality-latency control by adapting ranks across modules and sampling steps. ElasticRank employs activation-whitened singular value decomposition to construct nested low-rank approximations, allowing rank configurations to be switched across requests or within a sampling trajectory without additional factor transfers. Under a measured-latency budget, ElasticRank jointly allocates ranks across modules and sampling steps to minimize a proxy for trajectory error. We further establish a bound on the optimality gap of the resulting rank allocation with respect to this proxy. Experiments on FLUX.1-dev demonstrate that ElasticRank achieves a superior quality-latency trade-off compared with step-count-only control.",
+    "authors": [
+     "Sihyeon Ha",
+     "Yo-Seb Jeon"
+    ],
+    "published": "2026-12-22T06:08:23Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CV"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.36502",
+    "url": "https://arxiv.org/abs/2612.36502",
+    "title": "FlowMoG: Fine-Scale Likelihood Calibration of Normalizing Flows for Unified Industrial Anomaly Detection",
+    "abstract": "Unified industrial anomaly detection requires one model to distinguish defects from normal variation across multiple product categories. Small defects are particularly challenging because they may occupy only a few feature-map locations. We introduce FlowMoG, a normalizing-flow detector that combines hierarchical mixture-of-Gaussians modeling with fine-scale calibration of likelihood-derived anomaly scores. Building on HGAD, FlowMoG uses a compact residual coupling network, an image-reduced likelihood penalty, and product-conditioned rank calibration of local negative log-likelihoods. At inference, the model estimates the product identity and integrates calibrated evidence across feature resolutions. On BTAD, FlowMoG achieves 96.73 +/- 0.21% image AUROC, 97.73 +/- 0.06% pixel AUROC, and 88.45 +/- 0.14% area under the per-region overlap curve (AUPRO) over five seeds, with 65% fewer trainable flow and prior parameters than HGAD. Relative to HGAD selected using synthetic defects on validation images (HGAD-Syn), macro image AUROC increases by 2.10 percentage points (paired 95% confidence interval: 1.14-3.06). The largest gain occurs on product 02, where image AUROC increases from 85.31% to 91.94% and AUPRO from 65.20% to 77.69%. Exchanging scoring rules without retraining reverses the relative performance of the two models: FlowMoG leads HGAD-Syn by 3.62 percentage points under calibrated scoring but trails it by 2.81 points under likelihood-entropy scoring, a 6.43-point interaction contrast. Reducing input resolution from 1024 to 256 pixels lowers AUPRO by 19.78 points, whereas the tested changes in coupling capacity have comparatively small effects on image AUROC. A modified FlowMoG configuration on VisA does not improve on HGAD-Syn. These results identify scoring-rule choice and spatial sampling as consequential factors in the evaluated BTAD setting.",
+    "authors": [
+     "Morteza Mahvelatishamsabadi",
+     "Alireza Mahvelati Shamsabadi",
+     "Sudong Lee"
+    ],
+    "published": "2026-12-22T08:01:27Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.36762",
+    "url": "https://arxiv.org/abs/2612.36762",
+    "title": "Conformal Prediction for Multivariate Time Series over Graphs",
+    "abstract": "Conformal prediction (CP) is a model-free uncertainty quantification framework that produces prediction regions with guaranteed coverage. In this work, we study CP in forecasting tasks for multivariate time series over graphs. We propose new graph-aware non-conformity scores whose ellipsoidal shape is estimated from fewer residuals than nodes via graph regularization. The shape regularization is viewed as averaging over graph-informed additive and multiplicative random perturbations of the prediction residuals. Additive perturbations, which correspond to graph filtering of the prediction residuals, shrink the shape toward a graph prior, whereas multiplicative perturbations preserve correlations between nearby nodes and attenuate those between distant ones. We use the resulting scores in two novel conformal procedures. A sliding-window scheme recomputes the prediction region from a window of the most recent residuals. We establish its finite-sample coverage under $m$-dependent residuals and show that the graph reduces the variance of the estimated shape. An online algorithm recursively updates the region with every new residual and provably yields long-run coverage for arbitrary residual sequences. We reveal the key role of the graph in maintaining a well-conditioned shape and in shortening the memory needed to track distributional drift. Experiments on synthetic and real-world graph time series show reductions of up to $45\\%$ in per-dimension volume relative to graph-agnostic baselines, at comparable empirical coverage.",
+    "authors": [
+     "Sonakshi Dua",
+     "Sundeep Prabhakar Chepuri",
+     "Gonzalo Mateos"
+    ],
+    "published": "2026-12-22T10:51:41Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.37480",
+    "url": "https://arxiv.org/abs/2612.37480",
+    "title": "Non-parametric diffusion models for proteins",
+    "abstract": "Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting for non-parametric generation: recurring local geometry in proteins can guide denoising across scales without copying training structures. We introduce OracleDiff, a family of protein diffusion models that constructs an approximate denoiser from known structures. At each step, OracleDiff retrieves and averages fragments across unrelated proteins to assemble new structures. Without training, OracleDiff generates designable, novel, and diverse backbones competitive with trained models, while sampling a chain takes seconds on a CPU. The same framework extends without retraining to motif scaffolding, unseen topologies from sketches, and all-atom sequence and side-chain design. Explicit retrieval also yields approximate likelihoods and energies for ranking structures and sequences. Generating directly from data also provides an interpretable probe of protein space, showing where retrieval memorizes training structures and where it generalizes.",
+    "authors": [
+     "Wujie Wang",
+     "Junhao Xiong",
+     "Liam Bai",
+     "Rian Kormos",
+     "John Ingraham",
+     "Gevorg Grigoryan"
+    ],
+    "published": "2026-12-22T17:00:00Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "q-bio.BM",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.35662",
+    "url": "https://arxiv.org/abs/2612.35662",
+    "title": "Online Conformal Risk Control with Regret Guarantees via Constrained Online Optimization",
+    "abstract": "We study online decision-making under conformal risk constraints, where decisions must remain safe despite potentially adversarial distribution shift. Existing online conformal prediction and online conformal risk control methods provide long-run guarantees on miscoverage or a safety loss, but generally do not account for the quality of the decisions used to achieve them. We introduce an explicit objective for decision quality and characterize performance by regret on this objective, which we call decision regret. Our key perspective is to optimize decision quality while treating risk control as a constraint, connecting online conformal risk control to constrained online optimization and yielding simultaneous sublinear decision regret and long-run safety guarantees for convex decision and safety losses. We further develop algorithms for monotone, potentially discontinuous safety losses, including indicator-type losses common in conformal prediction, and show that the resulting decision-regret and safety guarantees extend to optimized certainty equivalent risk measures such as conditional value-at-risk (CVaR). Experiments across several online decision-making tasks show that explicitly optimizing decision quality can substantially reduce cost while maintaining long-run risk control.",
+    "authors": [
+     "Christopher Yeh",
+     "Natalia Zhang",
+     "Yisong Yue",
+     "Adam Wierman"
+    ],
+    "published": "2026-12-21T19:01:56Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35705",
+    "url": "https://arxiv.org/abs/2612.35705",
+    "title": "Learning to Warm-Start the Network Pricing Problem",
+    "abstract": "The Network Pricing Problem (NPP) is a bilevel problem in which a leader sets tolls on some arcs of a network and users respond by taking shortest paths. Exact mixed-integer linear programming (MILP) formulations become slow on large networks, and local search depends strongly on where it starts. Because operators often solve similar NPP instances repeatedly, we propose to learn good starting points from previously solved instances. An ensemble of graph neural networks, trained on solutions produced by heuristics, predicts toll vectors for a new instance. A breakpoint coordinate search then refines these predictions, evaluating each candidate with the exact response of the users. On 200 public benchmark instances, under a 60-second budget that includes inference, the learned starting points reach 93.5% of the best-known revenue, 1.5 percentage points above the best method without learning. This gain grows to 3.2 and 3.6 points on two classes of larger networks unseen during training, one of which has a topology absent from the training data, and all three gains are statistically significant. We also find that cheap heuristic labels train better starting points than time-limited MILP labels, and that high-revenue toll vectors are usually concentrated in a single region, so a point regressor is sufficient.",
+    "authors": [
+     "Nazim Abdeerhmane Aouni"
+    ],
+    "published": "2026-12-21T19:24:44Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.OC"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35715",
+    "url": "https://arxiv.org/abs/2612.35715",
+    "title": "HAMP: Hessian Aware Automatic Mixed Precision QAT for Resource Constrained AI Systems",
+    "abstract": "Resource constrained AI Systems require aggressive model compression while preserving accuracy. Existing quantization methods are ill suited for this setting. Post Training Quantization (PTQ) fails on small, domain-specific datasets which are prevalent in microcontroller (MCUs) applications. Uniform Quantization Aware Training (QAT) assigns identical bitwidths to all layers regardless of sensitivity. This causes catastrophic accuracy loss on regression tasks and models are not compressed as they could have been. We present HAMP, a fully automatic, deterministic, Hessian aware mixed precision QAT pipeline that assigns hardware constrained bitwidths per layer. It uses a greedy algorithm and automatically selects the target average bitwidth using a binary search over calibration runs. On a regression task, HAMP recovers model performance where uniform 8-bit QAT fails completely (R$^2$: -172 to 0.99). It also achieves 1.03x-1.73x faster inference over uniform 8-bit QAT and 1.3x-5.5x SRAM reduction over float32 baselines for classification datasets. It is validated across 23 datasets spanning classification, regression, anomaly detection and forecasting on commercially available MCU devices. It is also benchmarked at MLPerf Tiny benchmark datasets.",
+    "authors": [
+     "Abhijeet Manoj Pal",
+     "Adithya Thonse",
+     "Manu Mathew"
+    ],
+    "published": "2026-12-21T19:29:28Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AR"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35743",
+    "url": "https://arxiv.org/abs/2612.35743",
+    "title": "ARVA: Evaluating Geographic Robustness in Earth-Observation Foundation Models for Agricultural Deployment",
+    "abstract": "Earth-observation foundation models (EOFMs) are commonly evaluated with lightweight probes over frozen representations. Their geographic generalization is typically summarized by a single in-distribution to out-of-distribution (ID-OOD) gap, from a probe trained on source regions and tested on a held-out region. This gap depends on evaluation design and cannot tell deployers how to recover from a transfer failure. We introduce ARVA (Agricultural Robustness across Varied Areas), a protocol that scores probes on the same target-region test examples under three label scenarios: source labels only, a fixed budget mixing source and target labels, and target labels only. It also varies how held-out regions are defined, reports every region, and compares each EOFM representation with raw satellite inputs. We show that the ID-OOD gap misses key aspects of what a deployer needs. Target-region labels improve every setting, and replacing a quarter of a fixed label budget with them gains 1.6-14.8 points on four benchmarks and 7.1-17.7 on a fifth. The ID-OOD gap only partly predicts these gains. Beyond labels, the split definition moves scores by up to 20 points, benchmark averages hide near-zero regional performance, and learned representations do not consistently outperform raw inputs. We release ARVA's splits, cached embeddings, and evaluation harness.",
+    "authors": [
+     "Akshith Garapati",
+     "Rajiv Ranjan",
+     "Dharmendra Saraswat",
+     "David I. Inouye"
+    ],
+    "published": "2026-12-21T19:48:52Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CV"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35751",
+    "url": "https://arxiv.org/abs/2612.35751",
+    "title": "Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning",
+    "abstract": "Many real-world systems are inherently relational. Graph neural networks (GNNs) exploit these relationships to improve predictive utility, but their message-passing operations introduce dependencies that make formal verification computationally expensive or even infeasible. Conversely, conventional multilayer perceptrons (MLPs) are generally easier to verify but sacrifice predictive utility by ignoring graph structure. In this work, we investigate whether graph-informed MLPs can provide a favorable balance by retaining relational information without requiring message passing in the learned prediction architecture. We examine two complementary approaches: (i) GNN-to-MLP knowledge distillation, which transfers graph-informed knowledge through training, and (ii) graph feature precomputation, which decouples graph aggregation from learned nonlinear transformations. For the latter, we develop an exact projection-composition formulation that enables formal verification against perturbations of the original node features. Using CORA, we systematically evaluate predictive utility, certified robustness, and verification efficiency across five graph-learning benchmarks. Graph feature precomputation can substantially improve predictive utility while retaining efficient verification under localized perturbations. On CiteSeer, for example, SIGN achieves 71.8\\% accuracy with a 96.0\\% certified rate, compared with 55.2\\% accuracy for a conventional MLP. However, knowledge distillation provides substantial predictive improvements on four of the five benchmarks but yields lower certified rates than conventional MLPs at $\\varepsilon=0.01$, while all-node perturbations reveal significant verification challenges for SIGN arising from input dimensionality. These findings demonstrate that the benefits depend on how relational information is incorporated and the perturbations being verified.",
+    "authors": [
+     "Qinwen Ge",
+     "Ping He",
+     "Anne Tumlin",
+     "Soheil Kolouri",
+     "Taylor Johnson",
+     "Tyler Derr"
+    ],
+    "published": "2026-12-21T19:55:18Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.LO"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35760",
+    "url": "https://arxiv.org/abs/2612.35760",
+    "title": "Evolutionary Search for Epistatic Circuits in LLMs",
+    "abstract": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models. Attribution-based circuit discovery scores each edge while the model is largely intact, then assembles a circuit from the highest-scoring edges. However, an edge's importance can change substantially once other edges are removed. Such interactions call for evaluating each circuit as a whole, yet the space of candidate subgraphs is too vast to search exhaustively. We find that exhaustive search is unnecessary: the circuit fitness landscape is structured enough for local search to succeed. Our method, attribution-guided evolutionary search (AES), refines attribution-derived circuits under a fixed edge budget through simple edge swaps, or mutations. Across all nine model-task pairs we test from the Mechanistic Interpretability Benchmark (MIB), AES achieves the lowest circuit-model distance (CMD) of the compared methods, tied with EAP-IG in three, while remaining robust to unseen prompt templates and name orderings. On indirect object identification (IOI) in Qwen-2.5, AES raises held-out faithfulness from 0.33 to 0.83 while retaining only 0.1% of the model's edges, and independent runs uncover distinct, comparably faithful circuits. Using this circuit as a case study, we find two things. First, mutations are epistatic: a swap that improves a circuit late in search can worsen it at the start, so scoring edges in isolation can mislead. Second, independent attribution-derived circuits lie on a slope leading to a common basin of high faithfulness, where diverse solutions are linked by near-neutral paths. These results provide an evolutionary framework for understanding how faithful circuits are organized within a model.",
+    "authors": [
+     "Aviral Chawla",
+     "Giorgio Boccarella",
+     "Juniper Lovato"
+    ],
+    "published": "2026-12-21T19:59:51Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CL",
+     "cs.NE"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35855",
+    "url": "https://arxiv.org/abs/2612.35855",
+    "title": "Arrow Flow Matching for Reaction Mechanisms",
+    "abstract": "Chemists explain a reaction by drawing arrows. Each arrow moves one pair of valence electrons, and an elementary step made of such arrows creates no atom and no electron. We propose a generative model of these arrows. Its state is an integer bond--electron matrix, and its dynamics is a Markov chain trained by discrete flow matching. The central design choice is the elementary event, the change that one update of the chain applies to the state. The common choice is an edit of one entry of the matrix. We prove that a model which draws every entry independently conserves the electron count exactly only if it is deterministic in every entry. Arrow Flow Matching instead takes as its elementary event one move from a four-element alphabet, the matrix form of an arrow that chemists draw. Every move leaves the electron count unchanged, and the chain may stop only where a table of valid per-atom states allows it. Conservation therefore reduces to an algebraic identity and validity to a lookup on one softmax class, and both hold with probability one. As every update is an arrow, the trajectory of the model reads as a mechanism that a chemist can inspect. These guarantees cost almost no accuracy. Arrow Flow Matching and our entrywise model are more accurate than every earlier model we retrain. Arrow Flow Matching is as accurate as the entrywise model, which needs a filter, resampling and several times the network evaluations to be as valid. Every candidate of Arrow Flow Matching conserves, so its pathway search never expands a broken intermediate and solves the most pathways within a small budget of expansions.",
+    "authors": [
+     "Milan Papež",
+     "Vítězslav Šimek",
+     "Filip Uhlík",
+     "Václav Šmídl",
+     "Tomáš Pevný"
+    ],
+    "published": "2026-12-21T21:06:51Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.35909",
+    "url": "https://arxiv.org/abs/2612.35909",
+    "title": "On the Robustness of Geometric Graph Neural Networks to Manifold Perturbations",
+    "abstract": "When graph neural networks (GNNs) are trained on graphs built from embeddings of manifold-valued data, the graph operator is tied to the data itself, so that perturbing a handful of embeddings can reshape every edge of the underlying kernel. Whether this fragility propagates to the output of the trained GNN is the question we address in this paper. Starting from a perturbation model at the level of the embeddings, we derive deterministic, expected, and high-probability bounds on the induced Gaussian-kernel deviation, and propagate them through a GNN to obtain an end-to-end output-stability guarantee that makes explicit the roles of the kernel bandwidth, the embedding geometry, the perturbation energy, the sample size, and the network amplification factor. Across four image-classification benchmarks, the resulting bounds predict, both in shape and in relative magnitude, the output deviations we observe in practice.",
+    "authors": [
+     "Caio F. Deberaldini Netto",
+     "Joshua Brown",
+     "Luana Ruiz"
+    ],
+    "published": "2026-12-21T21:56:08Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "eess.SP"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2612.35868",
+    "url": "https://arxiv.org/abs/2612.35868",
+    "title": "Exploring multicellular regulatory networks with a multi-agent AI system",
+    "abstract": "Identifying ligand--receptor interactions that drive pathogenic cell states can reveal targets for therapeutic intervention. Yet linking intercellular signals to downstream transcriptional programs remains challenging: it requires both single-cell spatial resolution and transcriptome-wide coverage from scRNA-seq and imaging-based spatial transcriptomics but imputation results varies across methods, statistical models with different inductive bias and assumpations often disagree, and running multiple pipelines and evaluating their predictions against existing database and literature remain labor-intensive. Here we present MCRN-agent, a multi-agent framework for exploring multicellular regulatory networks through a graphical interface and natural-language queries. Given paired imaging-based spatial transcriptomics and single-cell RNA sequencing data, MCRN-agent prioritizes LR interactions by consensus across imputation methods and spatial signaling models, then integrates evidence from 12 curated resources and the literature through large language model reasoning. In breast cancer and Alzheimer's disease, MCRN-agent identified LR interactions significantly associated with \\textit{MRC1} expression in tumor-associated macrophages and microglial immune activation, respectively, with support across imputation methods and statistical models, databases and published studies. MCRN-agent enables systematic exploration of multicellular regulatory networks and prioritization of signaling interactions for experimental investigation.",
+    "authors": [
+     "Xiao Xiao",
+     "Jiashu He",
+     "Sizhuang He",
+     "Shiyang Zhang"
+    ],
+    "published": "2026-12-21T21:18:32Z",
+    "primary": "q-bio.QM",
+    "cats": [
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.35952",
+    "url": "https://arxiv.org/abs/2612.35952",
+    "title": "Geometric Deep Learning for Molecular Modelling and Design",
+    "abstract": "Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
+    "authors": [
+     "Chaitanya K. Joshi"
+    ],
+    "published": "2026-12-21T22:32:58Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.36167",
+    "url": "https://arxiv.org/abs/2612.36167",
+    "title": "Inductive Biases in Natural Systems",
+    "abstract": "Contemporary AI has achieved remarkable progress through scale and empirical trial and error, yet this paradigm leaves models to learn computational solutions from scratch for problems that evolution has already solved. Natural intelligence takes a different path, distilling evolutionary adaptations into genetically encoded inductive biases that shape neural architecture and guide experience-dependent learning. Here, I examine four biological forms of inductive bias and their implications for artificial systems: (1) modular organization that partitions computation into specialized subsystems; (2) sensory pathways that compress and encode behaviorally relevant signals; (3) local and long-range connectivity that organizes spatial maps and routes information to downstream task-specific systems; and (4) developmental trajectories that progressively sequence inputs and learning objectives. While scale remains central to contemporary AI, diminishing returns, data-limited domains, and pressures for efficiency and generalization are pushing the field toward biologically aligned designs. Accelerating this convergence with theory-driven inductive biases grounded in neuroscience, cognitive science, and classical AI offers a way to shortcut evolution, providing a stronger foundation on which learning and scale can build.",
+    "authors": [
+     "Michael J. Tarr"
+    ],
+    "published": "2026-12-22T02:57:55Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.CV",
+     "cs.LG",
+     "q-bio.NC"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.36282",
+    "url": "https://arxiv.org/abs/2612.36282",
+    "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
+    "abstract": "Machine learning approaches to oligonucleotide design typically predict activity from predefined molecular representations, leaving much of the biological context of the RNA target outside the representation-learning problem. We introduce OligoBench, a framework for benchmarking whether general-purpose foundation models can autonomously discover biologically informative features for oligonucleotide design. Rather than predicting activity directly, models receive an oligonucleotide and its complete target transcript, without the binding site or activity label, and return executable feature functions evaluated through fixed downstream predictors. Across four activity datasets spanning antisense oligonucleotides (ASOs) and siRNAs, foundation models from multiple model families consistently improve over oligonucleotide-only baselines. The models recover relevant target context, construct distinct representations, and produce clear differences in predictive gains across model families and datasets. OligoBench provides a reusable benchmarking framework for comparing biological feature-discovery capabilities across foundation models and for extending evaluation to new model generations, RNA-targeting modalities, datasets, and prediction endpoints. Fully reproducible code for running the experiments, and for evaluating any new model in the same harness, is available at https://github.com/CollageBio/OligoBench.",
+    "authors": [
+     "Pedram Hosseini",
+     "Alexander J. Kral",
+     "Poorya Hosseini"
+    ],
+    "published": "2026-12-22T05:01:23Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.LG",
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.36468",
+    "url": "https://arxiv.org/abs/2612.36468",
+    "title": "FreeDIA: Search-Free Pretraining for DIA De Novo Peptide Sequencing",
+    "abstract": "De novo peptide sequencing reconstructs peptide sequences directly from tandem mass spectra without relying on a reference database search. However, sequencing from data-independent acquisition (DIA) spectra is challenging because peaks from multiple co-isolated precursors and background signals are mixed within the same spectrum. Existing DIA de novo methods often use search-dependent supervision based on database-identified peptides, limiting the use of unidentified DIA data for representation learning. We introduce FreeDIA, a search-free pretraining framework that learns precursor-fragment attribution from sequence-independent chromatographic supervision. Instead of using rule-based assignments as hard filters, FreeDIA uses them as supervision while retaining the complete observed spectrum, jointly learning denoising and deconvolution and transferring precursor-specific fragment evidence to peptide decoding. Across two datasets, FreeDIA achieves strong performance under both unseen-peptide and sample-holdout evaluations, with state-of-the-art generalization to unseen peptide sequences. Further analyses show that the learned attribution captures precursor-specific and graded spectral evidence beyond binary assignments, while ablation studies confirm the complementary roles of pretraining and reranking. These results highlight search-free spectral pretraining as an effective way to exploit DIA data without requiring peptide identifications during pretraining. Our code is available at https://github.com/dmis-lab/FreeDIA .",
+    "authors": [
+     "Seungheun Baek",
+     "Eunha Lee",
+     "Yan Ting Chok",
+     "Jaewoo Kang"
+    ],
+    "published": "2026-12-22T07:42:09Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.36853",
+    "url": "https://arxiv.org/abs/2612.36853",
+    "title": "Scaling Hessian Interatomic Potentials via Self-Distillation",
+    "abstract": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Yet no method combines accuracy, speed, and chemical breadth. Semiempirical methods are fast yet inaccurate, whereas automatic differentiation of foundation potentials reaches density functional theory (DFT) accuracy but scales poorly with system size. Prior Hessian Interatomic Potentials (HIP) provide speed, yet cover only small neutral organics due to the prohibitive cost of generating DFT Hessians at scale. We find that potentials trained only on energies and forces already yield Hessians more accurate than semiempirical and low-cost DFT methods, so existing potentials can supply both representations and training labels. We present HIP-UMA and HIP-Orb, which attach equivariant Hessian heads to frozen UMA and OrbMol backbones without altering energies or forces. To achieve broad chemical coverage, we pretrain on 11 million Hessians generated by automatic differentiation. Fine-tuning on a few thousand DFT Hessians further reduces error below automatic differentiation. The resulting HIP models run over 1,000x faster than automatic differentiation at 350 atoms, scale past 100,000 atoms on one GPU, cut reaction discovery from hours to minutes, and enable second-order protein relaxation and normal-mode analysis where force differentiation runs out of memory. We release all weights, datasets, and code.",
+    "authors": [
+     "Andreas Burger",
+     "Nikolaj Rønne",
+     "Luca Thiede",
+     "Austin H. Cheng",
+     "Abdulrahman Aldossary",
+     "Nandita Vijaykumar",
+     "Varinia Bernales",
+     "Arghya Bhowmik",
+     "Tejs Vegge",
+     "Alán Aspuru-Guzik"
+    ],
+    "published": "2026-12-22T11:46:00Z",
+    "primary": "physics.chem-ph",
+    "cats": [
+     "physics.chem-ph",
+     "cs.LG",
+     "physics.comp-ph"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.37480",
+    "url": "https://arxiv.org/abs/2612.37480",
+    "title": "Non-parametric diffusion models for proteins",
+    "abstract": "Most modern generative protein design methods rely on neural networks. Can new proteins instead be generated directly from data? Diffusion models offer a natural setting for non-parametric generation: recurring local geometry in proteins can guide denoising across scales without copying training structures. We introduce OracleDiff, a family of protein diffusion models that constructs an approximate denoiser from known structures. At each step, OracleDiff retrieves and averages fragments across unrelated proteins to assemble new structures. Without training, OracleDiff generates designable, novel, and diverse backbones competitive with trained models, while sampling a chain takes seconds on a CPU. The same framework extends without retraining to motif scaffolding, unseen topologies from sketches, and all-atom sequence and side-chain design. Explicit retrieval also yields approximate likelihoods and energies for ranking structures and sequences. Generating directly from data also provides an interpretable probe of protein space, showing where retrieval memorizes training structures and where it generalizes.",
+    "authors": [
+     "Wujie Wang",
+     "Junhao Xiong",
+     "Liam Bai",
+     "Rian Kormos",
+     "John Ingraham",
+     "Gevorg Grigoryan"
+    ],
+    "published": "2026-12-22T17:00:00Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "q-bio.BM",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
