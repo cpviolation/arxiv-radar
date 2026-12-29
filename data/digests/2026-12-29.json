@@ -1,0 +1,960 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-29T14:58+00:00",
+ "window": [
+  "2026-12-27T14:58+00:00",
+  "2026-12-29T14:58+00:00"
+ ],
+ "scanned": 259,
+ "topics": {
+  "charm": [
+   {
+    "id": "2612.44271",
+    "url": "https://arxiv.org/abs/2612.44271",
+    "title": "Detecting long-lived hidden vector mesons at Belle II and in its far detectors",
+    "abstract": "QCD-like hidden sectors with a dark photon portal host composite DM and long-lived particle candidates. We consider two scenarios: hidden pion DM ($m_{A'}/m_{π_D} > 2$) and composite asymmetric DM ($m_{π_D}/m_{A'} < 2$), whose DM candidate is the lightest hidden baryon. Although both models have been explored, their long-lived hidden vector meson, $V_D$, signatures at Belle II and in its proposed far detectors, GAZELLE, have not yet been studied in a dedicated way. In this work, we study the mass spectrum, the two-body ($V_D^0\\to\\ell^+\\ell^-$) and three-body ($V_D^\\pm\\toπ_D^\\pm\\ell^+\\ell^-$) hidden vector meson decays, and apply the trigger and event selection analysis at Belle II, as well as estimate the detectability at GAZELLE. In the hidden pion DM scenario, the on-shell $A'\\to V_Dπ_D$ gives one long-lived $V_D$ per event. Both the two-body-plus-three-body and the two-body-only $V_D$ decays are considered, the former widening the reach, and Belle II and GAZELLE reach the limit of the kinematic mixing parameter $ε\\simeq1.1\\times10^{-4}$ and $ε\\simeq2\\times10^{-5}-2\\times10^{-4}$ at $m_{A'}=1$ GeV, respectively. In the composite asymmetric DM scenario, the hidden quark pair is first produced from an off-shell $A'$ and then undergoes dark shower and hadronization, yielding several stable $π_D$'s and long-lived $V_D$'s, so that the multiplicity of $V_D$ decay vertices serves as the observable. The reach is bounded at both ends. Belle II reaches $ε\\simeq 4.7\\times10^{-4}-1.2\\times10^{-3}$, while GAZELLE reaches $ε\\simeq 3\\times10^{-5}-4\\times10^{-2}$ at $m_{A'}=0.3$ GeV. Both lie beyond the existing bounds and are complementary, and most of the reach lies where the QCD-like hidden sector reproduces the observed DM abundance.",
+    "authors": [
+     "Wenbin Huang",
+     "Chih-Ting Lu"
+    ],
+    "published": "2026-12-28T05:23:10Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   }
+  ],
+  "cp": [
+   {
+    "id": "2612.43829",
+    "url": "https://arxiv.org/abs/2612.43829",
+    "title": "The CP Phase of a Radiative Higgs Portal for SU(2) Vector Dark Matter",
+    "abstract": "We study vector dark matter consisting of the three degenerate gauge bosons $V=(V^\\pm,V^0)$ of a spontaneously broken SU(2)$_D$ gauge symmetry. Loops of dark leptons with complex Yukawa couplings connect $V$ to the Higgs boson, and a single CP phase $θ$ controls the relative size of the operators $|H|^2V^a_{μν}V^{aμν}$ and $|H|^2V^a_{μν}\\tilde V^{aμν}$. We focus on the region near the Higgs resonance, where a small coupling is sufficient for the observed relic abundance, so that the limits from direct detection for small $θ$ and from the electron electric dipole moment (EDM) for large $θ$ can be satisfied. There the relic abundance almost fixes the branching ratio of $h\\to VV$, and the LHC limit requires $m_V\\gtrsim 58.2$ GeV. The CP phase also gives the lightest dark lepton an EDM, and its scattering on nuclei through photon exchange would exclude large CP phases if it were stable, even though it makes up less than 0.1% of the dark matter in our benchmarks. A tiny Yukawa coupling to the Standard Model leptons lets it decay, while $V$ remains stable on cosmological time scales. For our benchmark couplings, future direct detection experiments, an electron EDM measurement at the level of $10^{-31}\\,e$ cm, and searches for $h\\to VV$ at the High-Luminosity LHC and a Higgs factory together cover more than 80% of the allowed plane of $m_V$ and $θ$. For these couplings the electroweak vacuum becomes unstable, which calls for new physics at or below several tens of TeV.",
+    "authors": [
+     "Kimiko Yamashita"
+    ],
+    "published": "2026-12-27T17:41:17Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp"
+    ]
+   },
+   {
+    "id": "2612.44955",
+    "url": "https://arxiv.org/abs/2612.44955",
+    "title": "The Weinberg operator in the Standard Model at three loops",
+    "abstract": "Unlike the four-quark operators of the weak interaction, which violate CP only through the relative phases of their coefficients, the three-gluon operator of Weinberg is CP-odd by itself. We present the first complete calculation of how it descends from the weak interaction of the Standard Model, at three loops. The amplitude is given by a one-dimensional integral and scales as $G_F^2m_c^2m_s^2m_b^2/M_W^4$ with single logarithms of the quark masses. Matching onto three-flavor QCD at $1\\,{\\rm GeV}$ gives a Wilson coefficient of $1.7\\times10^{-27}\\,{\\rm GeV}^{-2}$, which induces a neutron electric dipole moment of about $7\\times10^{-43}\\,e\\,{\\rm cm}$, 16 orders of magnitude below the present bound. The Weinberg operator thus has practically no Standard Model background at this order, and any sign of it in the next experiments would come from new physics.",
+    "authors": [
+     "Xiang-Nan Jin",
+     "Chao-Qiang Geng",
+     "Chia-Wei Liu"
+    ],
+    "published": "2026-12-28T14:50:33Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "cp"
+    ]
+   },
+   {
+    "id": "2612.44399",
+    "url": "https://arxiv.org/abs/2612.44399",
+    "title": "Spin density matrix elements in exclusive $φ$-meson muoproduction at COMPASS",
+    "abstract": "The first complete measurement of all spin density matrix elements (SDMEs) in exclusive $φ$-meson muoproduction on the proton is presented. The analysis is based on data collected by the COMPASS experiment in 2016 with a 160~GeV/$c$ polarised muon beam incident on an unpolarised liquid-hydrogen target. The SDMEs are obtained from the three-dimensional angular distribution of the decay kaons using an unbinned maximum-likelihood method, including acceptance and residual-background corrections. The results show the dominance of helicity-conserving transitions, accompanied by significant violation of $s$-channel helicity conservation. In particular, a non-zero $r^5_{00}$ is observed with a significance exceeding five standard deviations, providing strong evidence for a non-vanishing helicity-flip contribution. Unnatural-parity exchange is found to be strongly suppressed relative to natural-parity exchange. This behaviour is consistent with the predominantly hidden-strangeness structure of the $φ$ meson, for which non-strange light-meson exchange contributions are expected to be suppressed. The results are compared with previous measurements of exclusive $ρ^0$ and $ω$ production, providing insight into helicity dynamics and natural- versus unnatural-parity exchange in exclusive vector-meson production across different kinematic regimes.",
+    "authors": [
+     "G. D. Alexeev",
+     "M. G. Alexeev",
+     "C. Alice",
+     "A. Amoroso",
+     "V. Andrieux",
+     "V. Anosov",
+     "K. Augsten",
+     "W. Augustyniak",
+     "C. D. R. Azevedo",
+     "B. Badelek",
+     "R. Beck",
+     "J. Beckers",
+     "Y. Bedfer",
+     "V. Benesova",
+     "J. Bernhard",
+     "F. Bradamante",
+     "A. Bressan",
+     "W. -C. Chang",
+     "C. Chatterjee",
+     "M. Chiosso",
+     "S. -U. Chung",
+     "A. Cicuttin",
+     "M. L. Crespo",
+     "D. D'Ago",
+     "S. Dalla Torre",
+     "S. S. Dasgupta",
+     "S. Dasgupta",
+     "M. Dehpour",
+     "F. Delcarro",
+     "I. Denisenko",
+     "O. Yu. Denisov",
+     "S. V. Donskov",
+     "N. Doshita",
+     "Ch. Dreisbach",
+     "W. Dünnweber",
+     "R. R. Dusaev",
+     "Z. Earnshaw",
+     "D. Ecker",
+     "P. Faccioli",
+     "M. Faessler",
+     "M. Finger",
+     "M. Finger",
+     "H. Fischer",
+     "K. J. Flöthner",
+     "W. Florian",
+     "J. M. Friedrich",
+     "V. Frolov",
+     "L. G. Garcia Ordòñez",
+     "O. P. Gavrichtchouk",
+     "S. Gerassimov",
+     "J. Giarra",
+     "D. Giordano",
+     "A. Grasso",
+     "A. Gridin",
+     "M. Grosse Perdekamp",
+     "B. Grube",
+     "M. Grüner",
+     "A. Guskov",
+     "P. Haas",
+     "D. von Harrach",
+     "M. Hoffmann",
+     "N. d'Hose",
+     "C. -Y. Hsieh",
+     "S. Ishimoto",
+     "A. Ivanov",
+     "T. Iwata",
+     "V. Jary",
+     "R. Joosten",
+     "E. Kabuß",
+     "F. Kaspar",
+     "A. Kerbizi",
+     "B. Ketzer",
+     "G. V. Khaustov",
+     "T. Klasek",
+     "J. H. Koivuniemi",
+     "V. N. Kolosov",
+     "K. Kondo Horikawa",
+     "I. Konorov",
+     "A. Yu. Korzenev",
+     "A. M. Kotzinian",
+     "O. M. Kouznetsov",
+     "A. Koval",
+     "F. Kunne",
+     "K. Kurek",
+     "R. P. Kurjata",
+     "A. Kveton",
+     "K. Lavickova",
+     "S. Levorato",
+     "Y. -S. Lian",
+     "J. Lichtenstadt",
+     "P. -J. Lin",
+     "R. Longo",
+     "V. E. Lyubovitskij",
+     "A. Maggiora",
+     "N. Makke",
+     "G. K. Mallot",
+     "A. Maltsev",
+     "A. Martin",
+     "J. Marzec",
+     "J. Matoušek",
+     "T. Matsuda",
+     "C. Menezes Pires",
+     "F. Metzger",
+     "W. Meyer",
+     "M. Mikhasenko",
+     "E. Mitrofanov",
+     "D. Miura",
+     "Y. Miyachi",
+     "R. Molina",
+     "A. Moretti",
+     "A. Nagaytsev",
+     "D. Neyret",
+     "M. Niemiec",
+     "J. Nový",
+     "W. -D. Nowak",
+     "G. Nukazuka",
+     "A. G. Olshevsky",
+     "M. Ostrick",
+     "D. Panzieri",
+     "B. Parsamyan",
+     "S. Paul",
+     "H. Pekeler",
+     "J. -C. Peng",
+     "M. Pešek",
+     "D. V. Peshekhonov",
+     "M. Pešková",
+     "S. Platchkov",
+     "J. Pochodzalla",
+     "V. A. Polyakov",
+     "P. Pucci",
+     "C. Quintans",
+     "G. Reicherz",
+     "C. Riedl",
+     "D. I. Ryabchikov",
+     "A. Rychter",
+     "A. Rymbekova",
+     "V. D. Samoylenko",
+     "A. Sandacz",
+     "S. Sarkar",
+     "I. A. Savin",
+     "G. Sbrizzai",
+     "H. Schmieden",
+     "A. Selyunin",
+     "S. Seriubin",
+     "L. Sinha",
+     "D. Spülbeck",
+     "A. Srnka",
+     "M. Stolarski",
+     "M. Sulc",
+     "H. Suzuki",
+     "S. Tessaro",
+     "F. Tessarotto",
+     "A. Thiel",
+     "F. Tosello",
+     "A. Townsend",
+     "V. Tskhay",
+     "B. Valinoti",
+     "B. M. Veit",
+     "J. F. C. A. Veloso",
+     "A. Vijayakumar",
+     "M. Virius",
+     "M. Wagner",
+     "S. Wallner",
+     "K. Zaremba",
+     "M. Zavertyaev",
+     "M. Zemko",
+     "E. Zemlyanichkina",
+     "M. Ziembicki"
+    ],
+    "published": "2026-12-28T07:25:55Z",
+    "primary": "hep-ex",
+    "cats": [
+     "hep-ex"
+    ],
+    "topics": [
+     "cp"
+    ]
+   },
+   {
+    "id": "2612.44883",
+    "url": "https://arxiv.org/abs/2612.44883",
+    "title": "Model dependence of the $ν_e/ν_μ$ cross-section ratio in resonant pion production on argon at DUNE energies",
+    "abstract": "The difference between the charged-lepton masses makes neutrino--nucleus cross sections depend on flavour, which can bias the predicted electron-neutrino appearance rate in the DUNE far detector. How strongly the cross-section ratio $R=σ_{ν_e}/σ_{ν_μ}$ on argon depends on the interaction model at DUNE energies is examined here, focusing on resonant pion production, which has so far remained relatively unexplored. Using the GENIE and NuWro event generators, the resonance, quasielastic, meson-exchange and nuclear ground-state models are varied against the DUNE base configuration and the resulting spread is measured in the ratio $R$. The largest spread in the flux-averaged ratio is $1\\%$, from the resonance models; most of it comes from Rein--Sehgal, which omits the charged-lepton mass effects, and the two GENIE models that include them differ by only $0.41\\%$. The phase space accessible only to electron neutrinos holds just $0.54\\%$ of the $ν_e$ cross section but carries $45.8\\%$ of the flavour excess under the DUNE appearance flux, the remainder lying where both flavours can reach. Most variations largely cancel in the ratio, passing less than $10\\%$ of their cross-section change into it. Propagated into the oscillation fit, energy-dependent variations are found to bias the fitted $δ_{\\rm CP}$ more than constant shifts of the same size, reaching $1.5^\\circ$ and appearing as a shift in the fitted phase rather than a loss of sensitivity, so the effects on CP-violation discovery and on the $θ_{23}$ octant stay small. The energy dependence of the ratio therefore matters more than its overall size, although all the effects found here are small compared with the uncertainties DUNE already considers.",
+    "authors": [
+     "Subrajit Puhan"
+    ],
+    "published": "2026-12-28T14:04:42Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "cp"
+    ]
+   }
+  ],
+  "b": [
+   {
+    "id": "2612.44123",
+    "url": "https://arxiv.org/abs/2612.44123",
+    "title": "A study of the $Λ_c\\bar{N}$ system in a chiral quark model",
+    "abstract": "We investigate the possible $S$-wave $Λ_c\\bar{N}$ baryonium states in the framework of a chiral constituent quark model by solving the resonating group method (RGM) equation, where $\\bar{N}$ denotes the antinucleon. Three models are considered, all of which include the one-gluon exchange, confinement, and scalar and pseudoscalar meson-exchange potentials; Models II and III additionally include the vector-meson exchange potential. Degenerate $^1S_0$ and $^3S_1$ bound states are found in all three models, with binding energies ranging from about $38$ to $145$ MeV. In contrast, no bound $Λ_cN$ states are found within our approach, in part because of the repulsive quark-exchange effect, which is present in the $Λ_cN$ system but absent in the $Λ_c\\bar{N}$ system. The $Λ_c\\bar{N}$ states resemble excited $D^{(*)}$ mesons and can be searched for at LHCb and Belle/Belle II.",
+    "authors": [
+     "Cheng-Rui Shu",
+     "Yan-Rui Liu",
+     "Fei Huang"
+    ],
+    "published": "2026-12-28T02:23:58Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "nucl-ex",
+     "nucl-th"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.44218",
+    "url": "https://arxiv.org/abs/2612.44218",
+    "title": "Thermal wash-in leptogenesis from PQ breaking sector",
+    "abstract": "In this paper, we present a QCD axion model that incorporates the wash-in leptogenesis mechanism. The model is a minimal extension of the KSVZ axion model and includes two complex scalar fields. The decay of heavy scalar particles in the PQ sector gives a flavor-dependent asymmetry for the SM quarks, which is converted to $B-L$ asymmetry by scattering processes with Majorana right-handed neutrinos. We show that the observed baryon asymmetry of the Universe can be obtained with $f_a \\sim 10^{13}$-$10^{14}~{\\rm GeV}$, and it can accommodate the QCD axion dark matter without severe tuning of the initial misalignment angle. The relativistic component of the axion is also thermally produced, and $ΔN_{\\rm eff} \\simeq 0.027$ is predicted.",
+    "authors": [
+     "Yifei Li",
+     "Ryosuke Sato",
+     "Shonosuke Takeshita"
+    ],
+    "published": "2026-12-28T04:18:32Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.CO"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.44271",
+    "url": "https://arxiv.org/abs/2612.44271",
+    "title": "Detecting long-lived hidden vector mesons at Belle II and in its far detectors",
+    "abstract": "QCD-like hidden sectors with a dark photon portal host composite DM and long-lived particle candidates. We consider two scenarios: hidden pion DM ($m_{A'}/m_{π_D} > 2$) and composite asymmetric DM ($m_{π_D}/m_{A'} < 2$), whose DM candidate is the lightest hidden baryon. Although both models have been explored, their long-lived hidden vector meson, $V_D$, signatures at Belle II and in its proposed far detectors, GAZELLE, have not yet been studied in a dedicated way. In this work, we study the mass spectrum, the two-body ($V_D^0\\to\\ell^+\\ell^-$) and three-body ($V_D^\\pm\\toπ_D^\\pm\\ell^+\\ell^-$) hidden vector meson decays, and apply the trigger and event selection analysis at Belle II, as well as estimate the detectability at GAZELLE. In the hidden pion DM scenario, the on-shell $A'\\to V_Dπ_D$ gives one long-lived $V_D$ per event. Both the two-body-plus-three-body and the two-body-only $V_D$ decays are considered, the former widening the reach, and Belle II and GAZELLE reach the limit of the kinematic mixing parameter $ε\\simeq1.1\\times10^{-4}$ and $ε\\simeq2\\times10^{-5}-2\\times10^{-4}$ at $m_{A'}=1$ GeV, respectively. In the composite asymmetric DM scenario, the hidden quark pair is first produced from an off-shell $A'$ and then undergoes dark shower and hadronization, yielding several stable $π_D$'s and long-lived $V_D$'s, so that the multiplicity of $V_D$ decay vertices serves as the observable. The reach is bounded at both ends. Belle II reaches $ε\\simeq 4.7\\times10^{-4}-1.2\\times10^{-3}$, while GAZELLE reaches $ε\\simeq 3\\times10^{-5}-4\\times10^{-2}$ at $m_{A'}=0.3$ GeV. Both lie beyond the existing bounds and are complementary, and most of the reach lies where the QCD-like hidden sector reproduces the observed DM abundance.",
+    "authors": [
+     "Wenbin Huang",
+     "Chih-Ting Lu"
+    ],
+    "published": "2026-12-28T05:23:10Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.44454",
+    "url": "https://arxiv.org/abs/2612.44454",
+    "title": "Resonant non-abelian vector dark matter and indirect detection",
+    "abstract": "We present the $SU(2)_X\\times U(1)_{Z'}$ models for vector dark matter where the resonant mass condition is obtained from the VEV of a quintuplet Higgs scalar of $SU(2)_X$. We regard $U(1)_{Z'}$ as the dark $U(1)_{Z'}$ with a gauge kinetic mixing or new anomaly-free gauge symmetries beyond the SM such as $U(1)_{B-L}$ or $U(1)_{L_μ-L_τ}$. We show that the $s$-channel resonance condition for dark matter can be maintained for a small dark Weinberg angle between dark isospin-neutral gauge bosons. Taking into account both the direct detection bounds and the correct relic density for dark matter, we show that the DM annihilation channels into the visible sector are suppressed by the combination of the $p$-wave suppression and a small dark Weinberg angle at freeze-out, but they can be enhanced by the efficient resonance phenomena in Milky Way(MW), exceeding the thermal cross section by the order of magnitude. In particular, we find that the $p$-wave DM annihilations into $WW$ in the dark $U(1)_{Z'}$ case or $τ{\\barτ}$ in the $U(1)_{L_μ-L_τ}$ model can be enhanced on-resonance to account for the gamma-ray excesses observed in the MW halo while satisfying the bounds from Fermi-LAT dwarf galaxies. It would be worthwhile to study the detailed DM phenomenology for cosmic gamma-ray and neutrino searches including the other annihilation channels in each of the models.",
+    "authors": [
+     "Hyun Min Lee",
+     "Sanghun Lee"
+    ],
+    "published": "2026-12-28T08:19:43Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.CO",
+     "astro-ph.GA"
+    ],
+    "topics": [
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2612.44123",
+    "url": "https://arxiv.org/abs/2612.44123",
+    "title": "A study of the $Λ_c\\bar{N}$ system in a chiral quark model",
+    "abstract": "We investigate the possible $S$-wave $Λ_c\\bar{N}$ baryonium states in the framework of a chiral constituent quark model by solving the resonating group method (RGM) equation, where $\\bar{N}$ denotes the antinucleon. Three models are considered, all of which include the one-gluon exchange, confinement, and scalar and pseudoscalar meson-exchange potentials; Models II and III additionally include the vector-meson exchange potential. Degenerate $^1S_0$ and $^3S_1$ bound states are found in all three models, with binding energies ranging from about $38$ to $145$ MeV. In contrast, no bound $Λ_cN$ states are found within our approach, in part because of the repulsive quark-exchange effect, which is present in the $Λ_cN$ system but absent in the $Λ_c\\bar{N}$ system. The $Λ_c\\bar{N}$ states resemble excited $D^{(*)}$ mesons and can be searched for at LHCb and Belle/Belle II.",
+    "authors": [
+     "Cheng-Rui Shu",
+     "Yan-Rui Liu",
+     "Fei Huang"
+    ],
+    "published": "2026-12-28T02:23:58Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-lat",
+     "nucl-ex",
+     "nucl-th"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.44487",
+    "url": "https://arxiv.org/abs/2612.44487",
+    "title": "Resolving the Two-Pole Puzzle through Transverse-Mass Distributions: The Case of $Λ(1405)$",
+    "abstract": "Whether the \\(Λ(1405)\\), \\(K_1(1270)\\), and \\(D_0^*(2300)\\) exhibit a two-pole structure remains an open question in hadron spectroscopy. The proximity of the poles and their large widths result in strong interference between the two states, posing challenges for both experimental resolution and theoretical interpretation. Taking the \\(Λ(1405)\\) as an example, we propose a model-independent kinematic method to probe its two-pole structure through the Jacobian peak in its \\(πΣ\\) decay, without relying on resonance widths. For the reaction \\(γp\\to K^+π^0Σ^0\\), we compare a Breit--Wigner parametrization with a dynamically generated \\(Λ(1405)\\) from the coupled-channel \\(\\bar{K}N\\)-\\(πΣ\\) interaction. While the \\(dσ/dM_T\\) distributions provide limited discrimination between the two descriptions, the double-differential distributions \\(dσ/(dM_{πΣ}\\,dM_T)\\) retain the characteristic kinematic features and can be tested against our model-independent prediction. This method offers a new kinematic approach to investigating the two-pole structure of the \\(Λ(1405)\\) and can be extended to other candidate two-pole states.",
+    "authors": [
+     "Yin Huang",
+     "Xurong Chen"
+    ],
+    "published": "2026-12-28T08:35:26Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-th"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.44863",
+    "url": "https://arxiv.org/abs/2612.44863",
+    "title": "Taming noise in lattice gauge theory with just a few Schwinger--Dyson control variates",
+    "abstract": "We develop a new strategy for selecting and optimizing Schwinger--Dyson control variates in lattice gauge theory, achieving substantial variance reduction with only a few basis functions. Guided by the cluster decomposition principle, we restrict the construction of the basis functions to gauge paths within a small neighborhood of each link and group them according to their geometric properties. This substantially reduces the number of fit parameters and makes it independent of the lattice volume. We further optimize the coefficients at the operator level, allowing them to be reused for different observables. We demonstrate the effectiveness of our method in four-dimensional pure $\\mathrm{SU}(3)$ gauge theory. On a $16^3\\times32$ lattice at $β=6.2$, we achieve variance reduction factors of 33--38 for scalar glueball correlators with only six groups of basis functions and $318(21)$ for a $6\\times10$ Wilson loop with a single control variate. After accounting for the additional computational costs, our method improves computational efficiency by factors of approximately 30 and 317 for the two cases, respectively. These results demonstrate the effectiveness and practical value of our approach for a broad range of high-precision lattice gauge theory calculations. Extending this approach to lattice QCD with dynamical fermions along similar lines is also promising.",
+    "authors": [
+     "Nan Wang",
+     "Long-cheng Gui",
+     "Jian Liang",
+     "Jun Shi"
+    ],
+    "published": "2026-12-28T13:51:27Z",
+    "primary": "hep-lat",
+    "cats": [
+     "hep-lat"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2612.45204",
+    "url": "https://arxiv.org/abs/2612.45204",
+    "title": "Data-Computed Low-Order Predictors as Inductive Biases for Neural Network Training",
+    "abstract": "Neural networks are known to learn low-complexity components of a target function preferentially during training. Motivated by this observation, we ask whether such components can instead be estimated directly from labelled training data and supplied to the network before training. We construct a convolutional low-degree Hermite predictor, in which Hermite polynomials act on the principal components of local image patches, their responses are pooled spatially, and the resulting coefficients are fitted to the labelled training data by ridge regression. The predictor is incorporated as a frozen contribution to the logits of a neural network, which is trained to learn an additive correction. On MNIST, Fashion-MNIST, EuroSAT, and CIFAR-10, we systematically vary the amount of training data and network capacity. We find that the injected predictor gives the largest improvements in generalisation when data or capacity are limited, with the benefit diminishing or disappearing when both are abundant. On MNIST and Fashion-MNIST, the frozen predictor already captures much of the classification problem, whereas on EuroSAT and CIFAR-10 the neural network learns substantial further corrections. In limited-data regimes, Hermite-informed networks outperform weight decay and dropout, and their combination with data augmentation yields further improvements. In limited-capacity regimes, they also outperform knowledge-distillation baselines at comparable computational cost.",
+    "authors": [
+     "A. Constantin",
+     "A. Lukas",
+     "L. A. Nutricati"
+    ],
+    "published": "2026-12-28T17:32:15Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI",
+     "hep-th"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2612.43676",
+    "url": "https://arxiv.org/abs/2612.43676",
+    "title": "Iterative feedback-based time-series anomaly detection with adaptive diffusion models",
+    "abstract": "Anomaly detection in time series data is crucial across various applications. To enhance detection performance, imputation techniques, which follow a scheme of observed point selection-masked value estimation-anomaly determination, have been employed to capture complex correlations in time series data using advanced diffusion models. However, these imputation-based methods heavily rely on the user expertise and might suffer from performance degradation due to data distortion during the imputation process. To address these issues, we propose an Iterative Feedback-based Anomaly Detection framework with adaptive diffusion, IFAD. In this framework, we introduce an iterative feedback-based point selection scheme that identifies suitable normal points without depending on user experience. Further, we develop an adaptive conditional diffusion model with a dynamic weight-based data smoothing strategy, which can adjust the importance of observed points during the imputation process to generate smoothed data and enhance detection performance. Experimental results demonstrate that IFAD achieves significant improvements over state-of-the-art methods.",
+    "authors": [
+     "Chunjing Xiao",
+     "Xianghe Du",
+     "Xueru Song",
+     "Yuxia Xue",
+     "Minghao Wu",
+     "Kevin Chetty"
+    ],
+    "published": "2026-12-27T15:15:44Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.43697",
+    "url": "https://arxiv.org/abs/2612.43697",
+    "title": "Context-aware hierarchical GNN with temporal-decay graph diffusion for dynamic graph anomaly detection",
+    "abstract": "Dynamic graph anomaly detection is crucial for identifying abnormal interactions in a wide range of real-world systems, such as social media, e-commerce, and cybersecurity. Existing methods commonly encode graph snapshots independently and subsequently aggregate their temporal representations, limiting their ability to preserve temporally relevant long-range evidence while explicitly capturing fine-grained structural evolution across snapshots. Moreover, directly extending the historical observation window may introduce irrelevant information and excessive computational cost. To address these challenges, we propose CHGNN, a Context-Aware Hierarchical Graph Neural Network that jointly captures long- and short-term dependencies for edge-level anomaly detection in dynamic graphs. For long-term modeling, CHGNN employs a temporal-decay graph diffusion strategy that assigns larger sampling budgets to recent snapshots and smaller budgets to distant ones, and then connects the sampled subgraphs through shared target nodes to construct a compact global graph. This design enables efficient cross-temporal information propagation while suppressing less relevant historical information. For short-term modeling, a context-aware hierarchical aggregation mechanism treats adjacent snapshots as contextual environments to encode fine-grained structural transitions, while attention-based propagation on the global graph captures long-term structural evolution. A learnable feature-wise gating module subsequently integrates the complementary short- and long-term representations for anomaly scoring. Experiments on five benchmark datasets against twelve representative baselines under three anomaly ratios show that CHGNN achieves the highest mean AUC across all evaluated settings. Ablation and sensitivity analyses further confirm its effectiveness and robustness.",
+    "authors": [
+     "Chunjing Xiao",
+     "Yunshu Zhang",
+     "Haoyuan Wang",
+     "Fei Xie",
+     "Jin Zhang",
+     "Chong Tang",
+     "Ying Ma"
+    ],
+    "published": "2026-12-27T15:33:12Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.SI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.43871",
+    "url": "https://arxiv.org/abs/2612.43871",
+    "title": "A Physiology-Aware Hierarchical Foundation Model for Long-Context Waveform Representation Learning",
+    "abstract": "Photoplethysmography (PPG) contains information at multiple timescales, from morphology within a cardiac cycle to changes across beats, minutes, and hours. Most existing PPG foundation models, however, divide signals into fixed-length patches and encode short windows of seconds to minutes independently. Consequently, their representation units may cut across meaningful cardiac structures, and their encoders cannot carry information from one window to the next. We introduce Physio-HNet, a causal hierarchical encoder that addresses both limitations and extends the context of PPG representation learning from seconds to hours. Waveform landmarks and cardiac-cycle structure guide variable-length sub-beat and beat-level chunking, replacing fixed-length patches with physiologically informed units. Hierarchical compression yields one embedding per cardiac cycle, and recurrent state carries these embeddings through hours of recording. Following self-supervised pretraining, continued pretraining uses routinely measured vital signs to supervise the representation at successive measurement times along each recording. We then discard the layers and heads added for this stage and evaluate the frozen encoder on two external clinical cohorts. With 1.2 million parameters, the self-supervised encoder achieves performance comparable to AnyPPG, the strongest existing PPG foundation model, and better than the others, including in forecasting intraoperative hypotension. Continued pretraining further improves blood-pressure estimation across two cohorts and two probing protocols, and the encoder remains level with or above AnyPPG when AnyPPG receives the same continued pretraining. With these layers and heads kept, increasing available context to two hours improves estimation for most targets. Cardiac-cycle chunking improves several clinical estimates over fixed-stride chunking.",
+    "authors": [
+     "Minxiao Wang",
+     "Xiaoda Wang",
+     "Zhaoliang Chen",
+     "Md Sanzid Bin Hossain",
+     "Saurabh Kataria",
+     "Xintong Li",
+     "Matthew T Clark",
+     "Timothy Ruchti",
+     "Tony C Pan",
+     "Joo Heung Yoon",
+     "Carl Yang",
+     "Ran Xiao",
+     "Runze Yan",
+     "Gilles Clermont",
+     "Xiao Hu"
+    ],
+    "published": "2026-12-27T18:51:52Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44225",
+    "url": "https://arxiv.org/abs/2612.44225",
+    "title": "The Spectral Shortcut Trap: Why End-to-End Latent Diffusion Lowers Loss but Hurts Generation",
+    "abstract": "Jointly training a variational autoencoder (VAE) with a latent diffusion model aims to adapt the latent space for generation, but passing denoising gradients directly into the encoder lowers training loss while hurting sample quality. On ImageNet-1k (256 x 256), flow-matching feedback into the SD-VAE encoder reduces the 400k-step loss of a SiT-B/2 generator by a factor of 7.2 (from 0.929 to 0.128) while raising FID-50K from 38.07 to 68.23. We show that this failure follows directly from the linear-Gaussian risk of flow matching. For Gaussian latents, the Bayes velocity risk equals pi/2 times the sum of the square roots of the channel eigenvalues, which is strictly Schur-concave at fixed trace and minimized when variance collapses onto a single channel. Although this quantity correlates positively with generation quality across frozen tokenizers, optimizing it through the encoder creates a spectral shortcut that collapses minor channels even at small gradient weights. To test whether joint feedback destroys visual information or distorts latent coordinates, we freeze each degraded VAE, map its latents to a reference spectrum via an exact affine bijection before generator training, and invert the map before decoding. With reconstruction and mutual information unchanged, channel recoloring removes 50.5%-81.6% of the DINOv2-L degradation on ImageNet-1k (58.5% of full-dose FID-50K) and 59.5%-61.1% across 4- and 16-channel VAEs on Imagenette, with anisotropic targets consistently outperforming whitening as predicted by a first-order error-allocation analysis. When channel covariance is held fixed during joint training, collapse shifts to 2D spatial high frequencies, accounting for part of the remaining degradation.",
+    "authors": [
+     "Yigui Feng",
+     "Mingzhe Liu",
+     "Junhan Sun",
+     "Yaojie Shen",
+     "Zhengxian Chen"
+    ],
+    "published": "2026-12-28T04:25:29Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44429",
+    "url": "https://arxiv.org/abs/2612.44429",
+    "title": "CCMamba: Rank-Aware State-Space Modeling from Causal Scans to Incidence-Structured Mixing on Combinatorial Complexes",
+    "abstract": "Selective state space models (SSMs) rely on ordered scans, whereas combinatorial complexes, a general framework encompassing graphs, hypergraphs, simplicial complexes, and cellular complexes, have no canonical ordering of their cells. Imposing a linearization, as in existing Graph Mamba approaches, can introduce order dependence because causal selective scans induce position-dependent, block lower-triangular mixing. We study this mismatch by separating the support of a mixing operator from its factorized content-dependent interactions, and introduce Combinatorial Complex Mamba (CCMamba), a rank-aware framework that combines incidence-based cross-rank lifting with two complementary structured mixers. CCMamba-S preserves bidirectional selective SSM scans and efficient fused sequence processing, while remaining sensitive to the chosen within-rank ordering. CCMamba-K instead replaces causal sequence support with incidence-supported, index-free structural gating and factorized kernel mixing, providing permutation-equivariant mixing without requiring a cell linearization. We characterize the order sensitivity of causal scans, establish the permutation equivariance and structural factorization of CCMamba-K, and give a conditional characterization of its expressive power under explicit assumptions. Experiments across graph, hypergraph, simplicial-complex, and cellular-complex benchmarks show that CCMamba achieves competitive predictive performance, with memory and runtime advantages over the evaluated attention-based baselines in several higher-order settings. Code: https://github.com/jiawenchen10/CCMamba.",
+    "authors": [
+     "Jiawen Chen",
+     "Qi Shao",
+     "Mingtong Zhou",
+     "Mengli Wei",
+     "Duxin Chen",
+     "Wenwu Yu"
+    ],
+    "published": "2026-12-28T07:58:02Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.GR",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44934",
+    "url": "https://arxiv.org/abs/2612.44934",
+    "title": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
+    "abstract": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and repetitive behaviors, and differences in sensory and perceptual experience, that has been associated with alterations in both brain morphology, structure and functional connectivity. Magnetic Resonance Imaging (MRI) is well suited to identifying candidate biomarkers of ASD, because its multiparametric nature allows both aspects to be studied. It has been shown that a joint fusion approach improves classification performance, and that post-hoc explainability methods identify biological meaningful alterations in functional connectivity and structural features. Since then, attention-based architectures (Transformers) and graph neural networks (GNNs) have emerged as promising approaches in neuroimaging, offering both improved classification performance and model-intrinsic interpretability. Here, we introduce a joint fusion model that evaluates the integration of transformers and GNNs for binary ASD classification. We use a Feature Tokenizer Transformer for the structural branch, and a Graph Attention Network for analysing the functional connectivity as a sparsified graph, showing that such approach significantly improves classification performance, achieving an AUC of 0.83 $\\pm$ 0.03. Additionally, we compared post-hoc explanation with respect to the previous joint fusion implementation.",
+    "authors": [
+     "Giuseppe Antonio Motisi",
+     "Gianmarco Tiddia",
+     "Francesca Lizzi",
+     "Francesca Mainas",
+     "Sara Calderoni",
+     "Alessandra Retico",
+     "Piernicola Oliva"
+    ],
+    "published": "2026-12-28T14:39:20Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CV",
+     "physics.med-ph"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.43683",
+    "url": "https://arxiv.org/abs/2612.43683",
+    "title": "Mitigating parameter-induced uncertainty in autoencoder-based anomaly explanation",
+    "abstract": "With the widespread application of autoencoders in anomaly detection, providing reliable explanations for detected anomalies has become increasingly important for enhancing the credibility and practical utility of anomaly detection results. Most existing explanation methods rely on the learned parameters of autoencoders to quantify the contribution of individual features to an anomaly. However, in the presence of inherent noise in training data, different parameter configurations can achieve comparable reconstruction performance, introducing uncertainty into anomaly explanations. In this study, we investigate the influence of parameter freedom on autoencoder-based anomaly explanation and propose a Gaussian noise augmentation strategy to mitigate its effects. We first theoretically demonstrate that the freedom in the learned reconstruction function can cause perturbations in anomalous features to propagate to normal features, leading to the misidentification of anomalous attributes. To address this issue, we augment the training set with Gaussian-perturbed copies of selected observations and train the autoencoder to reconstruct both the original and perturbed observations. We further establish a theoretical connection between Gaussian augmentation and the regularization of the reconstruction residual Jacobian, revealing how the proposed strategy constrains the response of the autoencoder to input perturbations. Experiments on synthetic and real-world datasets demonstrate that the proposed strategy can reduce cross-feature error propagation and improve the stability of anomaly explanations across independent training runs. The results further reveal the relationship between explanation stability and localization accuracy, providing insights into the development of reliable autoencoder-based anomaly explanation methods.",
+    "authors": [
+     "Yafei Shen",
+     "Yaning Liu",
+     "Zhechen Zhang",
+     "Ling Yang"
+    ],
+    "published": "2026-12-27T15:18:34Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.43955",
+    "url": "https://arxiv.org/abs/2612.43955",
+    "title": "Recursive Structure Discovery as an Inductive Bias for Symbolic Regression",
+    "abstract": "Symbolic regression (SR) can recover analytic laws from data, but its search space is enormous. Many scientific targets are structurally simple, for example additively or multiplicatively separable, often inside a nonlinearity, yet most SR pipelines do not exploit this. We introduce a recursive structure discovery step that tests for separability using accurate derivatives from a small neural model trained with second-order updates. The method decomposes $y=f(\\mathbf{x})$ into a hierarchy of simpler subfunctions, which we feed to SR as a soft structure prior rather than a hard constraint, so that guidance is followed when it helps and abandoned when it misleads. This plug-in reduces search complexity, improves interpretability, and can attach to any SR backend; here we pair it with a deep RL generator. On SRBench (Feynman, 116 equations), the structure-aware pipeline achieves state-of-the-art exact recovery at $72.4\\%$, and is the first structure-aware method to remain effective under noise, recovering $61.2\\%$ at $10\\%$ noise where prior separability-based approaches fall to between $0.7\\%$ and $10.7\\%$.",
+    "authors": [
+     "Wassim Tenachi",
+     "Rodrigo Ibata",
+     "Alejandro Miguel Illescas Giménez",
+     "Yashar Hezaveh",
+     "Laurence Perreault Levasseur",
+     "Pierre-Luc Bacon"
+    ],
+    "published": "2026-12-27T20:44:02Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "astro-ph.IM"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44042",
+    "url": "https://arxiv.org/abs/2612.44042",
+    "title": "Coordinated Concept Erasure for Multimodal Similarity Models",
+    "abstract": "Removing correlations with an unwanted attribute from image and text embeddings can alter the similarities used for retrieval. Minimizing changes to each embedding separately need not preserve their similarity. We therefore choose the edits jointly while requiring zero covariance with the attribute labels in each modality. For bilinear similarities such as dot products, we characterize the score matrices attainable under these constraints, allowing convex score-based objectives to be optimized directly in common dot-product models. We show that separate minimum-change erasure minimizes squared score change on independent pairs, derive when dependence permits improvement on matched pairs, and give conditions for attaining the separate score optima with shared edits across several modalities. In cosine retrieval on the COCO image-text dataset, we jointly erase associations with twelve groups of object categories. We measure recall at rank one, the fraction of queries with a correct match ranked first. Our edit penalizes changes in relative candidate scores and recovers $17$-$70\\%$ of the recall lost to separate erasure, with comparable residual concept covariance on new images. In an audio-video-text model, shared edits nearly halve the total mean squared score change of separate erasure.",
+    "authors": [
+     "Saar Cohen",
+     "Michael J. Wooldridge"
+    ],
+    "published": "2026-12-27T23:57:38Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CL",
+     "cs.CV"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44093",
+    "url": "https://arxiv.org/abs/2612.44093",
+    "title": "Generative Multi-Objective Inverse Design of Thin-Walled Structures",
+    "abstract": "Generative modeling offers considerable promise for inverse design, but its application to engineering structures, particularly simultaneous control of multiple design objectives, remains insufficiently explored in the literature. Within this context, rigorous and systematic comparisons among generative and deterministic modeling approaches are also limited. In this work, we propose a generative multi-objective inverse design framework for thin-walled engineering structures based on flow matching with a component-token transformer backbone. Conditioned on multiple structural performance objectives and loading information, the framework generates diverse candidate designs. Independent high-fidelity evaluations demonstrate that flow matching substantially outperforms diffusion and deterministic regression in inverse design mapping, especially at low sampling-step counts. The framework further incorporates a forward deterministic model as a data augmentation tool, markedly improving model performance in data-scarce regimes commonly encountered in engineering practice. The forward model also serves as an evaluator for candidate screening and objective-weighted inverse design, allowing flexible prioritization of individual objectives.",
+    "authors": [
+     "Yijing Zhou",
+     "Jasmin Jelovica"
+    ],
+    "published": "2026-12-28T01:42:58Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CE"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44201",
+    "url": "https://arxiv.org/abs/2612.44201",
+    "title": "Predicting Individual Decision-Making Via In-Context Learning",
+    "abstract": "Human decision-making encompasses a wide spectrum--from routine choices to high-stakes decision--often modeled as risky gambles with probabilistic payoffs. Empirical studies show that individuals' choices frequently diverge from the objective optimum, highlighting the importance of modeling subjective beliefs in risky decision-making. Existing psychological models are often limited by pre-defined functional forms, while machine learning approaches often focus on population-level predictions and struggle with individual-level generalization. Here, we introduce PsyPFN, a meta-learned model designed to predict individual risky decisions. By leveraging large-scale synthetic datasets to acquire diverse decision-making behaviors, PsyPFN constructs individual decision models via in-context learning. We demonstrate that PsyPFN achieves superior predictive accuracy for unseen individuals using only a small number of individuals' historical data. Notably, the model autonomously recovers behavioral signatures consistent with established empirical findings, thereby reconciling the robust predictive power of deep learning with the interpretability of cognitive modeling.",
+    "authors": [
+     "Ruxi Gu",
+     "Yi-Long Lu",
+     "Hang Zhang",
+     "Yizhou Wang",
+     "Zilei Wang",
+     "Wei Wang"
+    ],
+    "published": "2026-12-28T04:01:32Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44248",
+    "url": "https://arxiv.org/abs/2612.44248",
+    "title": "RefineICL-2: Thinking in Two Spaces",
+    "abstract": "A tabular foundation model can view the same feature in its original units or as a percentile. When these views disagree, which should it trust? When they agree and still fail, what did they miss? We introduce RefineICL-2, a general-purpose tabular foundation model for classification and regression. Its Thinking policy learns from the frozen model's errors on held-out training examples through recursive Fourier feature generation in two spaces. In prediction space, it learns how much to trust each view. In representation space, it changes how the model attends to labeled examples, enabling it to correct errors shared across views. We further introduce paired transfer to efficiently extend adaptation to large ensembles. Across TabArena and BeyondArena, RefineICL-2-Thinking outperforms all open-source baselines on three of four tasks. We release the complete Thinking policy and model weights, a first among the Thinking systems evaluated here. https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2",
+    "authors": [
+     "Tian Zhou",
+     "Beverly Jin",
+     "Linxiao Yang",
+     "Xue Wang",
+     "Wenwei Wang",
+     "Bingqing Peng",
+     "Mengni Ye",
+     "Jinjie Gu",
+     "Liang Sun"
+    ],
+    "published": "2026-12-28T04:51:37Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44279",
+    "url": "https://arxiv.org/abs/2612.44279",
+    "title": "Understanding Tabular Foundation Model via Operator Learning",
+    "abstract": "We develop a unified statistical framework for tabular foundation models from the perspective of operator learning, accommodating heterogeneous regression and classification tasks with varying covariate dimensions, numbers of classes, and sample sizes. TabPFN pretraining is interpreted as learning a regularization of the generally discontinuous operator $A^*$ that maps the joint distribution of $(X,Y)$ to the conditional density of $Y$ given $X$. We construct a family of Transformers that retain the architecture of TabPFN-v2, induce continuous and statistically stable operators on probability measures, and approximate $A^*$ under a shared spectral structure across tasks. Convergence rates are established for the conditional Kullback--Leibler risk of the pretrained Transformer, explicitly characterizing its dependence on the number of pretraining tasks, the pretraining context length, and the target sample size. We also establish the joint minimax prediction rate and characterize when pretraining strictly improves the minimax rate over learning from target data alone. Moreover, with sufficient pretraining, a single Transformer can attain the oracle minimax rate simultaneously over a prespecified range of target sample sizes. Finally, we show that the minimum sample size per source task required for rate optimality can first increase and then decrease with the pretraining budget.",
+    "authors": [
+     "Yuwen Wang",
+     "Junhui Wang"
+    ],
+    "published": "2026-12-28T05:37:12Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.ST"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44287",
+    "url": "https://arxiv.org/abs/2612.44287",
+    "title": "SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents",
+    "abstract": "LLM agents execute interdependent steps, allowing local errors to propagate through subsequent actions. Runtime detectors must identify such errors from the observed trajectory prefix. Changing tasks, tools, and policies can introduce new failure patterns, while feedback on detection errors arrives only later and cannot be used by a static detector. We study adaptation from delayed feedback under three deployment requirements: uninterrupted detection, validated updates, and budgeted LLM inference, which caps the fraction of steps analyzed by the LLM. We propose SERAM, a self-evolving runtime detector that keeps its LLM frozen and couples an editable behavior graph with lightweight retrieval and scoring models. The graph encodes agent behaviors, transitions, and anomaly rules; the lightweight models handle most steps and escalate uncertain cases to LLM analysis within the budget. Given delayed labels, SERAM groups errors by retrieved behavior nodes, revises their rules or adds nodes, and retrains the lightweight models to incorporate the revised knowledge. Updates are prepared asynchronously and deployed only after passing predefined validation checks on held-out feedback. We evaluate under a streaming protocol that releases labels in batches so that updates affect only subsequent predictions, on StreamAD, a new benchmark with step-level labels and measured step timings. Across the full test stream, self-evolution improves average precision (AP) by 10.25% over the frozen counterpart. Self-evolution also reduces mean detection latency by 33% relative to the frozen counterpart. Overall, SERAM improves AP by 62% over the strongest baseline and is the only evaluated LLM-based detector whose mean latency is below the agents' mean step time. Code is available at https://github.com/ChengAoShen/SERAM.",
+    "authors": [
+     "ChengAo Shen",
+     "Wenchao Yu",
+     "Jingchao Ni",
+     "Wei Cheng",
+     "Yanchi Liu",
+     "Haifeng Chen"
+    ],
+    "published": "2026-12-28T05:43:20Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.44376",
+    "url": "https://arxiv.org/abs/2612.44376",
+    "title": "PolyGCL: Graph Contrastive Learning via Learnable Spectral Polynomial Filters",
+    "abstract": "Recently, Graph Contrastive Learning (GCL) has achieved significantly superior performance in self-supervised graph representation learning. However, the existing GCL technique has inherent smooth characteristics because of its low-pass GNN encoder and objective based on homophily assumption, which poses a challenge when applied to heterophilic graphs. In supervised learning tasks, spectral GNNs with polynomial approximation excel in both homophilic and heterophilic settings by adaptively fitting graph filters of arbitrary shapes. Yet, their applications in unsupervised learning are rarely explored. Based on the above analysis, a natural question arises: \\textit{Can we incorporate the excellent properties of spectral polynomial filters into graph contrastive learning?} In this paper, we address the question by studying the necessity of introducing high-pass information for heterophily from a spectral perspective. We propose \\themodel, a GCL pipeline that utilizes polynomial filters to achieve contrastive learning between the low-pass and high-pass views. Specifically, \\themodel utilizes polynomials with learnable filters to generate different spectral views and an objective that incorporates high-pass information through a linear combination. We theoretically prove that \\themodel outperforms previous GCL paradigms when applied to graphs with varying levels of homophily. We conduct extensive experiments on both synthetic and real-world datasets, which demonstrate the promising performance of \\themodel on homophilic and heterophilic graphs. Code is available at https://github.com/ChenJY-Count/PolyGCL",
+    "authors": [
+     "Jingyu Chen",
+     "Runlin Lei",
+     "Zhewei Wei"
+    ],
+    "published": "2026-12-28T07:09:42Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2612.44391",
+    "url": "https://arxiv.org/abs/2612.44391",
+    "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+    "abstract": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GENERator-3B, distinguished paralogous sequences from controls (AUROC 0.853), whereas the Evo 2 models detected few of the nucleotide differences between copies (mean recall 0.129 and 0.102). None of the models recovered all copy boundaries exactly in any of 100 windows. Alignment did so in 81. After decoder calibration, Evo 2 40B scored 4.18 points below Evo 2 7B (95% confidence interval for 40B minus 7B [-6.49, -1.82]). PEFT LoRA increased Original All-5 from 41.49 to 46.88 for Evo 2 7B. In exploratory comparisons under mixed output budgets, some general-purpose models scored highly on individual tasks. Fixed flanks allowed a length-only rule to locate repeats. For 38 of 100 simulated offspring, multiple histories yielded the same sequence before noise was added. Conclusions: Recognizing related sequences did not ensure accurate localization or variant calling. Codar-DNA-Bench measures these capabilities separately and identifies cases in which the sequence cannot uniquely determine the answer.",
+    "authors": [
+     "Zhuoxiao Yang",
+     "Yifan Fu",
+     "Yuen Zeng",
+     "Wenhao Fang",
+     "Peilin Li",
+     "Junye Zhang",
+     "Zhangchi Feng",
+     "Yangyifei Luo",
+     "Yuanlong Yan",
+     "Richong Zhang",
+     "Jianxin Li"
+    ],
+    "published": "2026-12-28T07:19:35Z",
+    "primary": "q-bio.GN",
+    "cats": [
+     "q-bio.GN",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.44193",
+    "url": "https://arxiv.org/abs/2612.44193",
+    "title": "CSG-BERT: A Contrastive Signed Graph Diffusion Network with DNABERT Sequence Embeddings for Predicting Crop Gene-Phenotype Associations",
+    "abstract": "Predicting gene-phenotype association direction can prioritize candidates for crop improvement. We present CSG-BERT, a framework that integrates DNA sequence representations with contrastive learning on signed graphs. Its feature branch uses frozen DNABERT-2 embeddings to encode sequence information, while its contrastive design combines a nonlinear inter-view projection head with a sign-aware objective. Signed diffusion and stochastic edge removal generate complementary graph views, and separate positive and negative encoders preserve association direction. The classifier learns from signed observations and sampled unobserved pairs. Evaluation on held-out signed pairs reports AUC and binary, micro-, and macro-F1. The reported CSG-BERT configurations achieve AUC values of 0.8035 on cotton and 0.6973 on rapeseed. Configuration comparisons describe the recorded results of sequence-feature and projection-head variants.",
+    "authors": [
+     "Xin Yang",
+     "Ye Yuan"
+    ],
+    "published": "2026-12-28T03:41:41Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.44685",
+    "url": "https://arxiv.org/abs/2612.44685",
+    "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+    "abstract": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen specialist (System 1) proposes candidates, which a reasoning language model (System 2) verifies and revises using chemical knowledge acquired during pretraining. A dual reward credits correct identifications and gives a bonus for recovering the answer when every call to System 1 ranks another molecule first. From 400613 molecular records we construct 23808 bilingual question pairs, grouped by available evidence to define a curriculum for mixed RL. Alignment RL then teaches the agent to request missing evidence and explain its ranking. We also study world modeling and on-policy distillation. ShiftMind-176B combines a looped Transformer with recursive self-improvement at inference time. Built on Flash Next with 6B active backbone parameters per token, it leads both benchmarks with Top-1 accuracies of 91.41% on Spectune-524 and 90.20% on FairNMR-500 with formula (90.82% overall). On Spectune-524, its Top-1 accuracy exceeds the specialist's top-20 coverage by 4.01 percentage points. These results suggest that agents can help chemists recover overlooked structures, raising the question of whether similar gains are possible beyond NMR.",
+    "authors": [
+     "Jiarun Liu",
+     "Yutang Ge",
+     "Xueqing Chen",
+     "Changhao Nai",
+     "Boxiao Wang",
+     "Zhaoran Feng",
+     "Yaning Cui",
+     "Hanzheng Li",
+     "Peng Jin",
+     "Fanjie Xu",
+     "Xiaohong Ji",
+     "Tianci Yangfeng",
+     "Junjie Wang",
+     "Yongqi Jin",
+     "Zheng Zhang",
+     "Hongshuai Wang",
+     "Muhao Ge",
+     "Dongxu Cui",
+     "Qi Wen",
+     "Zexu Xiao",
+     "Kun Liu",
+     "Jiankun Wang",
+     "Jinbo Hu",
+     "Wenbo Shen",
+     "Baoshuo Jia",
+     "Ye Li",
+     "Ruoxue Liao",
+     "Linfeng Zhang",
+     "Weinan E",
+     "Guojiang Zhao",
+     "Zhifeng Gao"
+    ],
+    "published": "2026-12-28T11:33:29Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.44769",
+    "url": "https://arxiv.org/abs/2612.44769",
+    "title": "Adapting Molecular Foundation Models for Macrocyclic Peptide Affinity Prediction via Robust Proxy Rehearsal",
+    "abstract": "Adapting a molecular foundation model to macrocyclic peptides should improve peptide affinity prediction without losing the small-molecule accuracy the model already has. We call keeping that accuracy retention. Retention is hard even to measure here, because the model's original affinity corpus is not released: it has to be estimated on a proxy built from public measurements, whose protein-family composition and coverage differ from the true pretraining mixture. We therefore ask which per-family quantity should be controlled when the proxy is imperfect. Minimising the largest absolute family risk is not enough, because the hardest family may be one that adaptation has already improved. Controlling each family's degradation relative to the pretrained model is enough: we show that the largest such degradation is exactly the worst-case retention over all family compositions of the source, and a conditional bound separates the effects of finite sampling, within-family mismatch and missing coverage. We turn this into Robust Proxy Rehearsal (RPR), which rehearses proxy data under reference-relative penalties and adaptively emphasises the families that degrade during adaptation. Instantiated with Boltz-2 and run over three random seeds, RPR improves on uniform replay on both sides of the trade-off, raising the median within-family Spearman correlation from 0.38 to 0.46 on small molecules and from 0.17 to 0.26 on macrocycles, while also improving two external peptide benchmarks; it also halves the largest per-family degradation on held-out small-molecule data, from 0.44 down to 0.23. The code is publicly available at https://github.com/lokali/RPR.",
+    "authors": [
+     "Loka Li",
+     "Kun Zhang"
+    ],
+    "published": "2026-12-28T12:36:58Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.44996",
+    "url": "https://arxiv.org/abs/2612.44996",
+    "title": "CryoEmu: From Raw Cryo-EM Particles to All-Atom Biomolecular Ensembles via Pair-Representation Mixtures",
+    "abstract": "Cryo-electron microscopy (cryo-EM) can capture individual copies of a molecular machine at many stages of its functional cycle. In routine single-particle analysis, the demands on expert time and computing resources often limit atomic modelling to a few well-populated states. We develop CryoEmu to model a broader range of conformations directly from particle images, without first reconstructing a density map for each state. CryoEmu represents an ensemble as a mixture model in the pair representation space of a pretrained biomolecular diffusion model, either Boltz2 or BioEmu2. We train our ensembles by maximum a posteriori estimation, marginalise over unknown particle poses and adapt the number of mixture components by split-merge expectation maximisation. For the bacterial DNA damage sensor UvrA, CryoEmu recovers both activated conformations, including one that neither base model sampled. For the ABC transporter MsbA, it recovers inward- and outward-open states, a feat that requires significant large-scale conformational change away from the unguided base model. From a heterogeneous, unlabelled MsbA particle set, CryoEmu identified the known PDB-deposited states as well as hinting at a previously uncharacterised intermediate state.",
+    "authors": [
+     "James M. Krieger",
+     "Adam Foster",
+     "Sarah Lewis",
+     "Alexandru-Nicolae Popescu",
+     "Wai Shing Tang",
+     "Frank Noé",
+     "Radoslav I. Enchev"
+    ],
+    "published": "2026-12-28T15:18:39Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG",
+     "q-bio.BM"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.45361",
+    "url": "https://arxiv.org/abs/2612.45361",
+    "title": "Molecular Dynamics with Universal Hamiltonian Flow Maps Across Chemical Space",
+    "abstract": "Machine-learned force fields (MLFFs) have substantially reduced the cost of predicting quantum-mechanical forces, yet molecular dynamics remains limited by the need for sequential femtosecond integration steps. Here, we show that the same static datasets used to train general-purpose MLFFs suffice to train a transferable, large-timestep molecular propagator, without generating reference trajectories. Our approach learns universal Hamiltonian flow maps (UHFMs) by combining instantaneous force matching with temporal self-consistency across integration timesteps. Trained on nearly four million static structures and quantum-mechanical force labels, a single UHFM generalizes across molecular systems, conformations and a continuous range of integration timesteps without per-system fine-tuning. At timesteps of 25fs, our model closely reproduces conformational populations and transition statistics of conventional MLFF simulations and achieves 27x higher throughput than a state-of-the-art MLFF for a system of 192,000 atoms. The same UHFM model captures complex biomolecular processes, including protein-ligand dissociation. By varying the timestep, simulations can automatically fast-forward through metastable states and slow down to resolve molecular events of interest in greater detail. Thus UHFMs enable learning of transferable finite-time dynamics. Our approach opens a scalable path to accelerating long-timescale molecular simulations.",
+    "authors": [
+     "Winfried Ripken",
+     "Michael Plainer",
+     "Gregor Lied",
+     "J. Thorben Frank",
+     "Max Eissler",
+     "Oliver T. Unke",
+     "Frank Noé",
+     "Klaus-Robert Müller",
+     "Stefan Chmiela"
+    ],
+    "published": "2026-12-28T18:50:34Z",
+    "primary": "physics.chem-ph",
+    "cats": [
+     "physics.chem-ph",
+     "cs.LG",
+     "physics.comp-ph",
+     "q-bio.BM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
