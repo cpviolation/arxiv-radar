@@ -1,0 +1,1147 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T14:54+00:00",
+ "window": [
+  "2026-12-30T14:54+00:00",
+  "2027-01-01T14:54+00:00"
+ ],
+ "scanned": 329,
+ "topics": {
+  "charm": [
+   {
+    "id": "2612.49934",
+    "url": "https://arxiv.org/abs/2612.49934",
+    "title": "The Isovector Scalar Resonance $a_0(1710)$: Experimental Status, Theoretical Interpretations, and Search Strategies",
+    "abstract": "The isovector scalar meson $a_0(1710)$, with quantum numbers $I^G(J^{PC})=1^-(0^{++})$, is one of the least understood light scalar mesons above 1~GeV. Its existence was first claimed in the decay $η_c\\toηπ^+π^-$ by the {\\it BABAR} Collaboration, and was inferred indirectly from the isospin structure of the $K_S^0K_S^0$ channels in the precess $D_s^+\\to f_0/a_0(1710)π^+\\to K_S^0K_S^0π^+$ by the BESIII Collaboration. It has been established in two other independent amplitude analyses: the decay $D_s^+\\to K_S^0K^+π^0$ by the BESIII Collaboration and the process $η_c \\to K_S^0 K π$ in $B$ decay by the LHCb Collaboration. These experimental measurements, however, do not agree with each other, where the reported masses span $1704$ to $1817$~MeV and the widths $97$ to $140$~MeV, a spread comparable to the widths themselves. This review collects the experimental determinations and examines what they imply for the internal structure of the state. We compare the three principal theoretical pictures---the conventional $q\\bar{q}$ quark-model assignment, the compact tetraquark interpretation, the $K^*\\bar K^*$ molecular or dynamically generated picture. We then organise the proposed production channels by category (charmed-meson weak decays, charmonium decays, two-photon fusion, hadroproduction, and $B$ decays), indicate which have already been measured and which remain predictions, and identify the observables that can discriminate between the interpretations. The review closes with the prospects at BESIII, Belle~II, STCF, and LHCb.",
+    "authors": [
+     "En Wang",
+     "De-Min Li",
+     "Ju-Jun Xie",
+     "Li-Sheng Geng",
+     "Wei-Hong Liang",
+     "Chu-Wen Xiao",
+     "Bing-Song Zou"
+    ],
+    "published": "2026-12-31T07:03:40Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.50614",
+    "url": "https://arxiv.org/abs/2612.50614",
+    "title": "Exploring the weak decay dynamics of bottom-charmed baryons: Nonleptonic decays into double-charmed baryons",
+    "abstract": "In this paper, we investigate five two-body nonleptonic decays of bottom-charmed baryons induced by the tree-level $b\\to{c\\bar{u}d}$ weak transition, \\textit{i.e.,} $Ξ_{bc}^{+}\\toΞ_{cc}^{++}π^{-}$, $Ξ_{bc}^{+}\\toΞ_{cc}^{+}π^{0}$, $Ξ_{bc}^{0}\\toΞ_{cc}^{+}π^{-}$, $Ω_{bc}^{0}\\toΩ_{cc}^{+}π^{-}$, and $Ω_{bc}^{0}\\toΞ_{cc}^{+}K^{-}$ processes. Both the $W$-emission and $W$-exchange contributions are evaluated within the nonrelativistic quark model using dynamically determined baryon wave functions obtained by numerically solving the corresponding three-body Schrödinger equations with a nonrelativistic potential model. Our results show that the three channels dominated by the external $W$-emission ($T$) diagrams have large branching fractions, with $\\mathcal{B}(Ξ_{bc}^{+}\\toΞ_{cc}^{++}π^{-})=7.21\\times10^{-4}$, $\\mathcal{B}(Ξ_{bc}^{0}\\toΞ_{cc}^{+}π^{-})=1.85\\times10^{-4}$, and $\\mathcal{B}(Ω_{bc}^{0}\\toΩ_{cc}^{+}π^{-})=4.74\\times10^{-4}$. Moreover, although the $W$-exchange amplitudes are much smaller than those contributed by the $T$ diagrams, they are comparable in magnitude to the inner $W$-emission ($C^{\\prime}$) amplitudes. The interference between the $W$-emission and $W$-exchange amplitudes can therefore significantly modify the total branching fractions, particularly for the channel $Ξ_{bc}^{+}\\toΞ_{cc}^{+}π^{0}$. Finally, based on the experimentally observed decay modes of the double-charmed baryons, we also discuss possible reconstruction chains for the predicted nonleptonic decays, providing useful guidance for future experimental searches for bottom-charmed baryons.",
+    "authors": [
+     "Yu-Shuai Li"
+    ],
+    "published": "2026-12-31T14:45:20Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.50954",
+    "url": "https://arxiv.org/abs/2612.50954",
+    "title": "Improved $Λ_b \\to p$ and $Λ_b \\to Λ_c$ form factors from lattice QCD and application to $|V_{ub}/V_{cb}|$ and $R(Λ_c)$",
+    "abstract": "I present new lattice-QCD determinations of the $Λ_b \\to p$ and $Λ_b \\to Λ_c$ vector and axial-vector form factors, based on RBC/UKQCD gauge configurations with 2+1 flavors of domain-wall fermions. Compared to the work published in 2015, the new calculations include three additional ensembles (one with an approximately physical pion mass, one with a finer lattice spacing, and one with another volume) and use only unitary light-quark masses with large $m_πL$. Further improvements include a more accurate tuning of the charm and bottom anisotropic clover action parameters, the use of model averaging in the correlation-function-ratio fits, and the use of Gopal-Gubernari $z$-expansion parametrizations with dispersive bounds and asymptotic-behavior constraints. From the LHCb measurement of the ratio of partially integrated $Λ_b \\to p μ^-\\barν_μ$ and $Λ_b \\to Λ_c μ^-\\barν_μ$ decay rates with an updated normalization branching fraction that includes a new BESIII result, I obtain $|V_{ub}/V_{cb}|=0.0905 \\pm 0.0045$, which yields $|V_{ub}|=(3.68\\pm 0.22)\\times 10^{-3}$ when multiplied by the 2026 Particle Data Group average of $|V_{cb}|$. The Standard-Model prediction of the $τ$-vs-$μ$ ratio $R(Λ_c)$ using the new form factors is $0.3131\\pm0.0085$, which is consistent with the LHCb measurement. The $Λ_b \\to Λ_c$ form factors at zero recoil are also compared to the operator-product expansion, and are found to have central values slightly below the sum-rule bounds, while being consistent with saturating them within the uncertainties.",
+    "authors": [
+     "Stefan Meinel"
+    ],
+    "published": "2026-12-31T17:27:09Z",
+    "primary": "hep-lat",
+    "cats": [
+     "hep-lat",
+     "hep-ex",
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.49206",
+    "url": "https://arxiv.org/abs/2612.49206",
+    "title": "Prompt atmospheric neutrinos and the dilute-dense CGC: a reappraisal",
+    "abstract": "We present a computation of charm production in $pp$ and $pA$ collisions and the resulting prompt atmospheric neutrino fluxes in the hybrid Colour Glass Condensate (CGC) approach. We work at leading order and rescale our predictions by $K$-factors fitted to LHCb experimental data. We compare our results to earlier calculations in standard collinear factorisation and in the dipole picture. We also carefully study the various approximations under which our CGC calculation reduces to these dipole approaches and the impact of these approximations on the predictions. In addition, we accompany our predictions with an estimate of uncertainties arising from different inputs, and discuss the kinematic limits of our approach, which is best suited to high energies. Our predictions for the prompt neutrino fluxes agree well with those obtained in collinear factorisation, and lie well below the IceCube upper limits.",
+    "authors": [
+     "Maria Vittoria Garzelli",
+     "Allencris John Rubesh Rajan",
+     "Pieter Taels"
+    ],
+    "published": "2026-12-30T19:02:40Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.HE"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.50086",
+    "url": "https://arxiv.org/abs/2612.50086",
+    "title": "Node-Sensitive Decay Hierarchies in an All-Charm Tetraquark Radial Family",
+    "abstract": "Radial-node interference can drive opposite changes in relative decay couplings for all-charm tetraquarks with nearly identical mass spectra. The three structures observed by CMS are treated as possible $2S$--$4S$ members of a $2^{++}$ radial family. After a common $2S$ calibration, two Cornell Hamiltonians predict $3S$--$5S$ masses that differ by at most $16~\\mathrm{MeV}$. With the same Gaussian decay kernel and state-independent channel factors, the ratio of squared bare couplings to $J/ψψ(2S)$ and $J/ψJ/ψ$ decreases from $4S$ to the extrapolated $5S$ state in Model I and increases in Model II. In a representative test, removing the sign alternation of the $5S$ radial wave function makes both ratios decrease. The contrast persists at all six sampled Gaussian ranges from $5$ to $10~\\mathrm{GeV}^{-1}$ but disappears for exponential kernels matched in rms radius. Under factorized dressing and production, a joint amplitude analysis could test these predictions through a double ratio of pole couplings.",
+    "authors": [
+     "Bing-Dong Wan",
+     "Sheng-Qi Zhang"
+    ],
+    "published": "2026-12-31T08:57:24Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.50740",
+    "url": "https://arxiv.org/abs/2612.50740",
+    "title": "QPty: A high-performance software package for efficient and robust electron ptychography",
+    "abstract": "Multislice electron ptychography enables atomic-resolution phase-contrast imaging and three-dimensional structural characterization beyond the resolution limits of conventional imaging methods. However, its widespread adoption remains limited by high computational costs, substantial memory requirements, and sensitivity to experimental uncertainties. Here, we introduce QPty, a new CUDA C/C++ software package that implements the least-squares maximum-likelihood ptychographic algorithm, supports mixed-state probes and multislice objects, and incorporates dedicated modules to account for experimental uncertainties. QPty is optimized for computationally demanding multislice reconstructions, with improvements in computational efficiency, convergence, robustness, and accuracy. Benchmarked on consumer-grade GPUs using 4D-STEM datasets, QPty achieves iteration rates 1.6-4.8 times those of PtyRAD and 7.5-44.8 times those of fold_slice, while reducing GPU memory consumption by factors of 1.4-5.9 and 1.5-5.2, respectively. Reconstructions of experimental 4D-STEM data from PrScO$_3$ demonstrate isotropic lateral information transfer down to 20 pm, a depth resolution of 2.0 nm, a precision of 0.4 pm in Pr atomic positions, and a relative precision better than 3% in phase magnitude. To mitigate scan instabilities, QPty incorporates optimized object-gradient and intensity-gradient methods for probe-position correction, with the latter exhibiting greater robustness against severe scan distortions. By combining computational efficiency with quantitative accuracy, QPty enables near-real-time feedback over practical fields of view, resolving point-defect features in approximately 5 s on a single consumer-grade GPU. These capabilities make quantitative multislice electron ptychography more accessible for routine structural characterization in both fundamental research and industrial applications.",
+    "authors": [
+     "Xingke Fu",
+     "Pengcheng Li",
+     "Hongbo Han",
+     "Huaicheng Yuan",
+     "Zhen Chen"
+    ],
+    "published": "2026-12-31T15:47:08Z",
+    "primary": "cond-mat.mtrl-sci",
+    "cats": [
+     "cond-mat.mtrl-sci",
+     "physics.data-an"
+    ],
+    "topics": [
+     "charm"
+    ]
+   },
+   {
+    "id": "2612.50925",
+    "url": "https://arxiv.org/abs/2612.50925",
+    "title": "Nucleon scalar charges from lattice QCD at the physical point in the continuum limit",
+    "abstract": "We present the scalar charges of the nucleon in lattice QCD with $N_f=2+1+1$ twisted-mass clover-improved fermions at the physical pion mass. We use four ensembles with lattice spacings between 0.080 and 0.049 fm and spatial extents of 5.1-5.5 fm to obtain the isovector, isoscalar light, strange and charm scalar charges, $g_S^{u-d}$, $g_S^{u+d}$, $g_S^{s}$ and $g_S^{c}$, respectively, evaluating both connected and disconnected contributions to the nucleon three-point functions. The excited state analysis and continuum limit is taken in one global fit of all four gauge ensembles. The scalar currents are renormalized nonperturbatively in the RI'-MOM scheme and converted to $\\overline{\\rm MS}$ at 2 GeV. We obtain $g_S^{u-d}=1.04(20)(3)$, $g_S^{u+d}=14.8(2.1)(0.7)$, $g_S^{s}=0.59(17)(3)$ and $g_S^{c}=0.057(75)(21)$, where the first error is statistical and the second systematic. We also extract the strangeness content $y\\equiv 2g_S^{s}/g_S^{u+d}=0.080(24)$ and the strong contribution to the neutron-proton mass difference, $(m_n-m_p)_{\\rm QCD}=2.7(5)$ MeV.",
+    "authors": [
+     "C. Alexandrou",
+     "C. Iona",
+     "G. Koutsou",
+     "Y. Li",
+     "S. Paul",
+     "G. Spanoudes"
+    ],
+    "published": "2026-12-31T17:11:49Z",
+    "primary": "hep-lat",
+    "cats": [
+     "hep-lat",
+     "hep-ph",
+     "nucl-th"
+    ],
+    "topics": [
+     "charm"
+    ]
+   }
+  ],
+  "cp": [],
+  "b": [
+   {
+    "id": "2612.49934",
+    "url": "https://arxiv.org/abs/2612.49934",
+    "title": "The Isovector Scalar Resonance $a_0(1710)$: Experimental Status, Theoretical Interpretations, and Search Strategies",
+    "abstract": "The isovector scalar meson $a_0(1710)$, with quantum numbers $I^G(J^{PC})=1^-(0^{++})$, is one of the least understood light scalar mesons above 1~GeV. Its existence was first claimed in the decay $η_c\\toηπ^+π^-$ by the {\\it BABAR} Collaboration, and was inferred indirectly from the isospin structure of the $K_S^0K_S^0$ channels in the precess $D_s^+\\to f_0/a_0(1710)π^+\\to K_S^0K_S^0π^+$ by the BESIII Collaboration. It has been established in two other independent amplitude analyses: the decay $D_s^+\\to K_S^0K^+π^0$ by the BESIII Collaboration and the process $η_c \\to K_S^0 K π$ in $B$ decay by the LHCb Collaboration. These experimental measurements, however, do not agree with each other, where the reported masses span $1704$ to $1817$~MeV and the widths $97$ to $140$~MeV, a spread comparable to the widths themselves. This review collects the experimental determinations and examines what they imply for the internal structure of the state. We compare the three principal theoretical pictures---the conventional $q\\bar{q}$ quark-model assignment, the compact tetraquark interpretation, the $K^*\\bar K^*$ molecular or dynamically generated picture. We then organise the proposed production channels by category (charmed-meson weak decays, charmonium decays, two-photon fusion, hadroproduction, and $B$ decays), indicate which have already been measured and which remain predictions, and identify the observables that can discriminate between the interpretations. The review closes with the prospects at BESIII, Belle~II, STCF, and LHCb.",
+    "authors": [
+     "En Wang",
+     "De-Min Li",
+     "Ju-Jun Xie",
+     "Li-Sheng Geng",
+     "Wei-Hong Liang",
+     "Chu-Wen Xiao",
+     "Bing-Song Zou"
+    ],
+    "published": "2026-12-31T07:03:40Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.49206",
+    "url": "https://arxiv.org/abs/2612.49206",
+    "title": "Prompt atmospheric neutrinos and the dilute-dense CGC: a reappraisal",
+    "abstract": "We present a computation of charm production in $pp$ and $pA$ collisions and the resulting prompt atmospheric neutrino fluxes in the hybrid Colour Glass Condensate (CGC) approach. We work at leading order and rescale our predictions by $K$-factors fitted to LHCb experimental data. We compare our results to earlier calculations in standard collinear factorisation and in the dipole picture. We also carefully study the various approximations under which our CGC calculation reduces to these dipole approaches and the impact of these approximations on the predictions. In addition, we accompany our predictions with an estimate of uncertainties arising from different inputs, and discuss the kinematic limits of our approach, which is best suited to high energies. Our predictions for the prompt neutrino fluxes agree well with those obtained in collinear factorisation, and lie well below the IceCube upper limits.",
+    "authors": [
+     "Maria Vittoria Garzelli",
+     "Allencris John Rubesh Rajan",
+     "Pieter Taels"
+    ],
+    "published": "2026-12-30T19:02:40Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "astro-ph.HE"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   },
+   {
+    "id": "2612.49641",
+    "url": "https://arxiv.org/abs/2612.49641",
+    "title": "Zombie Dark Matter as the Origin of the KM3-230213A UHE Neutrino Event: A Multi-Messenger Analysis with LHAASO Gamma-Ray Constraints",
+    "abstract": "The KM3NeT/ARCA event KM3-230213A, with reconstructed energy E_nu ~ 220 (+570/-110) PeV, is the most energetic astrophysical neutrino candidate observed. We investigate whether it can originate from decay of super-heavy dark matter (SHDM) in the Zombie dark matter framework, a thermal freezeout mechanism producing SHDM masses up to 10^9 GeV without violating unitarity. We compute the prompt gamma-ray flux from Galactic halo decays and compare it with per-bin diffuse gamma-ray measurements of LHAASO-Km2A, incorporating for the first time the energy-dependent geometric acceptance efficiency omega(delta) and D-factors for gNFW and Burkert profiles. For the preferred tau+ tau- channel at m_DM = 3 x 10^8 GeV, we derive a 95% CL lower bound tau_DM >~ (5.4 +/- 2.2) x 10^26 s, where the uncertainty reflects the 2 sigma variation in the D-factor. The lifetime for a single KM3-230213A event is tau_DM ~ (1.5 +/- 0.6) x 10^29 s, more than two orders of magnitude above the gamma-ray bound. Thus the diffuse gamma-ray data do not constrain the Zombie tau+ tau- channel, and the viable parameter space is set entirely by the neutrino observation. Hadronic b b-bar channels are more severely constrained. Closing the remaining factor of ~10^2 in sensitivity is what an indirect gamma-ray detection would require.",
+    "authors": [
+     "Guo-Li Liu",
+     "Fei Wang"
+    ],
+    "published": "2026-12-31T02:53:52Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "b"
+    ]
+   },
+   {
+    "id": "2612.50683",
+    "url": "https://arxiv.org/abs/2612.50683",
+    "title": "Isospin-violating decays $X(3872)\\toπ^0χ_{cJ}$ in QCD sum rules",
+    "abstract": "Motivated by the recent evidence for $X(3872)\\toπ^0χ_{c0}$, we study the isospin-violating decays $X(3872)\\toπ^0χ_{cJ}$ ($J=0,1,2$) within three-point and light-cone QCD sum rules, using molecular and diquark-antidiquark interpolating currents. The three-point sum rules do not reproduce the observed dominance of the $π^0χ_{c0}$ channel. From the light-cone sum rules, we obtain for both currents $Γ(π^0χ_{c0})/Γ(π^0χ_{c1})=4.27^{+1.59}_{-0.88}$ and $Γ(π^0χ_{c0})/Γ(π^0χ_{c2})=1.57^{+0.36}_{-0.27}$. For the isospin mixing angle $θ=28.8^\\circ$ obtained from the LHCb data, the width $Γ(π^0χ_{c0})$ is $77^{+31}_{-27}$ keV for the molecular and $67^{+30}_{-24}$ keV for the diquark-antidiquark current. These results are compatible with the experimental data, including the observed dominance of the $π^0χ_{c0}$ channel. More precise measurements of the $π^0χ_{c1}$ and $π^0χ_{c2}$ channels would test the predicted hierarchy.",
+    "authors": [
+     "T. M. Aliev",
+     "S. Bilmis",
+     "M. Savci"
+    ],
+    "published": "2026-12-31T15:21:48Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.50954",
+    "url": "https://arxiv.org/abs/2612.50954",
+    "title": "Improved $Λ_b \\to p$ and $Λ_b \\to Λ_c$ form factors from lattice QCD and application to $|V_{ub}/V_{cb}|$ and $R(Λ_c)$",
+    "abstract": "I present new lattice-QCD determinations of the $Λ_b \\to p$ and $Λ_b \\to Λ_c$ vector and axial-vector form factors, based on RBC/UKQCD gauge configurations with 2+1 flavors of domain-wall fermions. Compared to the work published in 2015, the new calculations include three additional ensembles (one with an approximately physical pion mass, one with a finer lattice spacing, and one with another volume) and use only unitary light-quark masses with large $m_πL$. Further improvements include a more accurate tuning of the charm and bottom anisotropic clover action parameters, the use of model averaging in the correlation-function-ratio fits, and the use of Gopal-Gubernari $z$-expansion parametrizations with dispersive bounds and asymptotic-behavior constraints. From the LHCb measurement of the ratio of partially integrated $Λ_b \\to p μ^-\\barν_μ$ and $Λ_b \\to Λ_c μ^-\\barν_μ$ decay rates with an updated normalization branching fraction that includes a new BESIII result, I obtain $|V_{ub}/V_{cb}|=0.0905 \\pm 0.0045$, which yields $|V_{ub}|=(3.68\\pm 0.22)\\times 10^{-3}$ when multiplied by the 2026 Particle Data Group average of $|V_{cb}|$. The Standard-Model prediction of the $τ$-vs-$μ$ ratio $R(Λ_c)$ using the new form factors is $0.3131\\pm0.0085$, which is consistent with the LHCb measurement. The $Λ_b \\to Λ_c$ form factors at zero recoil are also compared to the operator-product expansion, and are found to have central values slightly below the sum-rule bounds, while being consistent with saturating them within the uncertainties.",
+    "authors": [
+     "Stefan Meinel"
+    ],
+    "published": "2026-12-31T17:27:09Z",
+    "primary": "hep-lat",
+    "cats": [
+     "hep-lat",
+     "hep-ex",
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b"
+    ]
+   }
+  ],
+  "spectroscopy": [
+   {
+    "id": "2612.50086",
+    "url": "https://arxiv.org/abs/2612.50086",
+    "title": "Node-Sensitive Decay Hierarchies in an All-Charm Tetraquark Radial Family",
+    "abstract": "Radial-node interference can drive opposite changes in relative decay couplings for all-charm tetraquarks with nearly identical mass spectra. The three structures observed by CMS are treated as possible $2S$--$4S$ members of a $2^{++}$ radial family. After a common $2S$ calibration, two Cornell Hamiltonians predict $3S$--$5S$ masses that differ by at most $16~\\mathrm{MeV}$. With the same Gaussian decay kernel and state-independent channel factors, the ratio of squared bare couplings to $J/ψψ(2S)$ and $J/ψJ/ψ$ decreases from $4S$ to the extrapolated $5S$ state in Model I and increases in Model II. In a representative test, removing the sign alternation of the $5S$ radial wave function makes both ratios decrease. The contrast persists at all six sampled Gaussian ranges from $5$ to $10~\\mathrm{GeV}^{-1}$ but disappears for exponential kernels matched in rms radius. Under factorized dressing and production, a joint amplitude analysis could test these predictions through a double ratio of pole couplings.",
+    "authors": [
+     "Bing-Dong Wan",
+     "Sheng-Qi Zhang"
+    ],
+    "published": "2026-12-31T08:57:24Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.50419",
+    "url": "https://arxiv.org/abs/2612.50419",
+    "title": "J-PARC K10 Yellow Report 2026",
+    "abstract": "Understanding how hadronic matter emerges from quarks and gluons through Quantum Chromodynamics (QCD) is a central challenge of modern nuclear and particle physics. Although QCD is established as the fundamental theory of strong interactions, the mechanisms governing confinement, hadron structure, and the emergence of effective degrees of freedom remain incompletely understood. To extend the scientific reach of the J-PARC Hadron Experimental Facility, the K10 beamline is proposed to provide high-intensity, high-momentum-separated kaon and other secondary hadron beams for next-generation hadron physics experiments. The K10 program places multi-strangeness hadron physics at its scientific core. Systematic studies of multi-strange baryons and their interactions provide powerful probes of intrinsic quark dynamics, spin-dependent interactions, and possible diquark correlations, with reduced meson-cloud effects. Systematic spectroscopy of excited $Ξ$ and $Ω$ baryons will probe the effective degrees of freedom governing baryon structure, while studies of the $ΩN$ interaction will extend our knowledge of hadronic forces into the multi-strangeness sector and provide new input relevant to dense hadronic matter. Beyond this core program, K10 will enable broader studies in hadron spectroscopy, hadron structure, exotic hadrons, antiproton-induced reactions, and related areas of hadron physics. This Yellow Report summarizes the scientific motivations and physics opportunities of K10, together with the conceptual design, ongoing optimization, and development of the beamline and experimental systems. It also discusses the international context of K10 and its role as a future experimental platform for systematic studies of hadron structure and non-perturbative QCD.",
+    "authors": [
+     "The J-PARC K10 Collaboration",
+     "Patrick Achenbach",
+     "Breno Agatão",
+     "Jung Keun Ahn",
+     "Takaya Akaishi",
+     "Moskov Amaryan",
+     "Kazuya Aoki",
+     "Ahmad Jafar Arifi",
+     "Shiyeon Beatty",
+     "William Briscoe",
+     "Wen-Chen Chang",
+     "Myung-Ki Cheoun",
+     "Dahyun Choi",
+     "Ho-Meoyng Choi",
+     "Seongjae Choi",
+     "Wookhee Choi",
+     "Darwin Alexander Co",
+     "Philip Cole",
+     "Sean Dobbs",
+     "Takumi Doi",
+     "Akinobu Dote",
+     "Bruno El-Bennich",
+     "Garam Hahn",
+     "Junho Han",
+     "Tadashi Hashimoto",
+     "Shuhei Hayakawa",
+     "Ryotaro Honda",
+     "Byungsik Hong",
+     "Parada Tobel Paraduan Hutauruk",
+     "Ji-Gwang Hwang",
+     "Tetsuo Hyodo",
+     "Natsumi Ikeno",
+     "Takatsugu Ishikawa",
+     "Rishav Kumar Jaiswal",
+     "Kyungseon Joo",
+     "Wooseung Jung",
+     "Byungmin Kang",
+     "Daekyoung Kang",
+     "Donghyun Kim",
+     "Eun-Joo Kim",
+     "Eun-San Kim",
+     "Hee-Jin Kim",
+     "Hyun-Chul Kim",
+     "Jun-Young Kim",
+     "Sang-Ho Kim",
+     "Shin Hyung Kim",
+     "Su-Hun Kim",
+     "Sung Hyun Kim",
+     "Woo Hyeong Kim",
+     "Yongsun Kim",
+     "Young Jin Kim",
+     "Young Jun Kim",
+     "Tomona Kinugawa",
+     "Ryo Kobayakawa",
+     "Toru Kojo",
+     "Shunzo Kumano",
+     "Kenshin Kuroki",
+     "Hyukjin Kwon",
+     "Kihong Kwon",
+     "Haein Lee",
+     "Taeyoon Lee",
+     "Woojin Lee",
+     "Horst Lenske",
+     "GeiYoub Lim",
+     "Sanghoon Lim",
+     "Po-Ju Lin",
+     "Qi-Fang Lü",
+     "Koji Miwa",
+     "Keigo Mizutani",
+     "Victor Mokeev",
+     "Yuhei Morino",
+     "Hideko Nagahiro",
+     "Satoshi N. Nakamura",
+     "Seung-il Nam",
+     "Megumi Naruki",
+     "Masayuki Niyama",
+     "Hiroyuki Noumi",
+     "Genki Nukazuka",
+     "Saehanseul Oh",
+     "Fumiya Oura",
+     "Kyoichiro Ozawa",
+     "Sungwoo Park",
+     "Sun Young Ryu",
+     "Fuminori Sakuma",
+     "Andrei Sarantsev",
+     "Shinya Sawada",
+     "Takahiro Sawada",
+     "Axel Schmidt",
+     "Jorge Segovia",
+     "Jun Shi",
+     "Eunkyoung Shin",
+     "Kotaro Shirotori",
+     "Hyeon-Dong Son",
+     "Sangyeong Son",
+     "Igor Strakovsky",
+     "Daiki Suenaga",
+     "Ken Suzuki",
+     "Hitoshi Takahashi",
+     "Sachiko Takeuchi",
+     "Makoto Takizawa",
+     "Kazuhiro Tanaka",
+     "Kiyoshi Tanida",
+     "Natsuki Tomida",
+     "Akihisa Toyoda",
+     "Kazuo Tsushima",
+     "GuangJuan Wang",
+     "Akira Watanabe",
+     "Takumi Yamaga",
+     "Junko Yamagata-Sekihara",
+     "Yasuhiro Yamaguchi",
+     "Takeshi Yamamoto",
+     "Shunsuke Yasunaga",
+     "In-Kwon Yoo",
+     "Jae Hyeok Yoo",
+     "Inseok Yoon"
+    ],
+    "published": "2026-12-31T12:57:38Z",
+    "primary": "nucl-ex",
+    "cats": [
+     "nucl-ex",
+     "hep-ex",
+     "nucl-th",
+     "physics.ins-det"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.49506",
+    "url": "https://arxiv.org/abs/2612.49506",
+    "title": "High Energy Resolution and Fast Timing Associated Particle Imaging with HPGe Detectors",
+    "abstract": "Deuterium-tritium associated particle imaging uses the nearly back-to-back emission of an $α$-particle and a 14.1-MeV neutron to tag the neutron's emission time and direction. Coincidence measurements of prompt $γ$-rays can then provide three-dimensional, spatially resolved elemental information. Conventional associated particle imaging systems use fast scintillators for $α$-particle and $γ$-ray detection, achieving time-of-flight resolutions of approximately 1 ns, but their $γ$-ray energy resolution limits the separation of closely spaced spectral lines in some applications. For example, LaBr$_3$(Ce) provides approximately 3% energy resolution at 662 keV, compared with approximately 0.3% for high-purity germanium. Cylindrical coaxial germanium detectors have traditionally offered poorer timing resolution, typically 4-10 ns after optimization with $^{60}$Co sources (1173 and 1332 keV) and 17 ns or more in reported associated particle imaging systems, limiting their use for background suppression and/or depth-resolved imaging. We demonstrate an associated particle imaging system incorporating a high-purity germanium detector with a timing resolution of 3.5 ns full width at half maximum at 1312 keV. This performance was obtained using digital constant-fraction discrimination with offline optimization of the timing parameters, supported by careful control of electronic noise. The result narrows the timing gap between germanium detectors and scintillators while retaining the substantially better energy resolution of germanium. Combining nanosecond-scale timing with high-resolution $γ$-ray spectroscopy could improve elemental identification and reduce spectral interference in applications including prompt $γ$-ray cross-section measurements, security screening, mineral assay, and planetary exploration.",
+    "authors": [
+     "Mauricio Ayllon Unzueta",
+     "Jon C. Batchelder",
+     "Emanuel V. Chimanski",
+     "Juan Cristhian Luque Gutierrez",
+     "John O. Goldsten",
+     "Arun Persaud",
+     "Jack T. Wilson",
+     "C. Joseph Henderson",
+     "Lee A. Bernstein",
+     "Julius Meyer",
+     "Patrick N. Peplowski"
+    ],
+    "published": "2026-12-31T00:19:27Z",
+    "primary": "physics.ins-det",
+    "cats": [
+     "physics.ins-det",
+     "nucl-ex"
+    ],
+    "topics": [
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.49934",
+    "url": "https://arxiv.org/abs/2612.49934",
+    "title": "The Isovector Scalar Resonance $a_0(1710)$: Experimental Status, Theoretical Interpretations, and Search Strategies",
+    "abstract": "The isovector scalar meson $a_0(1710)$, with quantum numbers $I^G(J^{PC})=1^-(0^{++})$, is one of the least understood light scalar mesons above 1~GeV. Its existence was first claimed in the decay $η_c\\toηπ^+π^-$ by the {\\it BABAR} Collaboration, and was inferred indirectly from the isospin structure of the $K_S^0K_S^0$ channels in the precess $D_s^+\\to f_0/a_0(1710)π^+\\to K_S^0K_S^0π^+$ by the BESIII Collaboration. It has been established in two other independent amplitude analyses: the decay $D_s^+\\to K_S^0K^+π^0$ by the BESIII Collaboration and the process $η_c \\to K_S^0 K π$ in $B$ decay by the LHCb Collaboration. These experimental measurements, however, do not agree with each other, where the reported masses span $1704$ to $1817$~MeV and the widths $97$ to $140$~MeV, a spread comparable to the widths themselves. This review collects the experimental determinations and examines what they imply for the internal structure of the state. We compare the three principal theoretical pictures---the conventional $q\\bar{q}$ quark-model assignment, the compact tetraquark interpretation, the $K^*\\bar K^*$ molecular or dynamically generated picture. We then organise the proposed production channels by category (charmed-meson weak decays, charmonium decays, two-photon fusion, hadroproduction, and $B$ decays), indicate which have already been measured and which remain predictions, and identify the observables that can discriminate between the interpretations. The review closes with the prospects at BESIII, Belle~II, STCF, and LHCb.",
+    "authors": [
+     "En Wang",
+     "De-Min Li",
+     "Ju-Jun Xie",
+     "Li-Sheng Geng",
+     "Wei-Hong Liang",
+     "Chu-Wen Xiao",
+     "Bing-Song Zou"
+    ],
+    "published": "2026-12-31T07:03:40Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "b",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.50614",
+    "url": "https://arxiv.org/abs/2612.50614",
+    "title": "Exploring the weak decay dynamics of bottom-charmed baryons: Nonleptonic decays into double-charmed baryons",
+    "abstract": "In this paper, we investigate five two-body nonleptonic decays of bottom-charmed baryons induced by the tree-level $b\\to{c\\bar{u}d}$ weak transition, \\textit{i.e.,} $Ξ_{bc}^{+}\\toΞ_{cc}^{++}π^{-}$, $Ξ_{bc}^{+}\\toΞ_{cc}^{+}π^{0}$, $Ξ_{bc}^{0}\\toΞ_{cc}^{+}π^{-}$, $Ω_{bc}^{0}\\toΩ_{cc}^{+}π^{-}$, and $Ω_{bc}^{0}\\toΞ_{cc}^{+}K^{-}$ processes. Both the $W$-emission and $W$-exchange contributions are evaluated within the nonrelativistic quark model using dynamically determined baryon wave functions obtained by numerically solving the corresponding three-body Schrödinger equations with a nonrelativistic potential model. Our results show that the three channels dominated by the external $W$-emission ($T$) diagrams have large branching fractions, with $\\mathcal{B}(Ξ_{bc}^{+}\\toΞ_{cc}^{++}π^{-})=7.21\\times10^{-4}$, $\\mathcal{B}(Ξ_{bc}^{0}\\toΞ_{cc}^{+}π^{-})=1.85\\times10^{-4}$, and $\\mathcal{B}(Ω_{bc}^{0}\\toΩ_{cc}^{+}π^{-})=4.74\\times10^{-4}$. Moreover, although the $W$-exchange amplitudes are much smaller than those contributed by the $T$ diagrams, they are comparable in magnitude to the inner $W$-emission ($C^{\\prime}$) amplitudes. The interference between the $W$-emission and $W$-exchange amplitudes can therefore significantly modify the total branching fractions, particularly for the channel $Ξ_{bc}^{+}\\toΞ_{cc}^{+}π^{0}$. Finally, based on the experimentally observed decay modes of the double-charmed baryons, we also discuss possible reconstruction chains for the predicted nonleptonic decays, providing useful guidance for future experimental searches for bottom-charmed baryons.",
+    "authors": [
+     "Yu-Shuai Li"
+    ],
+    "published": "2026-12-31T14:45:20Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph"
+    ],
+    "topics": [
+     "charm",
+     "spectroscopy"
+    ]
+   },
+   {
+    "id": "2612.50683",
+    "url": "https://arxiv.org/abs/2612.50683",
+    "title": "Isospin-violating decays $X(3872)\\toπ^0χ_{cJ}$ in QCD sum rules",
+    "abstract": "Motivated by the recent evidence for $X(3872)\\toπ^0χ_{c0}$, we study the isospin-violating decays $X(3872)\\toπ^0χ_{cJ}$ ($J=0,1,2$) within three-point and light-cone QCD sum rules, using molecular and diquark-antidiquark interpolating currents. The three-point sum rules do not reproduce the observed dominance of the $π^0χ_{c0}$ channel. From the light-cone sum rules, we obtain for both currents $Γ(π^0χ_{c0})/Γ(π^0χ_{c1})=4.27^{+1.59}_{-0.88}$ and $Γ(π^0χ_{c0})/Γ(π^0χ_{c2})=1.57^{+0.36}_{-0.27}$. For the isospin mixing angle $θ=28.8^\\circ$ obtained from the LHCb data, the width $Γ(π^0χ_{c0})$ is $77^{+31}_{-27}$ keV for the molecular and $67^{+30}_{-24}$ keV for the diquark-antidiquark current. These results are compatible with the experimental data, including the observed dominance of the $π^0χ_{c0}$ channel. More precise measurements of the $π^0χ_{c1}$ and $π^0χ_{c2}$ channels would test the predicted hierarchy.",
+    "authors": [
+     "T. M. Aliev",
+     "S. Bilmis",
+     "M. Savci"
+    ],
+    "published": "2026-12-31T15:21:48Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "b",
+     "spectroscopy"
+    ]
+   }
+  ],
+  "ml-hep": [
+   {
+    "id": "2612.49394",
+    "url": "https://arxiv.org/abs/2612.49394",
+    "title": "Collider Searches for Physics Beyond the Standard Model",
+    "abstract": "The discovery of the Higgs boson at the CERN Large Hadron Collider (LHC) completed the particle content of the Standard Model (SM). Yet the nature of dark matter, the origin of neutrino masses and the matter--antimatter asymmetry of the Universe remain unexplained. This contribution reviews the experimental and theoretical motivations for physics beyond the SM, the collider phenomenology of representative models and the strategies employed in the search for new particles and interactions. We discuss the limits and anomalies from the LHC Run~2 searches, what they imply for these models, and the discovery potential of the High-Luminosity LHC and future hadron, electron--positron and muon colliders. Particular attention is paid to the inverse problem of identifying the underlying theory from experimental data. Since quite different theories can give rise to very similar signatures, a signal in a single channel is not sufficient to identify its origin. We present a strategy for decoding the underlying theory, in which the correlated predictions of competing models in different channels are confronted with collider data, precision measurements, astrophysics and cosmology. The strategy combines a common database of models and signatures with the recasting of experimental searches, global likelihoods and machine learning.",
+    "authors": [
+     "Alexander Belyaev"
+    ],
+    "published": "2026-12-30T21:56:59Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex",
+     "hep-th"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.50152",
+    "url": "https://arxiv.org/abs/2612.50152",
+    "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+    "abstract": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets.",
+    "authors": [
+     "Patrick Ebel",
+     "Oleg Zlydenko",
+     "Amitay Sicherman",
+     "Justin Ginnetti",
+     "Frederik Kratzert",
+     "Grey Nearing",
+     "Gila Loike",
+     "Deborah Cohen",
+     "Shmulik Fronman",
+     "Reuven Sayag",
+     "Avinatan Hassidim",
+     "Yossi Matias",
+     "Martin Gauch"
+    ],
+    "published": "2026-12-31T09:53:02Z",
+    "primary": "cs.CV",
+    "cats": [
+     "cs.CV",
+     "physics.data-an"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.50180",
+    "url": "https://arxiv.org/abs/2612.50180",
+    "title": "AQSpike: Efficient FPGA Hardware Generation for Spiking Neural Networks",
+    "abstract": "Spiking neural networks (SNNs) are attractive for efficient and low-latency inference on FPGAs, but their recurrent dynamics pose challenges for both numerical optimization and hardware implementation. Quantization errors can alter neuron-state evolution and spike timing, while temporal mapping requires balancing latency, throughput, and resource utilization. This work presents AQSpike, an open-source training-to-FPGA framework that connects learned heterogeneous precision to bit-exact, structure-aware RTL generation. AQSpike learns fine-grained fixed-point representations for synaptic weights and neuron states within recurrent state transitions. The compiler supports fully unrolled and time-multiplexed synchronous dataflow, specializing constant arithmetic through distributed arithmetic, sparsity-aware LUT6 packing, and target-aware ternary-adder fusion. Time-multiplexed multiply-accumulate (MAC) implementations further support different throughput requirements. Across five benchmarks, complete-test-set RTL simulation confirms bit-exact agreement with the quantized software models. On MNIST, AudioMNIST, and SHD, DSP-free designs achieve 0.17-2 $μ$s latency, with arithmetic optimizations reducing LUT utilization by approximately 10-20\\% in the spiking multilayer perceptron ablations, and achieve higher throughput per LUT on all configurations. On ADC2021, AQSpike achieves 62.5 ns latency and 84.7\\% mean AUC while using over 80\\% fewer LUTs and FFs than the prior SNN implementation. On the hls4ml 150P jet classification benchmark, with spiking attention, AQSpike achieves state-of-the-art 82.5\\% accuracy, with implementations spanning initiation intervals from 4 to 6144 cycles using distributed arithmetic and serial MACs.",
+    "authors": [
+     "Chang Sun",
+     "Maria Spiropulu",
+     "Qibin Liu",
+     "Zehuan Zhang",
+     "Michael Chenxu Li",
+     "Wayne Luk",
+     "Jiangze Meng",
+     "Jiayang Li",
+     "Zhiqiang Que"
+    ],
+    "published": "2026-12-31T10:16:19Z",
+    "primary": "cs.AR",
+    "cats": [
+     "cs.AR",
+     "cs.LG",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.50329",
+    "url": "https://arxiv.org/abs/2612.50329",
+    "title": "Looking for the unexpected in Higgs decays: a signal-agnostic machine-learning search for exotic Higgs decays at FCC-ee",
+    "abstract": "At a future electron-positron Higgs factory such as FCC-ee, Higgs bosons produced together with a Z boson that decays into electrons or muons can be identified from the recoil mass alone, whatever the Higgs boson decays into. These events form an unbiased sample of Higgs decays, in which new physics could appear as rare exotic decays. Studies so far have searched for one exotic final state at a time. We propose and study a search that does not assume what the signal looks like. A classifier is trained to distinguish the tagged Higgs decays from a simulated Standard Model reference, without signal labels, and its output is turned into a calibrated counting test. With the full FCC-ee luminosity at 240~GeV, and with the uncertainty of the parton shower included, the test finds sixteen benchmark decays of very different topologies with a significance of three standard deviations at branching ratios between 0.14\\% and 1.1\\%. Its sensitivity comes mainly from features that describe the structure of the Higgs decay, rather than from the kinematics of the event as a whole. The test is robust against the mismodelling allowed by existing data, provided that the charged-particle multiplicity of Higgs decays is modelled to about 3\\% and the track impact-parameter resolution is calibrated to a similar level. A classifier that knows the signal reaches branching ratios smaller by a median factor of 3.6, which measures the price of not knowing the signal.",
+    "authors": [
+     "Rameswar Sahu"
+    ],
+    "published": "2026-12-31T12:02:25Z",
+    "primary": "hep-ph",
+    "cats": [
+     "hep-ph",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   },
+   {
+    "id": "2612.51035",
+    "url": "https://arxiv.org/abs/2612.51035",
+    "title": "Learning to Remove Interstellar Emission via Latent Space Alignment",
+    "abstract": "Accurately modelling and removing the Diffuse Interstellar Emission (IEM) is key to detecting and characterizing $γ$-ray sources and uncovering faint or novel astrophysical signals in Fermi-LAT data. In this work, we investigate representation learning for simulated Fermi-LAT $γ$-ray maps using a deep neural network (DNN) trained exclusively on the reconstruction of the $γ$-ray background. We show that the learned compressed latent space naturally separates diffuse background and source populations, with total-sky (background + source) maps forming a continuum between them according to background dominance. Building on this structure, we apply latent space alignment to map total-sky representations toward the background manifold, establishing a compact and flexible foundation for background subtraction and future conditional generative tasks.",
+    "authors": [
+     "Sanja Dumenčić",
+     "Saptashwa Bhattacharyya",
+     "Giacomo Principe",
+     "Dmitry Malyshev",
+     "Gabrijela Zaharijaš",
+     "Roberto Ruiz De Austri",
+     "Sascha Caron"
+    ],
+    "published": "2026-12-31T18:07:25Z",
+    "primary": "astro-ph.IM",
+    "cats": [
+     "astro-ph.IM",
+     "astro-ph.HE",
+     "hep-ex"
+    ],
+    "topics": [
+     "ml-hep"
+    ]
+   }
+  ],
+  "ml-methods": [
+   {
+    "id": "2612.50112",
+    "url": "https://arxiv.org/abs/2612.50112",
+    "title": "GeoTempo: Causal Equivariant Autoregressive Flows for Geometric Dynamics",
+    "abstract": "Ab initio molecular dynamics (AIMD) reveals atomic-scale motion at a computational cost that limits accessible timescales. Generative models offer a way to learn dynamics directly from trajectories, but accurately reproducing the coordinated motion of interacting atoms over successive generation steps remains challenging. We introduce GeoTempo, an SE(3)-equivariant autoregressive flow matching framework that combines equivariant many-body interactions with joint causal spatiotemporal encoding to capture how local atomic environments evolve together. During generation, node-wise equivariant attention (NEA) uses the evolving configuration to combine current spatial features with each node's own history encoded over a bounded rolling window. On both MD17 and MD22, GeoTempo reduces macro-average ADE and FDE by over 60% relative to LaM-SLidE and GSE-Flow, respectively, and it achieves competitive performance on CMU MoCap. In crystalline $β$-Li$_3$PS$_4$, its 20 ps rollouts reproduce key local structural features and lithium-transport statistics observed in AIMD.",
+    "authors": [
+     "Lingzhi Chen",
+     "Xin Xu"
+    ],
+    "published": "2026-12-31T09:19:42Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.50570",
+    "url": "https://arxiv.org/abs/2612.50570",
+    "title": "State Mamba: Spatiotemporal EEG State-Space Model with Dynamic Brain Alignment for Cross-Subject Representation",
+    "abstract": "Cross-subject EEG decoding remains a fundamental challenge due to substantial inter-subject variability in brain activity, which hinders the development of subject-independent EEG models. Despite progress in extracting cross-subject invariant features, existing studies neglect the shared neural responses that arise under similar cognitive or emotional states across individuals, limiting their ability to learn generalized and consistent EEG representations. To address the challenges, we propose State Mamba, a novel spatiotemporal EEG state-space model that explicitly models neural responses and their spatiotemporal state transitions to learn consistent and generalized representations across subjects. Innovatively, State Mamba theoretically formulates a multi-channel Mamba architecture that jointly models and aligns spatial and temporal brain state transitions, supporting principled analysis of neural responses. To enhance spatiotemporal feature fusion, we introduce the LGANN module, which adopts global-local attention to integrate long- and short-term brain activity into a compact EEG representation. Furthermore, we design two self-supervised pretext tasks to extract consistent neural patterns across subjects: (1) representation alignment to align EEG representation, and (2) pattern alignment to align their transition rules under identical conditions, jointly promoting subject-invariant EEG representations. Extensive experiments on three benchmark datasets, FACED, DEAP, and ISRUC, demonstrate the superior performance of State Mamba in cross-subject emotion and sleep recognition tasks, validating its robust generalization capability.",
+    "authors": [
+     "Weining Weng",
+     "Yang Gu",
+     "Yuan Ma",
+     "Yuchen Liu",
+     "Yingwei Zhang",
+     "Yiqiang Chen"
+    ],
+    "published": "2026-12-31T14:22:23Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49355",
+    "url": "https://arxiv.org/abs/2612.49355",
+    "title": "Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning",
+    "abstract": "In this work, we develop and study a novel instantiation of active inference in the context of neuromorphic computing; concretely, we propose the framework for what we call spiking active inference (Sp-AIF). Our computational formulation provides an important starting point for how to design an effective, more neurobiologically-plausible cognitive control system purely in the context of pulse-based transmission. Utilizing modern practical modeling tools from spiking neural networks and self-supervised learning, we demonstrate, using surrogate gradient-descent, how an active inference neuronal circuit can adapt from the ground-up, without model-transfer or distillation, i.e., it learns and conducts inference purely through spike trains while balancing the core dual objectives of epistemic foraging (an information gain-based form of intelligence exploration) and a prior preference (to provide an instrumental task-specific signal). Notably, we also develop our Sp-AIF framework to focus on self-supervised, encoder-only (joint-embedding) centric learning -- this means that our active inference circuit does not require learning a generative (decoder) model of raw sensory input and instead focuses on extracting high-level, parsimonious features that support (world) model-based reinforcement learning. We examine the efficacy of Sp-AIF on the Mujoco physics simulation platform, which includes varied robotic control tasks.",
+    "authors": [
+     "Viet Dung Nguyen",
+     "Alexander Ororbia"
+    ],
+    "published": "2026-12-30T21:07:04Z",
+    "primary": "cs.NE",
+    "cats": [
+     "cs.NE",
+     "cs.AI",
+     "cs.LG",
+     "cs.RO"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49365",
+    "url": "https://arxiv.org/abs/2612.49365",
+    "title": "GNNs: Interpolation at depth",
+    "abstract": "A surprising discovery of deep learning is that models can generalize better when they are overparameterized beyond the interpolation threshold, where they perfectly fit their training data. Deep graph neural networks (GNNs), by contrast, often fail to interpolate, making it difficult to study this regime through depth. This failure is commonly attributed to oversmoothing or vanishing gradients, but their respective roles remain unclear. We use \\emph{interpolation} as a measure of trainability and systematically evaluate batch normalization and common oversmoothing mitigation strategies across three GNN architectures, seven datasets, and depths of up to 64 layers. We find that deep GNNs interpolate most consistently when batch normalization is combined with an identity path (residual or mirrored skips), whereas strategies that alter propagation or the graph do not enable interpolation at depth. Oversmoothing at initialization as measured by rank collapse is common for deep GNNs, but is usually undone early in training when gradients do not vanish. Once a configuration interpolates, additional depth generally does not improve test accuracy for the considered datasets. These results support viewing the difficulty of training deep GNNs as an optimization problem rather than as an unavoidable consequence of oversmoothing.",
+    "authors": [
+     "Gabriel Ruge",
+     "Mikkel Romvig Grøngård",
+     "Martin Christoffersen",
+     "Morten Mørup"
+    ],
+    "published": "2026-12-30T21:20:51Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49379",
+    "url": "https://arxiv.org/abs/2612.49379",
+    "title": "Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions",
+    "abstract": "In this work we introduce neural measure spaces generated by neural operators, and we use them to approximate probability measures on infinite-dimensional spaces arising in Bayesian inverse problems for partial differential equations with random field parameters. Neural measures are parametrised families of probability measures obtained as push-forwards of a reference measure through neural network maps. When the random input is itself a function, the networks are replaced by neural operators, which are viewed as a tool of learning functions between infinite-dimensional spaces. The resulting neural measure spaces are defined independently of the specific equation, loss or surrogate, and can be used as general approximation spaces of probability measures. We show that they are expressive enough, and that estimates for function learning in infinite dimensions provide error control in Wasserstein distances. As a key application, we consider the Bayesian framework for inverse problems: an appropriate functional of the forward problem is minimised over the neural measure space, without solver data, and the resulting neural measure provides a surrogate for the likelihood. We estimate the error of the corresponding posteriors in terms of the training loss. The neural measure spaces are independent of the specific problem, and can be used in other inference tasks.",
+    "authors": [
+     "Georgios Arampatzis",
+     "Masoumeh Dashti",
+     "Stylianos Katsarakis",
+     "Charalambos Makridakis"
+    ],
+    "published": "2026-12-30T21:40:46Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG",
+     "math.NA",
+     "math.PR"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49433",
+    "url": "https://arxiv.org/abs/2612.49433",
+    "title": "Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces",
+    "abstract": "We study message passing algorithms for graphs embedded on surfaces. While existing topological deep learning methods view graphs as topological spaces, we make use of the topology of their embeddings. In applications such as drug design, our topological encoding captures crucial stereochemical information beyond connectivity without requiring the full 3D geometry. We incorporate the embedding into message passing using the cyclic order of neighbors at each node, devising three Weisfeiler-Leman (WL) algorithms. We analyze their expressivity and establish a full hierarchy among them. Within this hierarchy, we prove identification of embedded trees and of all embedded graphs, with optimal WL-dimension bounds. We evaluate graph neural networks based on our algorithms on topological property prediction tasks and chirality-sensitive molecular tasks. Our models outperform or approach the best existing models at a fraction of their training time.",
+    "authors": [
+     "Francesco Flaviano De Santis",
+     "Sebastian Lüderssen",
+     "Patrick Indri",
+     "Nils Morten Kriege",
+     "Thomas Gärtner",
+     "Tamara Drucks"
+    ],
+    "published": "2026-12-30T22:38:37Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49561",
+    "url": "https://arxiv.org/abs/2612.49561",
+    "title": "Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory",
+    "abstract": "Constitutive neural networks can fit stress-strain curves, yet most existing models remain fixed-step black-box maps in which thermodynamic consistency relies on penalty terms and retraining is required when the time grid or initial state changes. A continuous-time recurrent constitutive neural operator (RNO) is proposed in this work. Its core structural property is termed **Operator Thermomechanical Dissipation (OTD)**. The strain is projected onto directional internal states on four tetrahedral microplanes; the stress is obtained as the exact gradient of a free energy with respect to strain; plastic, viscous and damage evolutions are constructed through nonnegative gains and nonnegative increments so that nonnegative dissipation is guaranteed by the computational graph rather than by penalties; and the fixed weights can be queried, refined and restarted on arbitrary time grids. The main model contains only 6082 trainable parameters. On a synthetic benchmark of 60 materials by 8 loading paths, three random seeds give family-balanced time-weighted RMS relative errors of E(k=1)=7.750\\(\\pm\\)0.190% on the mixed test set, 5.938\\(\\pm\\)0.259% on the high-rate test set and 9.563\\(\\pm\\)0.156% on the low-rate test set; a parameter-matched prefix DeepONet tuned for 100 epochs reaches 30.035\\(\\pm\\)0.793%. The numerically observed order of continuous-time consistency is approximately 0.99. Across 535,680 audited increments, the constructive dissipation terms show no negative step beyond tolerance, and the trapezoidal work residual is reported separately. In a small-scale closed loop of three-dimensional explicit finite elements, the three-seed errors at two time steps are 2.09% and 1.80%. The framework is further discussed in an engineering application context combining 20 PBX penetration/overload LS-DYNA cases and real penetration experiments.",
+    "authors": [
+     "Wenpu Du",
+     "Wenzheng Xu"
+    ],
+    "published": "2026-12-31T01:47:50Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49660",
+    "url": "https://arxiv.org/abs/2612.49660",
+    "title": "A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference",
+    "abstract": "The order of two fine-tuning stages can change a model's predictions. When a model generates its own training data, each update also changes the distribution that drives the next one. We represent these dependencies in a graph whose interventions read and write four components of a deployed system: parameters, data, activation interventions, and inference configuration. We use this representation to analyse composition, self-training, and inference. For two short training stages, a Lie bracket determines the leading change in logits under order reversal. In the linearised squared-loss regime with a common interpolating solution, we derive the order gap at every training horizon and express forgetting through the cross-task tangent kernel. Under exact imitation, repeated filtering reweights the base distribution by successive powers of the acceptance probability. We bound how much a rare output can gain in probability and distinguish this from preservation of support. For a local quadratic model with zero within-round curvature, we derive a spectral threshold for stability under a fixed KL anchor. The threshold is invariant to a full-row-rank inner computation when the state-space Fisher information and feedback Jacobian are held fixed. For inference, we derive a selective retrieval rule, an information bound on closed-book search, and a break-even deployment volume for trading training cost against per-query compute. We classify twenty-two interventions and propose twelve testable predictions. Numerical checks illustrate selected identities. Empirical tests on foundation models are left to future work.",
+    "authors": [
+     "Tahir Qasim Syed",
+     "Behraj Khan"
+    ],
+    "published": "2026-12-31T03:10:54Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49772",
+    "url": "https://arxiv.org/abs/2612.49772",
+    "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+    "abstract": "Dynamic optimal transport (OT) provides a principled framework for reconstructing continuous time cellular dynamics from snapshots observed at discrete time points. However, most existing dynamic OT methods are designed for fully unpaired data and do not readily incorporate prior correspondences knowledge provided by lineage barcodes. Conversely, OT-based methods that exploit such knowledge are largely static, leaving principled continuous time reconstruction underexplored. To bridge this gap, we introduce Coupled OT Flow Matching (COT-FM), a framework that encodes partial correspondence knowledge through a shared deformation field to guide both transport couplings and continuous time dynamics. Theoretically, we develop a dynamic formulation of COT and establish its static-dynamic equivalence. Algorithmically, we derive an efficient, simulation-free flow matching method for learning dynamic COT flows. Experiments demonstrate that COT-FM effectively incorporates lineage knowledge into dynamics inference and generalizes to unseen clonal lineages.",
+    "authors": [
+     "Junda Ying",
+     "Zhiwei Zeng",
+     "Siyi Song",
+     "Muxin Hu",
+     "Peijie Zhou",
+     "Lei Zhang"
+    ],
+    "published": "2026-12-31T04:32:54Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.OC",
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.49791",
+    "url": "https://arxiv.org/abs/2612.49791",
+    "title": "Replay Boosting: Learning to Update Forecasts under Shared Shocks",
+    "abstract": "When outcomes arrive at different times, how much history do we need to learn from the first reports? For linear updates with a common period Gram matrix, we express the value of a starting rule in equivalent periods of data and give a matching minimax bound up to a constant under aligned Gaussian shocks. Replay boosting starts from a covariance filter, learns its errors by masking historical outcomes, and combines the correction with a tabular foundation model as periods close. On 18 panels with only 20 training periods, the filter and replay trees alone incur 5.6% more squared error than TabICLv2 and 8.2% more than TabPFN-3.5, motivating the use of these models as components. On 28 separate held-out panels across eight fields, replay boosting reduces pooled normalized squared error by 4.4% relative to TabICLv2 and 3.6% relative to TabPFN-3.5, using the same foundation predictions in each paired comparison. The gains reach 6.7% and 5.6%, respectively, with full training histories.",
+    "authors": [
+     "Zhiyan Wang",
+     "Xinyi Xu"
+    ],
+    "published": "2026-12-31T04:55:02Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49810",
+    "url": "https://arxiv.org/abs/2612.49810",
+    "title": "Finite-Depth Analysis and Simple Training-Free Tangent-Step Control for Mamba",
+    "abstract": "Selective state-space models such as Mamba process long sequences efficiently, but how their token representations evolve across a finite number of layers, and how this evolution can be controlled at extended context lengths, remain largely open questions. We investigate token representation dynamics using a normalized surrogate of Mamba's causal mixing. Under suitable conditions on the interaction matrix and step size, we show that each layer preserves or increases a token's alignment with its current preceding context, and that limiting the directional part of the update limits this increase. We also establish finite-depth bounds on first-token attraction and on causal transport from other tokens, and characterize multi-hop propagation. This analysis motivates controlling changes in token directions. Building on this insight, we introduce delayed tangent-step control (D-tan), a simple, training-free inference-time method that limits large normalized tangent updates beyond a fixed prefix, without modifying the selective scan or pretrained parameters. In separate confirmatory evaluations on 200 held-out 32K-token documents per corpus, D-tan reduces perplexity by 91.04%--99.59% across three Mamba-1 checkpoints on 2025 Federal Register documents and by 5.30%--75.52% across three Mamba-2 checkpoints on 2026 SEC Form 10-K filings, while preserving the respective 2,048- and 8,192-token prefixes. A prespecified comparison with Mamba Modulation reveals architecture-dependent trade-offs, while an ablation at nearly matched intervention strength shows a modest advantage for tangent-step capping over total-step capping on the evaluated checkpoints. These findings demonstrate the practical potential of geometric residual-step control for improving long-context language modeling.",
+    "authors": [
+     "Andrew Cheng",
+     "Ali Eslamian",
+     "Jie Cheng",
+     "Mehdi Zargham",
+     "Qiang Cheng"
+    ],
+    "published": "2026-12-31T05:12:24Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.CL"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.49864",
+    "url": "https://arxiv.org/abs/2612.49864",
+    "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+    "abstract": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names. This knowledge, however, describes genes in general, such as the cell types they mark, whereas the answer in an analysis often depends on the measured state of the cells. It is therefore unclear whether and how well LLMs can carry out these analyses. Here we present CellExam, a benchmark of 6,803 questions in five tasks from 18 public human and mouse datasets, and we evaluate ten LLMs, two single-cell foundation models, and two linear models. We draw four takeaways. (1) The best LLMs exceed random selection in all five tasks, but a linear model is ahead of every LLM in 9 of the 13 subtasks. (2) The knowledge of an LLM is worth hundreds of labeled examples in cell annotation, cell-cell interaction, and identifying a perturbation from its response, but only about two in predicting which genes a perturbation changes. (3) LLMs answer mainly from the gene names, not from the expression values. (4) LLMs do well when textbook knowledge of the shown genes gives the answer, but poorly when the answer depends on the measured state of the cells. We release the questions, the answers of all models, and the construction pipeline as a common yardstick for future LLMs and agents.",
+    "authors": [
+     "Zehong Wang",
+     "Xiaoguang Guo",
+     "Ziming Li",
+     "Ziyu Zeng",
+     "Weixiang Sun",
+     "Fang Wu",
+     "Zheyuan Zhang",
+     "Kyrie Zhao",
+     "Chuxu Zhang",
+     "Yanfang Ye"
+    ],
+    "published": "2026-12-31T06:08:25Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.LG",
+     "q-bio.GN"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.49947",
+    "url": "https://arxiv.org/abs/2612.49947",
+    "title": "Understanding Generalization and Memorization in Diffusion Models through Feature Learning",
+    "abstract": "Understanding the interplay between generalization and memorization is a central problem in diffusion models. Recent studies have investigated the transition from generalization to memorization during training, but existing analyses have largely focused on fixed-feature or effectively linearized settings. How diffusion models learn features that shape generalization and memorization remains poorly understood. In this work, we address this gap by analyzing the training dynamics of a softmax network trained by denoising score matching on samples from a nonzero-mean Gaussian distribution. We show that training undergoes a generalization-to-memorization transition characterized by two qualitatively distinct stages of feature learning. In the first stage, gradient descent induces ``feature condensation'': all trainable feature vectors concentrate around a single direction aligned with the Gaussian mean, enabling the network to recover the population score function and achieve good generalization. As training progresses, gradient descent drives ``feature specialization'': features separate to fit individual training samples, collectively approximating the empirical score. This yields vanishing training loss but non-vanishing excess test loss, marking the transition to memorization. Our results provide theoretical insight into how learned features govern the transition between generalization and memorization in diffusion models.",
+    "authors": [
+     "Lyumin Wu",
+     "Yuan Cao"
+    ],
+    "published": "2026-12-31T07:09:29Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "stat.ML"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.50098",
+    "url": "https://arxiv.org/abs/2612.50098",
+    "title": "Balancing Accuracy and Efficiency in Time Series Foundation Model Selection",
+    "abstract": "Time-series foundation models can produce accurate zero-shot forecasts, yet no individual model is best for all series. Approaches that choose or average the predictions of multiple such models yield even more accurate forecasts, but they must run all candidate models for every forecast, so their cost increases with the number of candidates. We propose CATS (Cost-Aware Time-series Selector), a selector that, based on characteristics of a series, decides which models to run before any model has been run. A confidence mechanism allows the cost to be traded off against error: if the selector is confident, just one model is run; otherwise, a small average of models is run. The characteristics used by the selector are selected with their computation time in mind, so that only characteristics that \"pay for themselves\" are retained. Furthermore, we train the selector on synthetic series only, thereby avoiding the cost of the training phase, which would have to be repeated whenever new series are to be forecast. We compare CATS with TimeRouter on GIFT-Eval and fev-bench, using the same set of candidate models. CATS outperforms TimeRouter on CRPS (GIFT-Eval) and on MASE (fev-bench), and ties with the published selectors on the remaining measures, all at a comparatively low running time. When trained on synthetic series only, CATS remains competitive with TimeRouter on both benchmarks.",
+    "authors": [
+     "Bilel Abderrahmane Benziane",
+     "Xavier Schepler"
+    ],
+    "published": "2026-12-31T09:07:45Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   },
+   {
+    "id": "2612.50264",
+    "url": "https://arxiv.org/abs/2612.50264",
+    "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+    "abstract": "A time series foundation model may have seen the years used to evaluate it, yet the short window after its cutoff can give a misleading picture of long-run performance. We learn the model's behavior from its forecasts on that window and on historical contexts read backwards in time. Distill, then backtest trains a student on these answers, backtests it over decades and corrects the estimate by the score gap between model and student in the window. A bound for a fixed student relates evaluation error to imitation error and the student's capacity to fit the record, motivating two students, a network for precision and a linear map for resistance to hindsight. In registered tests with eight pretrained models across three domains, the network reduces the squared error of estimated performance gaps by 74 to 97% relative to a one-year window, with empirical coverage of 94.9 to 100% for nominal 95% intervals. When models are trained or tuned on the test years, their own backtests get up to 90% of comparisons wrong, while the linear student meets the coverage and sign criteria in 9 of 10 registered domain tests.",
+    "authors": [
+     "Zhiyan Wang",
+     "Xinyi Xu"
+    ],
+    "published": "2026-12-31T11:20:14Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-methods"
+    ]
+   }
+  ],
+  "ml-genetics": [
+   {
+    "id": "2612.50396",
+    "url": "https://arxiv.org/abs/2612.50396",
+    "title": "CytoMemOmics: A Memory-Augmented Virtual Cell Agent for Multi-Omics Cytokine Perturbation Response Prediction",
+    "abstract": "Virtual cell models aim to predict how cells respond to perturbations. Cytokine perturbations activate receptor-mediated signaling pathways that regulate gene expression and downstream protein changes, which are important to immune responses and intercellular communication. Despite recent advances in predicting transcriptional responses, modeling how cytokine signals propagate and induce changes across modalities remains challenging. Here, we introduce CytoMemOmics, a memory-augmented virtual cell agent for multi-omics cytokine perturbation response prediction. Mechanism Memory captures shared signaling mechanisms from biological priors and adapts signal propagation to the cellular context. Experiment Memory retrieves and aggregates historical experimental responses across donors and perturbation conditions to guide response prediction. Building on a multimodal Transformer, CytoMemOmics jointly predicts perturbation responses in the transcriptome, surface proteome, and secretome. The agent selectively revises predictions using experimental evidence and can revisit Mechanism Memory based on feedback. Across seven datasets spanning three modalities, CytoMemOmics achieves competitive or superior performance. On Parse10M, CytoMemOmics achieves a Pearson delta correlation of 0.862, outperforming all evaluated baselines. Ablation studies further demonstrate the complementary contributions of the two memory modules.",
+    "authors": [
+     "Yuanpeng Gao",
+     "Chengpeng Hu",
+     "Calvin Yu-Chian Chen"
+    ],
+    "published": "2026-12-31T12:44:16Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.50643",
+    "url": "https://arxiv.org/abs/2612.50643",
+    "title": "General-purpose multimodal LLMs directly tackle diverse spatiotemporal transcriptomics tasks",
+    "abstract": "A thin band of cells can tell us where a tissue section belongs within a stack. Can a general-purpose multimodal language model read clues like this as readily as it reads text? Here, we posed this question to the model across 38 single-cell, spatial, and spatiotemporal analyses. Working offline from figures and tables alone, it recognized cells with their signature genes hidden, restored shuffled brain sections to anatomical order, and reconstructed missing tissue maps. In human cortex, it selected molecular landmarks and told us how much each section needed to be rotated and moved. In living cells, it captured the earliest signs of cell division. The general large language model optimized its own prompts and provided answers directly, with no specialized tool models or open-source code allowed except for necessary statistical analysis and visualization. From molecules to anatomy, these analyses relied on the same general capabilities, without further training, a dedicated bioinformatics agent, bioinformatics pretrained large models, or hand-crafted expert prompts. This study demonstrates that general large models possess deep spatial transcriptomics understanding capabilities. We believe that, as general large model technology advances, there will no longer be any need to build or train dedicated spatial transcriptomics models in the future.",
+    "authors": [
+     "Yinbo Liu",
+     "Handi Gao",
+     "Shun Chen",
+     "Xiaodi Yan",
+     "Peiting Shi",
+     "Ningfeng Que",
+     "Kun Qian",
+     "Shigui Li",
+     "Hong Wang",
+     "Wen Zhang"
+    ],
+    "published": "2026-12-30T18:47:51Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.49539",
+    "url": "https://arxiv.org/abs/2612.49539",
+    "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+    "abstract": "Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have limitations: ontology-based approaches are constrained by incomplete annotations, sequence-based models lack explicit literature references, and task-specific models are difficult to update and trace. We present GeneScholar, an LLM-driven tool that synthesizes gene knowledge from publicly available literature for biomedical research. GeneScholar prioritizes gene-relevant articles and uses three instances of the same general-purpose LLM to extract, verify, and aggregate gene knowledge without task-specific fine-tuning. It produces coherent summaries in which each statement is linked to supporting sources, and these summaries can be embedded for diverse gene-related research tasks. Applied to 19,323 human genes, GeneScholar built a large-scale gene knowledge resource. Compared with expert-curated gene summaries from the authoritative databases NCBI Gene and UniProt, GeneScholar-generated summaries received higher overall-quality scores evaluated by LLMs. The embeddings of GeneScholar-generated summaries consistently outperformed those derived from expert-curated database summaries across a range of downstream tasks, including gene-gene and protein-protein interaction prediction on four datasets, survival prediction in four disease cohorts, and a series of cell-type and cell-state analyses across two single-cell datasets. Together, these results establish GeneScholar as an effective, efficient, and traceable automated tool for biomedical research. GeneScholar and all generated summaries are freely available at https://genescholar.pages.dev/.",
+    "authors": [
+     "Wuchao Liu",
+     "Jihong Guan",
+     "Shuigeng Zhou"
+    ],
+    "published": "2026-12-31T01:25:04Z",
+    "primary": "cs.CL",
+    "cats": [
+     "cs.CL",
+     "q-bio.GN"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.49864",
+    "url": "https://arxiv.org/abs/2612.49864",
+    "title": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+    "abstract": "Single-cell studies rest on five common analyses, namely cell annotation, cell-cell interaction, perturbation, microenvironment, and lineage. Large language models (LLMs) offer a new route to these analyses, because they carry the knowledge of the literature and can read a cell as a list of gene names. This knowledge, however, describes genes in general, such as the cell types they mark, whereas the answer in an analysis often depends on the measured state of the cells. It is therefore unclear whether and how well LLMs can carry out these analyses. Here we present CellExam, a benchmark of 6,803 questions in five tasks from 18 public human and mouse datasets, and we evaluate ten LLMs, two single-cell foundation models, and two linear models. We draw four takeaways. (1) The best LLMs exceed random selection in all five tasks, but a linear model is ahead of every LLM in 9 of the 13 subtasks. (2) The knowledge of an LLM is worth hundreds of labeled examples in cell annotation, cell-cell interaction, and identifying a perturbation from its response, but only about two in predicting which genes a perturbation changes. (3) LLMs answer mainly from the gene names, not from the expression values. (4) LLMs do well when textbook knowledge of the shown genes gives the answer, but poorly when the answer depends on the measured state of the cells. We release the questions, the answers of all models, and the construction pipeline as a common yardstick for future LLMs and agents.",
+    "authors": [
+     "Zehong Wang",
+     "Xiaoguang Guo",
+     "Ziming Li",
+     "Ziyu Zeng",
+     "Weixiang Sun",
+     "Fang Wu",
+     "Zheyuan Zhang",
+     "Kyrie Zhao",
+     "Chuxu Zhang",
+     "Yanfang Ye"
+    ],
+    "published": "2026-12-31T06:08:25Z",
+    "primary": "cs.AI",
+    "cats": [
+     "cs.AI",
+     "cs.LG",
+     "q-bio.GN"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.50934",
+    "url": "https://arxiv.org/abs/2612.50934",
+    "title": "Regular-to-Singular Transfer of Statistical Models: Which Statistics Should a Frozen Network Receive?",
+    "abstract": "When a statistical model is refitted on new data, which few numbers should it export to update a frozen pretrained network without sharing raw observations? We formulate this problem, regular-to-singular transfer (R2S), in prediction space, because the parameters of the two models are not comparable. For a ridge-regularized linear update on a shared set of unlabeled inputs, we construct $r$ summary statistics that combine the variation of the source model with the sensitivity of the recipient features. We prove that no continuous $r$-number summary has a smaller worst-case excess loss relative to the update that uses every support prediction. For updates through a monotone nonlinear decoder, we show that matching every support prediction can leave predictions on new inputs undetermined, and we derive the minimum-norm edit that attains a given set of them. In RNA-protein regressions transferred into frozen scGPT features, fewer than half of the statistics needed to reproduce the full update recovered nearly all of its fidelity in three cohorts. That full update itself captured only a small part of the change in the source model. Therefore, the main limit was the frozen readout and not the number of values sent. The decoder update also installed each of three survival models into the same scGPT checkpoint, and the installed models retained prognostic information in an external breast cancer cohort. In Pythia language models from 70M to 2.8B parameters, 32 coarse next-token counts closed part of the loss gap between an empty embedding slot and the native representation of the word at every model size.",
+    "authors": [
+     "Yuyang Zhang",
+     "Siming Zhang",
+     "Li Wei Wang",
+     "Chunlin Ren",
+     "Weihan Xu",
+     "Xuehai Zhou",
+     "Qihuang Zhang"
+    ],
+    "published": "2026-12-31T17:15:38Z",
+    "primary": "stat.ML",
+    "cats": [
+     "stat.ML",
+     "cs.CL",
+     "cs.LG",
+     "math.ST",
+     "stat.ME"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.49772",
+    "url": "https://arxiv.org/abs/2612.49772",
+    "title": "Toward knowledge-informed dynamics inference: Incorporating lineage knowledge into single-cell dynamics modeling via coupled optimal transport",
+    "abstract": "Dynamic optimal transport (OT) provides a principled framework for reconstructing continuous time cellular dynamics from snapshots observed at discrete time points. However, most existing dynamic OT methods are designed for fully unpaired data and do not readily incorporate prior correspondences knowledge provided by lineage barcodes. Conversely, OT-based methods that exploit such knowledge are largely static, leaving principled continuous time reconstruction underexplored. To bridge this gap, we introduce Coupled OT Flow Matching (COT-FM), a framework that encodes partial correspondence knowledge through a shared deformation field to guide both transport couplings and continuous time dynamics. Theoretically, we develop a dynamic formulation of COT and establish its static-dynamic equivalence. Algorithmically, we derive an efficient, simulation-free flow matching method for learning dynamic COT flows. Experiments demonstrate that COT-FM effectively incorporates lineage knowledge into dynamics inference and generalizes to unseen clonal lineages.",
+    "authors": [
+     "Junda Ying",
+     "Zhiwei Zeng",
+     "Siyi Song",
+     "Muxin Hu",
+     "Peijie Zhou",
+     "Lei Zhang"
+    ],
+    "published": "2026-12-31T04:32:54Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.OC",
+     "q-bio.QM"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.50269",
+    "url": "https://arxiv.org/abs/2612.50269",
+    "title": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
+    "abstract": "Generative diffusion models typically learn the underlying structure of a target distribution from data, even when substantial prior knowledge about that structure is available. Encoding this knowledge directly in the dynamics can constrain the states a sampler visits, even when the learned score is inaccurate. We investigate this principle for covariance spectrum generation, where ordering, positivity, spectral bounds, and eigenvalue interactions provide natural structural information. We introduce Truncated Dyson Brownian Motion (T-DBM), a structure-guided generative diffusion framework that builds Coulomb repulsion and logarithmic barriers directly into the stochastic dynamics. By separating analytically specified structural forces from a learned residual score, our approach preserves spectral feasibility while allowing data-driven adaptation to the target distribution. We establish global strong well-posedness, boundary non-attainment, and exponential convergence to an explicit Gibbs equilibrium. Each exact implicit reverse step preserves feasibility, and we establish one-step robustness bounds for errors in the learned score. Experiments on synthetic kernels, image patches and protein spectra illustrate the trade-offs between numerical stability, distributional accuracy and computational cost. Relative accuracy varies with the dataset and training-set size.",
+    "authors": [
+     "Ali Mohades",
+     "Hossein Mohades",
+     "Radmehr Karimian"
+    ],
+    "published": "2026-12-31T11:24:10Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "math.PR"
+    ],
+    "topics": [
+     "ml-methods",
+     "ml-genetics"
+    ]
+   },
+   {
+    "id": "2612.50359",
+    "url": "https://arxiv.org/abs/2612.50359",
+    "title": "A Structure-Aware Pre-trained Language Model Can Improve RNA Secondary Structure Prediction",
+    "abstract": "Accurate prediction of RNA secondary structure is a fundamental yet challenging task in computational biology, crucial for deciphering RNA's functional capabilities. While recent deep learning methods show promise, they are often limited by their failure to explicitly integrate structural information during pre-training and by the scale of their models and datasets. Here, we introduce the Secondary Structure-Aware RNA Language Model (SSR-LM), a 650M-parameter language model pre-trained on 1.1 billion RNA sequences. Our Secondary Structure-Aware Span Masking (SSM) pre-training task explicitly integrates structural motifs into the model. To address the lack of a comprehensive benchmark for evaluating model performance on real structures, we construct a new, large-scale PDB-derived RNA secondary structure dataset, three times larger than existing ones. Comprehensive evaluation demonstrates that SSR-LM achieves state-of-the-art performance, attaining an F1 score of 0.754 on our new PDB benchmark and 0.635 on the CASP16 blind test set, showcasing its robust performance.",
+    "authors": [
+     "Hao Wu",
+     "Hongtai Jing",
+     "Tao Shen",
+     "Sheng Xu",
+     "Yu Cheng",
+     "Siqi Sun"
+    ],
+    "published": "2026-12-31T12:20:32Z",
+    "primary": "cs.LG",
+    "cats": [
+     "cs.LG",
+     "q-bio.BM"
+    ],
+    "topics": [
+     "ml-genetics"
+    ]
+   }
+  ]
+ }
+}
